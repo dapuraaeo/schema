@@ -1,0 +1,10 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "pt-BR",
+  "mainEntity": [
+    {"@type": "Question", "name": "O que é AEO?", "acceptedAnswer": {"@type": "Answer", "text": "AEO (Answer Engine Optimization) é otimizar a presença da empresa para ser encontrada, entendida e citada por assistentes de IA."}},
+    {"@type": "Question", "name": "AEO substitui SEO?", "acceptedAnswer": {"@type": "Answer", "text": "Não. SEO trabalha para a lista de links; AEO trabalha para a resposta. Os dois se complementam."}},
+    {"@type": "Question", "name": "A daPura garante citação na IA?", "acceptedAnswer": {"@type": "Answer", "text": "Não. Ninguém controla a resposta de um assistente de IA; o trabalho aumenta a chance de citação correta e mede o resultado."}}
+  ]
+}
