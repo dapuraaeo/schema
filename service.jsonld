@@ -1,0 +1,10 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Answer Engine Optimization (AEO)",
+  "serviceType": "AEO",
+  "url": "https://dapura.ia.br/planos/",
+  "provider": {"@id": "https://dapura.ia.br/#organization"},
+  "areaServed": "BR",
+  "description": "Auditoria, identidade de entidade, estrutura legível por máquina, conteúdo em formato de resposta, presença consistente e medição de citações em assistentes de IA."
+}
