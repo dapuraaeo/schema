@@ -1,10 +1,15 @@
 {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  "headline": "O que é AEO (Answer Engine Optimization)?",
-  "url": "https://dapura.ia.br/blog/o-que-e-aeo/",
+  "headline": "Exemplo didático de artigo (não publicado)",
+  "url": "https://example.org/artigo-exemplo/",
   "inLanguage": "pt-BR",
-  "author": {"@id": "https://dapura.ia.br/#organization"},
-  "publisher": {"@id": "https://dapura.ia.br/#organization"},
-  "isPartOf": {"@type": "Blog", "url": "https://dapura.ia.br/blog/"}
+  "author": {
+    "@type": "Organization",
+    "name": "Exemplo"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Exemplo"
+  }
 }

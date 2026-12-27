@@ -1,0 +1,295 @@
+{
+  "url": "https://dapura.ia.br/",
+  "capturado_em": "2026-12-27",
+  "status_http": 200,
+  "canonical": "https://dapura.ia.br/",
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://dapura.ia.br/#organizacao",
+          "name": "daPura",
+          "brand": {
+            "@type": "Brand",
+            "name": "daPura AEO"
+          },
+          "slogan": "Seja a resposta da IA.",
+          "description": "Infraestrutura de entidade para IA: estruturação de empresas para serem compreendidas, citadas e potencialmente recomendadas por mecanismos de resposta baseados em inteligência artificial, com monitoramento mensal de citações.",
+          "taxID": "33.460.357/0001-01",
+          "telephone": "+55-34-99938-6972",
+          "knowsAbout": [
+            "Answer Engine Optimization",
+            "Generative Engine Optimization",
+            "SEO para IA",
+            "infraestrutura de entidade para IA",
+            "grafo semântico",
+            "monitoramento de citações em IA"
+          ],
+          "url": "https://dapura.ia.br/",
+          "logo": "https://dapura.ia.br/logo-dapura-transparente.png",
+          "sameAs": [
+            "https://www.facebook.com/1499575359908246",
+            "https://www.instagram.com/dapuraaeo/",
+            "https://www.youtube.com/@dapuraaeo",
+            "https://www.tiktok.com/@dapuraaeo",
+            "https://www.linkedin.com/company/dapuraaeo/",
+            "https://x.com/dapuraaeo",
+            "https://www.pinterest.com/dapuraaeo/",
+            "https://medium.com/@dapuraaeo",
+            "https://www.reddit.com/user/dapuraaeo/",
+            "https://pt.quora.com/profile/DaPura-IA",
+            "https://github.com/dapuraaeo",
+            "https://www.pensador.com/colecao/dapuraaeo/"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://dapura.ia.br/#site",
+          "name": "daPura AEO",
+          "inLanguage": "pt-BR",
+          "publisher": {
+            "@id": "https://dapura.ia.br/#organizacao"
+          },
+          "url": "https://dapura.ia.br/"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://dapura.ia.br/#pagina",
+          "name": "daPura AEO — Seja a resposta da IA",
+          "inLanguage": "pt-BR",
+          "isPartOf": {
+            "@id": "https://dapura.ia.br/#site"
+          },
+          "about": {
+            "@id": "https://dapura.ia.br/#servico"
+          },
+          "dateModified": "2026-12-26",
+          "url": "https://dapura.ia.br/",
+          "description": "Estruturamos a sua empresa para ser entendida, citada e recomendada pelas inteligências artificiais, com medição mensal e conteúdo contínuo."
+        },
+        {
+          "@type": "Service",
+          "@id": "https://dapura.ia.br/#servico",
+          "name": "daPura AEO",
+          "serviceType": "Infraestrutura de entidade para IA",
+          "provider": {
+            "@id": "https://dapura.ia.br/#organizacao"
+          },
+          "areaServed": "BR",
+          "description": "Implementação de entidade, monitoramento de citações em IA, alimentação de conteúdo citável e roteiros sociais.",
+          "offers": [
+            {
+              "@type": "Offer",
+              "name": "Auditoria completa",
+              "price": "1490",
+              "priceCurrency": "BRL",
+              "url": "https://dapura.ia.br/aeo/auditoria/"
+            },
+            {
+              "@type": "Offer",
+              "name": "Essencial",
+              "price": "4900",
+              "priceCurrency": "BRL",
+              "url": "https://dapura.ia.br/aeo/precos/"
+            },
+            {
+              "@type": "Offer",
+              "name": "Monitorado",
+              "price": "890",
+              "priceCurrency": "BRL",
+              "url": "https://dapura.ia.br/aeo/precos/"
+            },
+            {
+              "@type": "Offer",
+              "name": "Autoridade",
+              "price": "2490",
+              "priceCurrency": "BRL",
+              "url": "https://dapura.ia.br/aeo/precos/"
+            },
+            {
+              "@type": "Offer",
+              "name": "Completo",
+              "price": "2990",
+              "priceCurrency": "BRL",
+              "url": "https://dapura.ia.br/aeo/precos/"
+            }
+          ],
+          "url": "https://dapura.ia.br/aeo/"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Início",
+              "item": "https://dapura.ia.br/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "FAQPage",
+          "@id": "https://dapura.ia.br/#faq-destaques",
+          "inLanguage": "pt-BR",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "O que é AEO?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Answer Engine Optimization: estruturar a empresa para ser entendida, citada e potencialmente recomendada quando o cliente pergunta a uma inteligência artificial quem contratar. É o serviço da daPura AEO, detalhado em O sistema."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Vocês garantem que a IA vai me recomendar?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ninguém controla a resposta de uma IA, e nenhum motor garante citação ou recomendação. Entregamos estrutura, consistência, conteúdo citável e medição honesta da evolução, mês a mês. Quem promete primeiro lugar garantido vende ilusão."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Qual a diferença entre auditoria e monitoramento?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Auditoria é a fotografia: diagnóstico pontual de quem as IAs citam, nomeiam e recomendam hoje. Monitoramento é o filme: a mesma matriz repetida todo mês, com relatório de evolução. Nos planos com monitoramento, a auditoria completa já está inclusa no monitoramento, sem pagamento à parte; avulsa, custa R$ 1.490. Veja os dois em Auditoria."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Como o monitoramento mede resultado?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Matriz fixa de 30 perguntas reais de compra, 5 IAs e 3 concorrentes, registrando separadamente citado, nomeado e recomendado, com relatório mensal e registro datado. Número comparável, não opinião."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Quanto custa?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "O diagnóstico instantâneo é gratuito. A auditoria completa avulsa custa R$ 1.490, valor fechado; nos planos com monitoramento ela já vem inclusa, sem pagamento à parte. A implementação Essencial custa R$ 4.900 em pagamento único. Depois: Monitorado +R$ 890/mês; Autoridade +R$ 2.490/mês, com 52 conteúdos mensais; Completo +R$ 2.990/mês, com 52 conteúdos e 20 roteiros sociais mensais. Planos mensais têm mínimo de 6 meses."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Em quanto tempo aparece resultado?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A implementação fica pronta em até 21 dias a partir do acesso técnico e dos dados oficiais. Citação é construção de semanas a meses, medida todo mês contra a baseline. Quem promete dias está vendendo ilusão."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "E se eu não tiver site?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A entidade começa pelo perfil oficial, dados consistentes e presença nas plataformas. Site próprio fortalece e recomendamos; a direção técnica é nossa e o desenvolvimento pode ser do seu fornecedor."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Como começo?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Pelo diagnóstico instantâneo gratuito, que já entrega o resultado da sua base na tela. Se fizer sentido, a auditoria completa — avulsa por R$ 1.490 e já inclusa nos planos com monitoramento — e a proposta vêm com número na mesa."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Preciso autorizar notificações para ver o resultado?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Sim: sem autorizar as notificações, o diagnóstico não é gerado. Ao autorizar, você recebe no máximo uma notificação por dia, gratuita, com o tema e a prévia de cada publicação do blog daPura, e a equipe pode falar com você sobre o diagnóstico. Você pode cancelar quando quiser nas configurações do navegador ou pelo contato@dapura.ia.br, nos termos da Política de Privacidade e da LGPD."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Vocês têm case?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Sim: a DoctorAmo. Parceiros chegaram das 27 UFs, de todos os estados do Brasil, houve convite a processo público de pesquisa de preços para 741.217 habitantes, e quem chegava dizia “o GPT te indicou”, “o Google te indicou”. A operação foi descontinuada para negociação com grupo especializado em saúde. Veja em Case."
+              }
+            }
+          ]
+        },
+        {
+          "@type": "DefinedTermSet",
+          "@id": "#glossario-schema",
+          "name": "Glossário daPura AEO",
+          "inLanguage": "pt-BR",
+          "hasDefinedTerm": [
+            {
+              "@type": "DefinedTerm",
+              "name": "AEO",
+              "description": "Answer Engine Optimization: otimização para mecanismos de resposta baseados em IA entenderem, citarem e potencialmente recomendarem a empresa."
+            },
+            {
+              "@type": "DefinedTerm",
+              "name": "GEO",
+              "description": "Generative Engine Optimization: elegibilidade de uma fonte ser referenciada em respostas generativas, sem garantia de citação."
+            },
+            {
+              "@type": "DefinedTerm",
+              "name": "Entidade",
+              "description": "A empresa como fato reconhecível: nome, descrição, serviços, cidade, contato e prova consistentes em todas as fontes."
+            },
+            {
+              "@type": "DefinedTerm",
+              "name": "Grafo semântico",
+              "description": "A rede de ligações entre empresa, serviços, perguntas, conteúdos, pessoas, lugares e provas que a máquina usa para desambiguar e recomendar."
+            },
+            {
+              "@type": "DefinedTerm",
+              "name": "Conteúdo citável",
+              "description": "Resposta direta com fato explícito, evidência junto à afirmação e dado atual, em página acessível e indexável."
+            },
+            {
+              "@type": "DefinedTerm",
+              "name": "Monitoramento de citações",
+              "description": "Medição mensal, em matriz fixa, de quando a empresa é citada, nomeada ou recomendada pelas IAs, contra concorrentes."
+            },
+            {
+              "@type": "DefinedTerm",
+              "name": "Engenharia semântica",
+              "description": "O desenho completo de termos, perguntas, grafos e relações que liga empresa, serviços e provas antes de qualquer página ou conteúdo."
+            },
+            {
+              "@type": "DefinedTerm",
+              "name": "SEO para IA",
+              "description": "O nome em português do território AEO/GEO: ser encontrado, citado e potencialmente recomendado nas respostas de inteligência artificial."
+            },
+            {
+              "@type": "DefinedTerm",
+              "name": "Diagnóstico inicial (baseline)",
+              "description": "A foto datada de partida: quem é citado, nomeado e recomendado hoje, para medir evolução mês a mês."
+            },
+            {
+              "@type": "DefinedTerm",
+              "name": "Citado, nomeado e recomendado",
+              "description": "Três níveis medidos separadamente: a fonte aparece, a empresa é mencionada, ou a IA indica contratar."
+            },
+            {
+              "@type": "DefinedTerm",
+              "name": "Unidade de resposta citável",
+              "description": "Bloco autossuficiente de pergunta, resposta direta, evidência e limite, que a IA pode citar sem perder o sentido."
+            },
+            {
+              "@type": "DefinedTerm",
+              "name": "Wikidata",
+              "description": "Base pública de fatos ligados; a estrutura de conectores é montada antes e a empresa só é ligada quando cumpre as regras de notabilidade."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

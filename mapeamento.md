@@ -1,10 +1,11 @@
-# Mapeamento — schema
+# Mapa dos dados estruturados
+| Página canônica | Tipos relevantes | Referência |
+|---|---|---|
+| https://dapura.ia.br/ | Organization, WebSite, WebPage, Service, FAQPage, DefinedTermSet | snapshots/home.json |
+| https://dapura.ia.br/aeo/ | Service, WebPage, DefinedTermSet | snapshots/aeo.json |
+| https://dapura.ia.br/aeo/auditoria/ | WebPage, Service | snapshots/aeo__auditoria.json |
+| https://dapura.ia.br/aeo/precos/ | Service, Offer (aninhados) | snapshots/aeo__precos.json |
+| https://dapura.ia.br/faq/ | FAQPage, 101 Questions | faq.jsonld |
+| https://dapura.ia.br/blog/ | WebPage | snapshots/blog.json |
 
-| Página | Tipo | Arquivo | Fonte visível |
-| --- | --- | --- | --- |
-| Home | Organization + WebSite | organization.jsonld, exemplos/website.jsonld | https://dapura.ia.br |
-| FAQ | FAQPage | faq.jsonld | https://dapura.ia.br/faq/ |
-| Planos | Service | service.jsonld | https://dapura.ia.br/planos/ |
-| Artigo | BlogPosting | exemplos/blogposting.jsonld | https://dapura.ia.br/blog/ |
-
-Regras: declarar só o visível, @id estável, sameAs só perfis oficiais, sem QID externo inexistente, validar antes de publicar.
+Não declarar BlogPosting antes de existir artigo real com autoria, conteúdo e URL próprios. Considerar Offer.priceSpecification com periodicidade, após validação do vocabulário e paridade com os planos comerciais. Não declarar resultado rico ou citação garantidos. O JSON-LD reflete fatos; não confundir organização, marca e serviço.

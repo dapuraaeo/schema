@@ -1,0 +1,201 @@
+{
+  "url": "https://dapura.ia.br/aeo/o-que-e-aeo/",
+  "capturado_em": "2026-12-27",
+  "status_http": 200,
+  "canonical": "https://dapura.ia.br/aeo/o-que-e-aeo/",
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://dapura.ia.br/#organizacao",
+          "name": "daPura",
+          "brand": {
+            "@type": "Brand",
+            "name": "daPura AEO"
+          },
+          "slogan": "Seja a resposta da IA.",
+          "description": "Infraestrutura de entidade para IA: estruturação de empresas para serem compreendidas, citadas e potencialmente recomendadas por mecanismos de resposta baseados em inteligência artificial, com monitoramento mensal de citações.",
+          "taxID": "33.460.357/0001-01",
+          "telephone": "+55-34-99938-6972",
+          "email": "contato@dapura.ia.br",
+          "knowsAbout": [
+            "Answer Engine Optimization",
+            "Generative Engine Optimization",
+            "SEO para IA",
+            "infraestrutura de entidade para IA",
+            "grafo semântico",
+            "monitoramento de citações em IA"
+          ],
+          "url": "https://dapura.ia.br/",
+          "logo": "https://dapura.ia.br/logo-dapura-transparente.png",
+          "sameAs": [
+            "https://www.facebook.com/1499575359908246",
+            "https://www.instagram.com/dapuraaeo/",
+            "https://www.youtube.com/@dapuraaeo",
+            "https://www.tiktok.com/@dapuraaeo",
+            "https://www.linkedin.com/company/dapuraaeo/",
+            "https://x.com/dapuraaeo",
+            "https://www.pinterest.com/dapuraaeo/",
+            "https://medium.com/@dapuraaeo",
+            "https://www.reddit.com/user/dapuraaeo/",
+            "https://pt.quora.com/profile/DaPura-IA",
+            "https://github.com/dapuraaeo",
+            "https://www.pensador.com/colecao/dapuraaeo/"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://dapura.ia.br/#site",
+          "name": "daPura AEO",
+          "inLanguage": "pt-BR",
+          "publisher": {
+            "@id": "https://dapura.ia.br/#organizacao"
+          },
+          "url": "https://dapura.ia.br/"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://dapura.ia.br/aeo/o-que-e-aeo/#pagina",
+          "name": "O que é AEO (Answer Engine Optimization) — daPura AEO",
+          "inLanguage": "pt-BR",
+          "isPartOf": {
+            "@id": "https://dapura.ia.br/#site"
+          },
+          "about": {
+            "@id": "https://dapura.ia.br/#servico"
+          },
+          "dateModified": "2026-12-26",
+          "url": "https://dapura.ia.br/aeo/o-que-e-aeo/",
+          "description": "AEO é a otimização para mecanismos de resposta baseados em IA entenderem, citarem e potencialmente recomendarem a sua empresa. Definição, limites e como medir.",
+          "breadcrumb": {
+            "@id": "https://dapura.ia.br/aeo/o-que-e-aeo/#breadcrumb"
+          }
+        },
+        {
+          "@type": "Service",
+          "@id": "https://dapura.ia.br/#servico",
+          "name": "daPura AEO",
+          "serviceType": "Infraestrutura de entidade para IA",
+          "provider": {
+            "@id": "https://dapura.ia.br/#organizacao"
+          },
+          "areaServed": "BR",
+          "description": "Implementação de entidade, monitoramento de citações em IA, alimentação de conteúdo citável e roteiros sociais.",
+          "offers": [
+            {
+              "@type": "Offer",
+              "name": "Auditoria completa",
+              "price": "1490",
+              "priceCurrency": "BRL",
+              "url": "https://dapura.ia.br/aeo/auditoria/"
+            },
+            {
+              "@type": "Offer",
+              "name": "Essencial (implementação)",
+              "price": "4900",
+              "priceCurrency": "BRL",
+              "url": "https://dapura.ia.br/aeo/precos/"
+            },
+            {
+              "@type": "Offer",
+              "name": "Monitorado",
+              "price": "890",
+              "priceCurrency": "BRL",
+              "url": "https://dapura.ia.br/aeo/precos/"
+            },
+            {
+              "@type": "Offer",
+              "name": "Autoridade",
+              "price": "2490",
+              "priceCurrency": "BRL",
+              "url": "https://dapura.ia.br/aeo/precos/"
+            },
+            {
+              "@type": "Offer",
+              "name": "Completo",
+              "price": "2990",
+              "priceCurrency": "BRL",
+              "url": "https://dapura.ia.br/aeo/precos/"
+            }
+          ],
+          "url": "https://dapura.ia.br/aeo/"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "AEO (Answer Engine Optimization)",
+          "description": "AEO (Answer Engine Optimization) é a otimização da presença de uma empresa para mecanismos de resposta baseados em inteligência artificial — como ChatGPT, Gemini, Perplexity, Copilot e os recursos de IA da Busca do Google — conseguirem entender quem ela é, recuperar o que ela publica e, quando fizer sentido para a pergunta, citá-la ou recomendá-la na resposta. AEO não é um botão nem uma garantia: nenhum motor promete citação ou recomendação; o que se constrói é elegibilidade, com entidade clara, conteúdo citável e prova verificável.",
+          "inDefinedTermSet": "https://dapura.ia.br/aeo/#glossario",
+          "url": "https://dapura.ia.br/aeo/o-que-e-aeo/"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://dapura.ia.br/aeo/o-que-e-aeo/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Início",
+              "item": "https://dapura.ia.br/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "AEO",
+              "item": "https://dapura.ia.br/aeo/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "O que é AEO",
+              "item": "https://dapura.ia.br/aeo/o-que-e-aeo/"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://dapura.ia.br/aeo/o-que-e-aeo/#faq",
+          "inLanguage": "pt-BR",
+          "isPartOf": {
+            "@id": "https://dapura.ia.br/#site"
+          },
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "AEO garante que a IA vai recomendar a minha empresa?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Não. Nenhum motor garante citação ou recomendação. O AEO constrói elegibilidade — entidade clara, conteúdo citável e prova — e mede o resultado com registro datado."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Preciso de site para fazer AEO?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A daPura não cria o site do cliente. Sem site, você recebe a estrutura semântica e a direção técnica para criar site e blog por conta própria ou com o seu terceiro; com site, intervimos nas páginas estratégicas."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Quanto custa começar?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "O diagnóstico instantâneo é gratuito. A auditoria completa avulsa custa R$ 1.490, valor fechado; nos planos com monitoramento ela já vem inclusa, sem pagamento à parte. A implementação Essencial custa R$ 4.900 em pagamento único. Depois: Monitorado +R$ 890/mês; Autoridade +R$ 2.490/mês, com 52 conteúdos mensais; Completo +R$ 2.990/mês, com 52 conteúdos e 20 roteiros sociais mensais. Planos mensais têm mínimo de 6 meses."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Em quanto tempo aparece resultado?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A implementação leva até 21 dias a partir do acesso técnico e dos dados oficiais. Citação e recomendação dependem de indexação, consistência e alimentação contínua — por isso o monitoramento mensal existe: para medir, não para prometer prazo de recomendação."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

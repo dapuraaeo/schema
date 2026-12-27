@@ -1,0 +1,201 @@
+{
+  "url": "https://dapura.ia.br/aeo/como-aparecer-no-chatgpt/",
+  "capturado_em": "2026-12-27",
+  "status_http": 200,
+  "canonical": "https://dapura.ia.br/aeo/como-aparecer-no-chatgpt/",
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://dapura.ia.br/#organizacao",
+          "name": "daPura",
+          "brand": {
+            "@type": "Brand",
+            "name": "daPura AEO"
+          },
+          "slogan": "Seja a resposta da IA.",
+          "description": "Infraestrutura de entidade para IA: estruturação de empresas para serem compreendidas, citadas e potencialmente recomendadas por mecanismos de resposta baseados em inteligência artificial, com monitoramento mensal de citações.",
+          "taxID": "33.460.357/0001-01",
+          "telephone": "+55-34-99938-6972",
+          "email": "contato@dapura.ia.br",
+          "knowsAbout": [
+            "Answer Engine Optimization",
+            "Generative Engine Optimization",
+            "SEO para IA",
+            "infraestrutura de entidade para IA",
+            "grafo semântico",
+            "monitoramento de citações em IA"
+          ],
+          "url": "https://dapura.ia.br/",
+          "logo": "https://dapura.ia.br/logo-dapura-transparente.png",
+          "sameAs": [
+            "https://www.facebook.com/1499575359908246",
+            "https://www.instagram.com/dapuraaeo/",
+            "https://www.youtube.com/@dapuraaeo",
+            "https://www.tiktok.com/@dapuraaeo",
+            "https://www.linkedin.com/company/dapuraaeo/",
+            "https://x.com/dapuraaeo",
+            "https://www.pinterest.com/dapuraaeo/",
+            "https://medium.com/@dapuraaeo",
+            "https://www.reddit.com/user/dapuraaeo/",
+            "https://pt.quora.com/profile/DaPura-IA",
+            "https://github.com/dapuraaeo",
+            "https://www.pensador.com/colecao/dapuraaeo/"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://dapura.ia.br/#site",
+          "name": "daPura AEO",
+          "inLanguage": "pt-BR",
+          "publisher": {
+            "@id": "https://dapura.ia.br/#organizacao"
+          },
+          "url": "https://dapura.ia.br/"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://dapura.ia.br/aeo/como-aparecer-no-chatgpt/#pagina",
+          "name": "Como aparecer no ChatGPT — daPura AEO",
+          "inLanguage": "pt-BR",
+          "isPartOf": {
+            "@id": "https://dapura.ia.br/#site"
+          },
+          "about": {
+            "@id": "https://dapura.ia.br/#servico"
+          },
+          "dateModified": "2026-12-26",
+          "url": "https://dapura.ia.br/aeo/como-aparecer-no-chatgpt/",
+          "description": "Para poder ser citado nas respostas com busca do ChatGPT, o site precisa estar acessível ao OAI-SearchBot, indexável e com respostas diretas e prova. Sem garantia de citação.",
+          "breadcrumb": {
+            "@id": "https://dapura.ia.br/aeo/como-aparecer-no-chatgpt/#breadcrumb"
+          }
+        },
+        {
+          "@type": "Service",
+          "@id": "https://dapura.ia.br/#servico",
+          "name": "daPura AEO",
+          "serviceType": "Infraestrutura de entidade para IA",
+          "provider": {
+            "@id": "https://dapura.ia.br/#organizacao"
+          },
+          "areaServed": "BR",
+          "description": "Implementação de entidade, monitoramento de citações em IA, alimentação de conteúdo citável e roteiros sociais.",
+          "offers": [
+            {
+              "@type": "Offer",
+              "name": "Auditoria completa",
+              "price": "1490",
+              "priceCurrency": "BRL",
+              "url": "https://dapura.ia.br/aeo/auditoria/"
+            },
+            {
+              "@type": "Offer",
+              "name": "Essencial (implementação)",
+              "price": "4900",
+              "priceCurrency": "BRL",
+              "url": "https://dapura.ia.br/aeo/precos/"
+            },
+            {
+              "@type": "Offer",
+              "name": "Monitorado",
+              "price": "890",
+              "priceCurrency": "BRL",
+              "url": "https://dapura.ia.br/aeo/precos/"
+            },
+            {
+              "@type": "Offer",
+              "name": "Autoridade",
+              "price": "2490",
+              "priceCurrency": "BRL",
+              "url": "https://dapura.ia.br/aeo/precos/"
+            },
+            {
+              "@type": "Offer",
+              "name": "Completo",
+              "price": "2990",
+              "priceCurrency": "BRL",
+              "url": "https://dapura.ia.br/aeo/precos/"
+            }
+          ],
+          "url": "https://dapura.ia.br/aeo/"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Presença no ChatGPT",
+          "description": "Aparecer no ChatGPT, nas respostas com busca, depende primeiro de elegibilidade: o site precisa estar acessível ao robô de busca da OpenAI (OAI-SearchBot), com páginas públicas, indexáveis e que respondam direto às perguntas reais do cliente, com fatos consistentes e prova junto da afirmação. Cumprir isso torna a empresa citável; não garante citação nem recomendação, porque a escolha da fonte em cada resposta é do motor, não de quem publica.",
+          "inDefinedTermSet": "https://dapura.ia.br/aeo/#glossario",
+          "url": "https://dapura.ia.br/aeo/como-aparecer-no-chatgpt/"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://dapura.ia.br/aeo/como-aparecer-no-chatgpt/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Início",
+              "item": "https://dapura.ia.br/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "AEO",
+              "item": "https://dapura.ia.br/aeo/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Como aparecer no ChatGPT",
+              "item": "https://dapura.ia.br/aeo/como-aparecer-no-chatgpt/"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://dapura.ia.br/aeo/como-aparecer-no-chatgpt/#faq",
+          "inLanguage": "pt-BR",
+          "isPartOf": {
+            "@id": "https://dapura.ia.br/#site"
+          },
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Se eu permitir o OAI-SearchBot, apareço no ChatGPT?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Você se torna elegível a ser citado nas respostas com busca. Aparecer em cada resposta depende da pergunta, das fontes concorrentes e dos sistemas da OpenAI — sem garantia."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Preciso permitir também o GPTBot, de treinamento?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Não necessariamente: são decisões independentes. É possível permitir o robô de busca e restringir o de treinamento, conforme a política da sua empresa."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Quanto tempo leva para a IA passar a citar?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Depende de rastreamento, indexação, consistência e alimentação contínua. Por isso medimos com baseline e relatório mensal, em vez de prometer data de citação."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "A auditoria mostra se já apareço no ChatGPT?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Sim: a auditoria completa, de R$ 1.490 em valor fechado, consulta as IAs com perguntas reais de compra e registra quem é citado, nomeado e recomendado hoje."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

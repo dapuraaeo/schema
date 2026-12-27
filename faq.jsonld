@@ -1,10 +1,816 @@
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
+  "@id": "https://dapura.ia.br/faq/#faq-schema",
   "inLanguage": "pt-BR",
   "mainEntity": [
-    {"@type": "Question", "name": "O que é AEO?", "acceptedAnswer": {"@type": "Answer", "text": "AEO (Answer Engine Optimization) é otimizar a presença da empresa para ser encontrada, entendida e citada por assistentes de IA."}},
-    {"@type": "Question", "name": "AEO substitui SEO?", "acceptedAnswer": {"@type": "Answer", "text": "Não. SEO trabalha para a lista de links; AEO trabalha para a resposta. Os dois se complementam."}},
-    {"@type": "Question", "name": "A daPura garante citação na IA?", "acceptedAnswer": {"@type": "Answer", "text": "Não. Ninguém controla a resposta de um assistente de IA; o trabalho aumenta a chance de citação correta e mede o resultado."}}
+    {
+      "@type": "Question",
+      "name": "O que é AEO?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Answer Engine Optimization: estruturar a empresa para ser entendida, citada e potencialmente recomendada quando o cliente pergunta a uma inteligência artificial quem contratar. É o serviço da daPura AEO, detalhado em O sistema."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O que é GEO e SEO para IA?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "GEO é Generative Engine Optimization e SEO para IA é o nome em português do mesmo território: ser encontrado e citado nas respostas geradas por IA. No Brasil, “geo seo” e “seo para ia” são os termos técnicos mais buscados; o cliente, porém, procura pela dor: como conseguir mais clientes."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "AEO é só SEO com nome novo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não. SEO disputa posição e clique na lista do Google. AEO disputa ser citado e recomendado dentro da resposta da IA, onde muitas vezes não há clique. Os dois territórios são ligados: sem indexação e sem snippet, não há citação nos recursos generativos do Google."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Para quem é a daPura AEO?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Para quem tem as dores que ela resolve, em qualquer segmento: empresa invisível para Google e IAs, dependente de anúncio, com concorrente sendo recomendado no lugar dela. A qualificação é por dor, ticket e capacidade de atender, não por nicho."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quais IAs vocês trabalham?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "As que o cliente usa para decidir: Google com AI Overviews e Modo IA, ChatGPT, Gemini, Perplexity, Microsoft Copilot, Claude e Meta AI. Cada motor tem robôs próprios de busca e citação, e a estrutura abre a porta certa para cada um."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Vocês garantem que a IA vai me recomendar?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ninguém controla a resposta de uma IA, e nenhum motor garante citação ou recomendação. Entregamos estrutura, consistência, conteúdo citável e medição honesta da evolução, mês a mês. Quem promete primeiro lugar garantido vende ilusão."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Qual a diferença entre auditoria e monitoramento?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Auditoria é a fotografia: diagnóstico pontual de quem as IAs citam, nomeiam e recomendam hoje. Monitoramento é o filme: a mesma matriz repetida todo mês, com relatório de evolução. Nos planos com monitoramento, a auditoria completa já está inclusa no monitoramento, sem pagamento à parte; avulsa, custa R$ 1.490. Veja os dois em Auditoria."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O pré-diagnóstico automático é a auditoria?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não. Ele é limitado de propósito: calcula uma leitura preliminar só das suas respostas, para você ter noção da base. A auditoria de verdade consulta as IAs com perguntas reais de compra e registra quem é recomendado."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O que a auditoria completa entrega?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "30 perguntas em 5 IAs, 3 concorrentes, análise de entidade, perfis e dados, e plano de correção. Avulsa, custa R$ 1.490, valor fechado, sem desconto e sem abatimento. Nos planos com monitoramento, essa auditoria já está inclusa no monitoramento, sem pagamento à parte."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Como o monitoramento mede resultado?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Matriz fixa de 30 perguntas reais de compra, 5 IAs e 3 concorrentes, registrando separadamente citado, nomeado e recomendado, com relatório mensal e registro datado. Número comparável, não opinião."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Em quanto tempo aparece resultado?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A implementação fica pronta em até 21 dias a partir do acesso técnico e dos dados oficiais. Citação é construção de semanas a meses, medida todo mês contra a baseline. Quem promete dias está vendendo ilusão."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Vocês fazem o site da minha empresa?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não desenvolvemos nem redesenhamos o seu site. Intervimos tecnicamente nas páginas que decidem a recomendação: página principal, pelo menos uma página de venda e o FAQ estratégico, com acesso limitado e revogável."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "E se eu não tiver site?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A entidade começa pelo perfil oficial, dados consistentes e presença nas plataformas. Site próprio fortalece e recomendamos; a direção técnica é nossa e o desenvolvimento pode ser do seu fornecedor."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "E se eu não tiver blog?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Na fase de alimentação precisamos de acesso de editor ao blog para publicar direto. Se não houver blog, ele precisa ser criado ou habilitado pelo administrador do site seguindo nossa direção técnica; até lá, os artigos são gerados e encaminhados prontos para inserção."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O que é grafo semântico, em linguagem simples?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "É organizar tudo o que existe sobre a sua empresa — nome, serviço, cidade, preço, prova, perguntas e respostas — de forma ligada e consistente, para a IA entender quem você é sem contradição. A IA recomenda quem ela entende."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O que é schema.org? Preciso dele?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "É o código que descreve os dados da empresa para as máquinas, espelhando o conteúdo visível da página. Não é exigido para busca generativa do Google nem existe schema especial para IA; é clareza de entidade e elegibilidade a destaques, parte da engenharia correta."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "llms.txt faz a IA me citar?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não. O Google declara que não usa llms.txt, inclusive nos recursos generativos, e nenhum outro motor documenta leitura como fator de citação. Publicar custa pouco; vender como chave de citação é mito."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Minha empresa entra no Wikidata?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Só com notabilidade comprovada: fontes independentes e respeitáveis com cobertura substancial. Item promocional sem fonte é apagado e queima reputação. Preparamos todas as conexões antes e associamos depois do critério atendido."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O que são os 1.000 temas?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O mapa estratégico das perguntas que o seu cliente faz antes de contratar, organizado por intenção e ligado ao grafo da empresa. Ele é entregue na implementação e ativado em calendário de conteúdo no plano Autoridade."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O que são as 52 peças mensais?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Alimentação semanal de conteúdo citável onde pessoas e IAs aprendem, adaptada a cada superfície, com supervisão e valor reais. Volume vazio é punido pelos motores; por isso cada peça responde a uma pergunta real."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Vocês nomeiam onde publicam?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Na proposta, descrevemos o que é feito e para quê, sem expor as plataformas do método. O que prometemos é a função: presença consistente onde o cliente e a IA procuram, sem propaganda disfarçada nem conta falsa."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "E as redes sociais?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No plano Completo, 20 roteiros de vídeo por mês com descrição pronta para cada rede. Seu marketing só cria e publica, sem inventar pauta toda semana. Não postamos por você."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Conteúdo feito com IA é punido?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não por si. O Google exige que cumpra as políticas de qualidade e spam: conteúdo útil, original e supervisionado é permitido; fábrica de páginas vazias em escala, não. É exatamente a nossa regra de produção."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quanto custa?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O diagnóstico instantâneo é gratuito. A auditoria completa avulsa custa R$ 1.490, valor fechado; nos planos com monitoramento ela já vem inclusa, sem pagamento à parte. A implementação Essencial custa R$ 4.900 em pagamento único. Depois: Monitorado +R$ 890/mês; Autoridade +R$ 2.490/mês, com 52 conteúdos mensais; Completo +R$ 2.990/mês, com 52 conteúdos e 20 roteiros sociais mensais. Planos mensais têm mínimo de 6 meses."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Por que 6 meses de mínimo nos planos mensais?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Porque entidade, conteúdo e citação amadurecem em meses, e o relatório precisa de série para provar evolução. Mês a mês venderia pressa, não resultado."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Como sei se o investimento se paga?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pela conta do seu ticket: quantos clientes novos por mês pagam o plano? Com margem de R$ 1.000 por cliente, 2,5 clientes pagam o Autoridade; com R$ 5.000, um cliente a cada dois meses. A conta é feita com os seus números, sem promessa de retorno."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Já pago tráfego e funciona. Preciso disso?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Continue com o tráfego: ele traz contato esta semana. A entidade faz você ser recomendado sem pagar por cada clique. Um aluga atenção; o outro constrói ativo que acumula."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Minha agência já faz marketing. E agora?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ela continua com anúncio e redes. A pergunta é outra: quando o cliente pergunta à IA quem contratar, quem ela recomenda? Se não é você, falta a camada de entidade, que é o que fazemos."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Meu concorrente é maior. Tenho chance?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A IA não recomenda só tamanho; recomenda clareza, consistência e prova. Empresa menor bem estruturada aparece na resposta onde a grande confusa não aparece. O diagnóstico instantâneo mostra a sua base; a auditoria completa mostra o caso concreto nas IAs."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Vocês têm case?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim: a DoctorAmo. Parceiros chegaram das 27 UFs, de todos os estados do Brasil, houve convite a processo público de pesquisa de preços para 741.217 habitantes, e quem chegava dizia “o GPT te indicou”, “o Google te indicou”. A operação foi descontinuada para negociação com grupo especializado em saúde. Veja em Case."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O que vocês não prometem?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não prometemos citação, posição, cliente nem prazo de recomendação, porque a resposta é da IA. Prometemos entregável contado, método, medição mensal com registro e correção contínua."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Meus dados e acessos ficam seguros?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Trabalhamos com acesso limitado e revogável, só nas páginas estratégicas e no blog na fase de alimentação. Sem acesso, entregamos o pacote técnico pronto para o seu administrador inserir e validamos depois da publicação."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Como começo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pelo diagnóstico instantâneo gratuito, que já entrega o resultado da sua base na tela. Se fizer sentido, a auditoria completa — avulsa por R$ 1.490 e já inclusa nos planos com monitoramento — e a proposta vêm com número na mesa."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Como colocar minha empresa no Google?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Com Perfil da Empresa completo, site oficial consistente e dados iguais em todos os lugares. Isso é a base; ser recomendado pela IA exige também entidade clara, conteúdo citável e prova, como mostra o blog."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Como aparecer no Google Maps?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Perfil completo, categoria correta, endereço e telefone atualizados e avaliações reais. O ranking local decide por relevância, distância e proeminência; ninguém pode garantir posição no Maps."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Minha empresa não aparece no Google. Por quê?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "As causas mais comuns são perfil incompleto, dados contraditórios, site fraco ou ausente e concorrente com presença mais consistente. A auditoria mostra a causa do seu caso com registro."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O que são AI Overviews e Modo IA?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Respostas geradas pelo Google dentro da busca, fundamentadas no índice do Search. Para ser citado nelas, a página precisa estar indexada e elegível a snippet; não existe atalho separado de SEO para IA."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Bloquear Google-Extended tira minha empresa dos AI Overviews?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não. Google-Extended controla treino e grounding fora da Busca, como o app Gemini. AI Overviews e Modo IA são controlados no Search Console e pelas regras de snippet."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "SEO tradicional ainda importa?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Importa e é a fundação: os recursos generativos do Google são enraizados nos sistemas centrais de ranking e qualidade. AEO constrói sobre essa base, não no lugar dela."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Avaliações no Google ajudam a IA a recomendar?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Avaliações reais contam para proeminência local e confiança. Avaliação inventada é proibida e destrói a entidade quando descoberta."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Preciso de página para cada cidade?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Só se houver atendimento real e conteúdo útil para aquela cidade. Página vazia por cidade é doorway, política de spam nomeada pelo Google."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O que é snippet e por que ele importa?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "É o trecho que o Google pode exibir da sua página. Página sem elegibilidade a snippet também fica fora das respostas generativas do Google."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Site lento prejudica a recomendação?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Prejudica a experiência e a elegibilidade prática, principalmente no celular. Performance boa é parte da engenharia, mas conteúdo continua central."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Como aparecer no ChatGPT?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Permitindo o robô de busca OAI-SearchBot, com página acessível, fato claro, entidade consistente e conteúdo que sustenta a afirmação. Relevância e confiabilidade decidem; ninguém garante posição."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "GPTBot e OAI-SearchBot são o mesmo robô?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não. GPTBot é treinamento; OAI-SearchBot é busca e citação no ChatGPT. Bloquear um não bloqueia o outro."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Como aparecer no Gemini?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pela fundação do Google: indexação, snippet, entidade consistente e conteúdo útil. O Gemini fundamenta respostas no índice do Search."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Como aparecer na Perplexity?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Permitindo o PerplexityBot e seus IPs, com página recuperável e passagem citável que sustente cada afirmação. A Perplexity cita fontes em toda resposta."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Como aparecer no Microsoft Copilot?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pelo Bing: Bingbot liberado, site no Bing Webmaster Tools, sitemap e IndexNow. Fora do índice do Bing, fora do Copilot."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Como aparecer no Claude?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Permitindo o Claude-SearchBot, com informação atual, título claro e fato verificável. Toda resposta do Claude com busca traz citações."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Como aparecer no Meta AI?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Permitindo meta-webindexer e, para presença máxima, meta-externalagent, com entidade consistente nos perfis e no site oficial."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "A IA lê meu site se ele depende de JavaScript?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nem todo motor documenta renderização de JavaScript. Por precisão, fato essencial vive no HTML servido pelo servidor: nome, serviço, cidade, preço, telefone e FAQ."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Conteúdo atrás de login é citado?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não como fato público. Login e paywall escondem o conteúdo dos motores; no máximo, título e resumo aparecem."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Permitir treino garante recomendação?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não. Treino e citação são coisas diferentes. Permitir treino ajuda o modelo a conhecer a entidade; recomendação depende de busca, relevância, confiança e prova."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O que é entidade, em linguagem simples?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "É a empresa como fato reconhecível: um nome, uma descrição, serviços, cidade, contato e prova, iguais em todos os lugares. Entidade confusa não é recomendada com confiança."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O que é consistência de dados?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nome, telefone, endereço, cidade e descrição idênticos no site, no Google e nas redes. Contradição fragmenta a entidade e confunde pessoa e robô."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O que é sameAs?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "É a ligação oficial entre a empresa e seus perfis verdadeiros, declarada no código da página. Ela ajuda a máquina a saber que todos aqueles perfis são a mesma empresa."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Schema FAQ ainda gera destaque no Google?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não. O destaque de FAQ foi restringido e encerrado. FAQ visível continua valioso para o cliente e para a resposta direta; vender como destaque é mito."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Schema de avaliação pode ser inventado?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nunca. Avaliação precisa ser real e capturada legitimamente. Autoavaliação é inelegível e avaliação falsa destrói confiança e entidade."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O que é painel de conhecimento?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "É o cartão de entidade que o Google exibe para empresas e pessoas reconhecidas. Ele nasce de consistência e fontes confiáveis, não de compra nem de truque."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Preciso de Wikipedia para ser recomendado?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não. Wikipedia e Wikidata exigem notabilidade com fontes independentes. A recomendação se constrói antes, com entidade, conteúdo e prova."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O que é desambiguação de entidade?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "É deixar claro qual empresa é a sua quando há nomes parecidos: dados oficiais, cidade, serviço e perfis ligados sem contradição."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Preço no site ajuda ou atrapalha?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ajuda: preço visível e atual é fato citável e qualifica o cliente antes da conversa. Preço escondido vira dúvida para pessoa e para IA."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Telefone e WhatsApp precisam estar visíveis?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim, iguais em todos os lugares. Contato oficial visível é fato de entidade e caminho de contratação ao mesmo tempo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Que conteúdo a IA cita?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Fato explícito, definição clara, evidência junto à afirmação, dado atual e resposta direta à pergunta real do cliente. Conteúdo genérico que um modelo produziria sozinho não constrói autoridade."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quantas peças por mês são necessárias?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No Autoridade e no Completo, 52 peças mensais adaptadas e supervisionadas. O número só é ativo se cada peça tiver valor real; volume vazio é punido."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O blog da minha empresa entra no serviço?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim, na alimentação: precisamos de acesso de editor para publicar direto. Sem blog, ele é criado ou habilitado seguindo nossa direção técnica."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Posso aprovar o conteúdo antes?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim, o processo de aprovação é combinado na implantação, sem travar a cadência semanal de alimentação."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Conteúdo repetido em várias plataformas prejudica?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cópia idêntica sem adaptação não constrói autoridade. Cada superfície recebe a peça adaptada ao seu formato e à sua pergunta."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Dado próprio ajuda a ser citado?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ajuda muito: estudo, número e case próprios são o conteúdo que nenhum concorrente tem e que a IA precisa citar de alguém."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "FAQ no site ajuda nas buscas e nas IAs?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ajuda como resposta direta à pergunta real, linkada às páginas do serviço. É por isso que este FAQ tem 101 perguntas estratégicas."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Autor do conteúdo importa?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Importa: autoria identificada, página sobre completa e responsável público reforçam experiência, expertise, autoridade e confiabilidade."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Com que frequência atualizar páginas?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sempre que o fato mudar: preço, serviço, cidade, contato e prova. Data de atualização só muda com mudança real."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Roteiro de vídeo entra no grafo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim: vídeo, descrição e FAQ falando a mesma pergunta ligam redes sociais, blog e página de serviço na mesma entidade."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Vocês atendem qualquer cidade?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Atendemos onde a empresa atende e onde a conta fecha: qualificação por dor, ticket e capacidade, não por segmento nem por cidade."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Preciso trocar de agência para contratar?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não. A camada de entidade convive com tráfego, redes e site existentes. Coordenamos para não haver contradição de dados."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quem da minha equipe precisa participar?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O decisor na aprovação e quem libera dados oficiais e acessos limitados. A operação mensal é nossa; seu marketing só executa roteiros no plano Completo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quais acessos vocês pedem?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Acesso técnico limitado e revogável às páginas estratégicas e, na alimentação, editor do blog. Sem acesso, entregamos pacote pronto para seu administrador."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "E se eu cancelar depois do mínimo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A fundação construída permanece sua: entidade, páginas corrigidas e mapa de temas. Monitoramento e alimentação param, e a evolução deixa de ser medida e alimentada."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Existe fidelidade escondida?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não. O mínimo de 6 meses dos planos mensais está publicado nesta página e no contrato, com o motivo declarado: construção leva meses."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "A auditoria tem desconto ou abatimento?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não. A auditoria completa avulsa custa R$ 1.490, valor fechado, preço publicado igual para todos. Nos planos com monitoramento, ela já está inclusa no monitoramento, sem pagamento à parte — não é desconto, é parte do serviço contratado."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Vocês emitem nota e contrato?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim, a contratação se formaliza em proposta e contrato com escopo, prazos e condições. Os dados oficiais da empresa entram na publicação e no contrato."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quantos clientes vocês atendem ao mesmo tempo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Capacidade protegida na estrutura inicial: até 5 implementações simultâneas e 20 clientes mensais, com fila declarada quando lotar. Qualidade antes de volume."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Como falo com a equipe agora?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pelo botão verde de WhatsApp, presente em todas as páginas, ou começando pelo diagnóstico instantâneo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O que é robots.txt?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "É o arquivo que diz a cada robô o que pode acessar. Na engenharia correta, ele abre a porta dos robôs de busca e citação e protege só áreas privadas."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O que é sitemap?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "É o mapa de URLs oficiais do site enviado ao Google e ao Bing. Ajuda descoberta e diagnóstico; não garante indexação."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O que é IndexNow?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Protocolo que avisa Bing e participantes quando uma página nasce, muda ou sai. O Google não participa. É notificação rápida, não ordem de indexação."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Meu site precisa ser rápido no celular?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim: a indexação é mobile-first e a experiência no celular conta. Conteúdo, schema e links equivalentes no mobile são regra."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Vocês usam meus dados para treinar IA?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não vendemos dados e não usamos dado de cliente fora das finalidades contratadas. O tratamento segue a Política de Privacidade e a LGPD."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O pré-diagnóstico guarda minhas respostas?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O cálculo da nota é na sua tela; com a sua autorização, os dados do formulário são registrados para a equipe falar com você sobre o resultado. Sem autorizar as notificações, o diagnóstico não é gerado. Cancelamento das notificações nas configurações do navegador ou pelo contato@dapura.ia.br, e direitos de acesso, correção e eliminação nos termos da LGPD."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Posso pedir exclusão dos meus dados?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim, nos termos da LGPD, pelo canal oficial de contato. Direitos de acesso, correção e eliminação estão na política de privacidade."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Existe técnica secreta de AEO?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não nas fontes oficiais dos motores. O que existe é engenharia correta: acesso, índice, entidade, conteúdo original, prova e medição. Segredo vendido como atalho é sinal de amadorismo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Prompt escondido na página ajuda?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não, prejudica: conteúdo que tenta manipular modelos pode perder visibilidade. É abuso proibido neste documento e neste serviço."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Por que confiar na daPura?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Porque tudo aqui é verificável: preço publicado, case com número, método declarado, limites escritos e medição mensal com registro. Precisão é o produto."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Como funciona o pré-diagnóstico instantâneo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Você preenche empresa, serviço, cidade e marca o que já existe hoje. Ao enviar, o diagnóstico aparece na própria tela, na hora: nota da base de 0 a 100, o que falta e a pergunta que o cliente faz à IA. Fazer o meu agora."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O pré-diagnóstico é preciso e verdadeiro?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ele é preciso sobre a sua base, porque calcula só das suas respostas, sem inventar dado. Ele não consulta as IAs nem promete recomendação: quem mede citação de verdade é a auditoria completa em 5 IAs, com registro datado."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Preciso autorizar notificações para ver o resultado?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim: sem autorizar as notificações, o diagnóstico não é gerado. Ao autorizar, você recebe no máximo uma notificação por dia, gratuita, com o tema e a prévia de cada publicação do blog daPura, e a equipe pode falar com você sobre o diagnóstico. Você pode cancelar quando quiser nas configurações do navegador ou pelo contato@dapura.ia.br, nos termos da Política de Privacidade e da LGPD."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Minha nota foi baixa. E agora?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Base frágil é o caso que mais ganha com estruturação: cada correção de entidade, perfil e conteúdo conta. Podemos te ajudar a melhorar esses números, começando pelo diagnóstico instantâneo e, se fizer sentido, pela auditoria completa."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Vocês cobrem Grok, DeepSeek, Alexa e agentes de IA?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim, pela mesma entidade consistente: Google AI Overviews, Modo IA, Gemini, ChatGPT, Perplexity, Copilot e Bing, Claude, Meta AI, Grok, DeepSeek, busca por voz e agentes leem fatos ligados em site, perfis e conteúdos. A medição mensal usa a matriz fixa de 30 perguntas, 5 IAs e 3 concorrentes; nenhum motor garante citação."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Como aparecer na busca por voz e no “perto de mim”?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Com entidade local completa e consistente: nome, cidade, serviço, contato e WhatsApp idênticos em site e perfis, respostas diretas às perguntas de quem procura perto e prova atual. É a mesma estrutura que alimenta as IAs de texto."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Minha empresa está pronta para agentes de IA?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Agente escolhe quem ele consegue entender e verificar: oferta, preço, cidade, contato e prova legíveis por máquina, sem ambiguidade. A implantação deixa esses fatos estruturados e consistentes."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Preciso agora: o que faço primeiro esta semana?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Comece pelo diagnóstico instantâneo nesta página e, se fizer sentido, pela auditoria completa: ela mostra onde sua empresa está em cada IA e qual correção vem primeiro, com histórico para medir a evolução e a renovação."
+      }
+    }
   ]
 }

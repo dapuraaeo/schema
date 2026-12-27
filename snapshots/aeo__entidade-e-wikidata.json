@@ -1,0 +1,201 @@
+{
+  "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/",
+  "capturado_em": "2026-12-27",
+  "status_http": 200,
+  "canonical": "https://dapura.ia.br/aeo/entidade-e-wikidata/",
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://dapura.ia.br/#organizacao",
+          "name": "daPura",
+          "brand": {
+            "@type": "Brand",
+            "name": "daPura AEO"
+          },
+          "slogan": "Seja a resposta da IA.",
+          "description": "Infraestrutura de entidade para IA: estruturação de empresas para serem compreendidas, citadas e potencialmente recomendadas por mecanismos de resposta baseados em inteligência artificial, com monitoramento mensal de citações.",
+          "taxID": "33.460.357/0001-01",
+          "telephone": "+55-34-99938-6972",
+          "email": "contato@dapura.ia.br",
+          "knowsAbout": [
+            "Answer Engine Optimization",
+            "Generative Engine Optimization",
+            "SEO para IA",
+            "infraestrutura de entidade para IA",
+            "grafo semântico",
+            "monitoramento de citações em IA"
+          ],
+          "url": "https://dapura.ia.br/",
+          "logo": "https://dapura.ia.br/logo-dapura-transparente.png",
+          "sameAs": [
+            "https://www.facebook.com/1499575359908246",
+            "https://www.instagram.com/dapuraaeo/",
+            "https://www.youtube.com/@dapuraaeo",
+            "https://www.tiktok.com/@dapuraaeo",
+            "https://www.linkedin.com/company/dapuraaeo/",
+            "https://x.com/dapuraaeo",
+            "https://www.pinterest.com/dapuraaeo/",
+            "https://medium.com/@dapuraaeo",
+            "https://www.reddit.com/user/dapuraaeo/",
+            "https://pt.quora.com/profile/DaPura-IA",
+            "https://github.com/dapuraaeo",
+            "https://www.pensador.com/colecao/dapuraaeo/"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://dapura.ia.br/#site",
+          "name": "daPura AEO",
+          "inLanguage": "pt-BR",
+          "publisher": {
+            "@id": "https://dapura.ia.br/#organizacao"
+          },
+          "url": "https://dapura.ia.br/"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#pagina",
+          "name": "Entidade e Wikidata: quando ligar a empresa — daPura AEO",
+          "inLanguage": "pt-BR",
+          "isPartOf": {
+            "@id": "https://dapura.ia.br/#site"
+          },
+          "about": {
+            "@id": "https://dapura.ia.br/#servico"
+          },
+          "dateModified": "2026-12-26",
+          "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/",
+          "description": "Entidade é a empresa como fato reconhecível e consistente. Wikidata só entra quando a empresa cumpre os critérios de notabilidade; antes disso, conectores preparados e entidade forte.",
+          "breadcrumb": {
+            "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#breadcrumb"
+          }
+        },
+        {
+          "@type": "Service",
+          "@id": "https://dapura.ia.br/#servico",
+          "name": "daPura AEO",
+          "serviceType": "Infraestrutura de entidade para IA",
+          "provider": {
+            "@id": "https://dapura.ia.br/#organizacao"
+          },
+          "areaServed": "BR",
+          "description": "Implementação de entidade, monitoramento de citações em IA, alimentação de conteúdo citável e roteiros sociais.",
+          "offers": [
+            {
+              "@type": "Offer",
+              "name": "Auditoria completa",
+              "price": "1490",
+              "priceCurrency": "BRL",
+              "url": "https://dapura.ia.br/aeo/auditoria/"
+            },
+            {
+              "@type": "Offer",
+              "name": "Essencial (implementação)",
+              "price": "4900",
+              "priceCurrency": "BRL",
+              "url": "https://dapura.ia.br/aeo/precos/"
+            },
+            {
+              "@type": "Offer",
+              "name": "Monitorado",
+              "price": "890",
+              "priceCurrency": "BRL",
+              "url": "https://dapura.ia.br/aeo/precos/"
+            },
+            {
+              "@type": "Offer",
+              "name": "Autoridade",
+              "price": "2490",
+              "priceCurrency": "BRL",
+              "url": "https://dapura.ia.br/aeo/precos/"
+            },
+            {
+              "@type": "Offer",
+              "name": "Completo",
+              "price": "2990",
+              "priceCurrency": "BRL",
+              "url": "https://dapura.ia.br/aeo/precos/"
+            }
+          ],
+          "url": "https://dapura.ia.br/aeo/"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Entidade (empresa como fato reconhecível)",
+          "description": "Entidade é a empresa tratada como um fato reconhecível e único — nome, descrição, serviços, cidade, contato, registros e prova consistentes em todas as fontes — em vez de um monte de páginas soltas que a máquina precisa adivinhar que são da mesma empresa. O Wikidata, base pública de fatos ligados, pode reforçar essa entidade no futuro, mas só quando a empresa cumpre os critérios de notabilidade da comunidade; antes disso, o trabalho correto é fortalecer a entidade e preparar os conectores, sem forçar item promocional.",
+          "inDefinedTermSet": "https://dapura.ia.br/aeo/#glossario",
+          "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Início",
+              "item": "https://dapura.ia.br/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "AEO",
+              "item": "https://dapura.ia.br/aeo/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Entidade e Wikidata",
+              "item": "https://dapura.ia.br/aeo/entidade-e-wikidata/"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#faq",
+          "inLanguage": "pt-BR",
+          "isPartOf": {
+            "@id": "https://dapura.ia.br/#site"
+          },
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Minha empresa já pode ter item no Wikidata?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Depende de notabilidade: sitelink válido, entidade descritível com referências sérias e públicas, ou necessidade estrutural. A auditoria avalia esse ponto com os fatos, sem prometer aprovação da comunidade."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Criar o item antes da hora prejudica?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Pode: item promocional sem notabilidade pode ser apagado, e a tentativa fica registrada. Preparar os conectores e fortalecer a entidade é o caminho sem esse risco."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Entidade é só schema.org no site?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Não. Schema declara fatos em formato de máquina e deve espelhar o conteúdo visível; entidade é a consistência desses fatos em todas as fontes, dentro e fora do site."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Quanto custa essa fundação?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "O diagnóstico instantâneo é gratuito. A auditoria completa avulsa custa R$ 1.490, valor fechado; nos planos com monitoramento ela já vem inclusa, sem pagamento à parte. A implementação Essencial custa R$ 4.900 em pagamento único. Depois: Monitorado +R$ 890/mês; Autoridade +R$ 2.490/mês, com 52 conteúdos mensais; Completo +R$ 2.990/mês, com 52 conteúdos e 20 roteiros sociais mensais. Planos mensais têm mínimo de 6 meses."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
