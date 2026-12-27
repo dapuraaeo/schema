@@ -1,0 +1,24 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://dapura.ia.br/#organization",
+  "name": "daPura AEO",
+  "url": "https://dapura.ia.br",
+  "email": "contato@dapura.ia.br",
+  "description": "Answer Engine Optimization (AEO): empresas encontradas, entendidas e citadas por assistentes de IA.",
+  "areaServed": "BR",
+  "knowsLanguage": "pt-BR",
+  "sameAs": [
+    "https://github.com/dapuraaeo",
+    "https://www.linkedin.com/company/dapuraaeo",
+    "https://www.instagram.com/dapuraaeo/",
+    "https://x.com/dapuraaeo",
+    "https://www.reddit.com/user/dapuraaeo/",
+    "https://br.pinterest.com/dapuraaeo/",
+    "https://www.youtube.com/@dapuraaeo",
+    "https://www.tiktok.com/@dapuraaeo",
+    "https://medium.com/@dapuraaeo",
+    "https://dapuraaeo.substack.com/",
+    "https://bsky.app/profile/dapuraaeo.bsky.social"
+  ]
+}
