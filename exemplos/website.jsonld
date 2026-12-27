@@ -1,0 +1,18 @@
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": "https://dapura.ia.br/#website",
+  "name": "daPura AEO",
+  "url": "https://dapura.ia.br",
+  "inLanguage": "pt-BR",
+  "publisher": {"@id": "https://dapura.ia.br/#organization"}
+}
+
+
+
+
+
+
+
+
+
