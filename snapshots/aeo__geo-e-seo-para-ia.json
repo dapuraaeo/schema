@@ -1,0 +1,201 @@
+{
+  "url": "https://dapura.ia.br/aeo/geo-e-seo-para-ia/",
+  "capturado_em": "2026-12-27",
+  "status_http": 200,
+  "canonical": "https://dapura.ia.br/aeo/geo-e-seo-para-ia/",
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://dapura.ia.br/#organizacao",
+          "name": "daPura",
+          "brand": {
+            "@type": "Brand",
+            "name": "daPura AEO"
+          },
+          "slogan": "Seja a resposta da IA.",
+          "description": "Infraestrutura de entidade para IA: estruturação de empresas para serem compreendidas, citadas e potencialmente recomendadas por mecanismos de resposta baseados em inteligência artificial, com monitoramento mensal de citações.",
+          "taxID": "33.460.357/0001-01",
+          "telephone": "+55-34-99938-6972",
+          "email": "contato@dapura.ia.br",
+          "knowsAbout": [
+            "Answer Engine Optimization",
+            "Generative Engine Optimization",
+            "SEO para IA",
+            "infraestrutura de entidade para IA",
+            "grafo semântico",
+            "monitoramento de citações em IA"
+          ],
+          "url": "https://dapura.ia.br/",
+          "logo": "https://dapura.ia.br/logo-dapura-transparente.png",
+          "sameAs": [
+            "https://www.facebook.com/1499575359908246",
+            "https://www.instagram.com/dapuraaeo/",
+            "https://www.youtube.com/@dapuraaeo",
+            "https://www.tiktok.com/@dapuraaeo",
+            "https://www.linkedin.com/company/dapuraaeo/",
+            "https://x.com/dapuraaeo",
+            "https://www.pinterest.com/dapuraaeo/",
+            "https://medium.com/@dapuraaeo",
+            "https://www.reddit.com/user/dapuraaeo/",
+            "https://pt.quora.com/profile/DaPura-IA",
+            "https://github.com/dapuraaeo",
+            "https://www.pensador.com/colecao/dapuraaeo/"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://dapura.ia.br/#site",
+          "name": "daPura AEO",
+          "inLanguage": "pt-BR",
+          "publisher": {
+            "@id": "https://dapura.ia.br/#organizacao"
+          },
+          "url": "https://dapura.ia.br/"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://dapura.ia.br/aeo/geo-e-seo-para-ia/#pagina",
+          "name": "GEO e SEO para IA: diferença para AEO — daPura AEO",
+          "inLanguage": "pt-BR",
+          "isPartOf": {
+            "@id": "https://dapura.ia.br/#site"
+          },
+          "about": {
+            "@id": "https://dapura.ia.br/#servico"
+          },
+          "dateModified": "2026-12-26",
+          "url": "https://dapura.ia.br/aeo/geo-e-seo-para-ia/",
+          "description": "GEO é a elegibilidade de uma fonte ser usada e citada em respostas generativas; SEO para IA é o nome guarda-chuva em português. Hierarquia precisa, sem equivalência imprecisa.",
+          "breadcrumb": {
+            "@id": "https://dapura.ia.br/aeo/geo-e-seo-para-ia/#breadcrumb"
+          }
+        },
+        {
+          "@type": "Service",
+          "@id": "https://dapura.ia.br/#servico",
+          "name": "daPura AEO",
+          "serviceType": "Infraestrutura de entidade para IA",
+          "provider": {
+            "@id": "https://dapura.ia.br/#organizacao"
+          },
+          "areaServed": "BR",
+          "description": "Implementação de entidade, monitoramento de citações em IA, alimentação de conteúdo citável e roteiros sociais.",
+          "offers": [
+            {
+              "@type": "Offer",
+              "name": "Auditoria completa",
+              "price": "1490",
+              "priceCurrency": "BRL",
+              "url": "https://dapura.ia.br/aeo/auditoria/"
+            },
+            {
+              "@type": "Offer",
+              "name": "Essencial (implementação)",
+              "price": "4900",
+              "priceCurrency": "BRL",
+              "url": "https://dapura.ia.br/aeo/precos/"
+            },
+            {
+              "@type": "Offer",
+              "name": "Monitorado",
+              "price": "890",
+              "priceCurrency": "BRL",
+              "url": "https://dapura.ia.br/aeo/precos/"
+            },
+            {
+              "@type": "Offer",
+              "name": "Autoridade",
+              "price": "2490",
+              "priceCurrency": "BRL",
+              "url": "https://dapura.ia.br/aeo/precos/"
+            },
+            {
+              "@type": "Offer",
+              "name": "Completo",
+              "price": "2990",
+              "priceCurrency": "BRL",
+              "url": "https://dapura.ia.br/aeo/precos/"
+            }
+          ],
+          "url": "https://dapura.ia.br/aeo/"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "GEO (Generative Engine Optimization)",
+          "description": "GEO (Generative Engine Optimization) é a otimização da elegibilidade de uma fonte ser recuperada, usada como base (grounding) e citada em respostas geradas por IA. “SEO para IA” é o nome guarda-chuva usado em português para esse território inteiro — AEO, GEO e a presença nas respostas de IA. Os três termos se sobrepõem muito e compartilham a mesma base técnica; tratá-los como sinônimos perfeitos ou como disciplinas isoladas é impreciso, e nenhum deles vem com garantia de citação.",
+          "inDefinedTermSet": "https://dapura.ia.br/aeo/#glossario",
+          "url": "https://dapura.ia.br/aeo/geo-e-seo-para-ia/"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://dapura.ia.br/aeo/geo-e-seo-para-ia/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Início",
+              "item": "https://dapura.ia.br/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "AEO",
+              "item": "https://dapura.ia.br/aeo/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "GEO e SEO para IA",
+              "item": "https://dapura.ia.br/aeo/geo-e-seo-para-ia/"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://dapura.ia.br/aeo/geo-e-seo-para-ia/#faq",
+          "inLanguage": "pt-BR",
+          "isPartOf": {
+            "@id": "https://dapura.ia.br/#site"
+          },
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "AEO e GEO são a mesma coisa?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Não são sinônimos perfeitos: AEO nomeia o objetivo de ser a resposta; GEO, a elegibilidade da fonte ser usada e citada na resposta generativa. O trabalho prático se sobrepõe quase todo."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "“SEO para IA” é termo oficial dos motores?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "É o nome guarda-chuva usado em português para esse território. Os motores documentam os próprios recursos e robôs; nenhum deles vende um selo chamado SEO para IA."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Preciso contratar AEO e GEO separados?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Não. Na daPura é um sistema só: implementação de entidade, conteúdo citável e monitoramento mensal. Separar os rótulos em dois contratos seria cobrar duas vezes pela mesma base."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "GEO garante citação no Copilot ou no Google?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Não. Elegibilidade não é garantia: nenhum motor promete citar ou recomendar uma fonte específica. O que se entrega é estrutura, consistência e medição honesta."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

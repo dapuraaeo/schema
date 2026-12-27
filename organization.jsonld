@@ -1,24 +1,38 @@
 {
   "@context": "https://schema.org",
   "@type": "Organization",
-  "@id": "https://dapura.ia.br/#organization",
-  "name": "daPura AEO",
-  "url": "https://dapura.ia.br",
-  "email": "contato@dapura.ia.br",
-  "description": "Answer Engine Optimization (AEO): empresas encontradas, entendidas e citadas por assistentes de IA.",
-  "areaServed": "BR",
-  "knowsLanguage": "pt-BR",
+  "@id": "https://dapura.ia.br/#organizacao",
+  "name": "daPura",
+  "brand": {
+    "@type": "Brand",
+    "name": "daPura AEO"
+  },
+  "slogan": "Seja a resposta da IA.",
+  "description": "Infraestrutura de entidade para IA: estruturação de empresas para serem compreendidas, citadas e potencialmente recomendadas por mecanismos de resposta baseados em inteligência artificial, com monitoramento mensal de citações.",
+  "taxID": "33.460.357/0001-01",
+  "telephone": "+55-34-99938-6972",
+  "knowsAbout": [
+    "Answer Engine Optimization",
+    "Generative Engine Optimization",
+    "SEO para IA",
+    "infraestrutura de entidade para IA",
+    "grafo semântico",
+    "monitoramento de citações em IA"
+  ],
+  "url": "https://dapura.ia.br/",
+  "logo": "https://dapura.ia.br/logo-dapura-transparente.png",
   "sameAs": [
-    "https://github.com/dapuraaeo",
-    "https://www.linkedin.com/company/dapuraaeo",
+    "https://www.facebook.com/1499575359908246",
     "https://www.instagram.com/dapuraaeo/",
-    "https://x.com/dapuraaeo",
-    "https://www.reddit.com/user/dapuraaeo/",
-    "https://br.pinterest.com/dapuraaeo/",
     "https://www.youtube.com/@dapuraaeo",
     "https://www.tiktok.com/@dapuraaeo",
+    "https://www.linkedin.com/company/dapuraaeo/",
+    "https://x.com/dapuraaeo",
+    "https://www.pinterest.com/dapuraaeo/",
     "https://medium.com/@dapuraaeo",
-    "https://dapuraaeo.substack.com/",
-    "https://bsky.app/profile/dapuraaeo.bsky.social"
+    "https://www.reddit.com/user/dapuraaeo/",
+    "https://pt.quora.com/profile/DaPura-IA",
+    "https://github.com/dapuraaeo",
+    "https://www.pensador.com/colecao/dapuraaeo/"
   ]
 }

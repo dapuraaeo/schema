@@ -1,10 +1,50 @@
 {
   "@context": "https://schema.org",
   "@type": "Service",
-  "name": "Answer Engine Optimization (AEO)",
-  "serviceType": "AEO",
-  "url": "https://dapura.ia.br/planos/",
-  "provider": {"@id": "https://dapura.ia.br/#organization"},
+  "@id": "https://dapura.ia.br/#servico",
+  "name": "daPura AEO",
+  "serviceType": "Infraestrutura de entidade para IA",
+  "provider": {
+    "@id": "https://dapura.ia.br/#organizacao"
+  },
   "areaServed": "BR",
-  "description": "Auditoria, identidade de entidade, estrutura legível por máquina, conteúdo em formato de resposta, presença consistente e medição de citações em assistentes de IA."
+  "description": "Implementação de entidade, monitoramento de citações em IA, alimentação de conteúdo citável e roteiros sociais.",
+  "offers": [
+    {
+      "@type": "Offer",
+      "name": "Auditoria completa",
+      "price": "1490",
+      "priceCurrency": "BRL",
+      "url": "https://dapura.ia.br/aeo/auditoria/"
+    },
+    {
+      "@type": "Offer",
+      "name": "Essencial",
+      "price": "4900",
+      "priceCurrency": "BRL",
+      "url": "https://dapura.ia.br/aeo/precos/"
+    },
+    {
+      "@type": "Offer",
+      "name": "Monitorado",
+      "price": "890",
+      "priceCurrency": "BRL",
+      "url": "https://dapura.ia.br/aeo/precos/"
+    },
+    {
+      "@type": "Offer",
+      "name": "Autoridade",
+      "price": "2490",
+      "priceCurrency": "BRL",
+      "url": "https://dapura.ia.br/aeo/precos/"
+    },
+    {
+      "@type": "Offer",
+      "name": "Completo",
+      "price": "2990",
+      "priceCurrency": "BRL",
+      "url": "https://dapura.ia.br/aeo/precos/"
+    }
+  ],
+  "url": "https://dapura.ia.br/aeo/"
 }
