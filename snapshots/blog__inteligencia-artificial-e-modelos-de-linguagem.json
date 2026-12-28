@@ -1,0 +1,94 @@
+{
+  "url": "https://dapura.ia.br/blog/inteligencia-artificial-e-modelos-de-linguagem/",
+  "capturado_em": "2026-12-28",
+  "status_http": 200,
+  "canonical": "https://dapura.ia.br/blog/inteligencia-artificial-e-modelos-de-linguagem/",
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "CollectionPage",
+          "@id": "https://dapura.ia.br/blog/inteligencia-artificial-e-modelos-de-linguagem/#pagina",
+          "name": "Inteligência artificial e modelos de linguagem",
+          "inLanguage": "pt-BR",
+          "url": "https://dapura.ia.br/blog/inteligencia-artificial-e-modelos-de-linguagem/",
+          "isPartOf": {
+            "@id": "https://dapura.ia.br/#site"
+          },
+          "about": {
+            "@type": "Thing",
+            "name": "Inteligência artificial e modelos de linguagem"
+          },
+          "dateModified": "2026-12-27",
+          "author": {
+            "@type": "Organization",
+            "name": "daPura AEO",
+            "url": "https://dapura.ia.br/"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Início",
+              "item": "https://dapura.ia.br/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Blog",
+              "item": "https://dapura.ia.br/blog/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Inteligência artificial e modelos de linguagem",
+              "item": "https://dapura.ia.br/blog/inteligencia-artificial-e-modelos-de-linguagem/"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://dapura.ia.br/blog/inteligencia-artificial-e-modelos-de-linguagem/#faq",
+          "url": "https://dapura.ia.br/blog/inteligencia-artificial-e-modelos-de-linguagem/",
+          "inLanguage": "pt-BR",
+          "author": {
+            "@type": "Organization",
+            "name": "daPura AEO",
+            "url": "https://dapura.ia.br/"
+          },
+          "dateModified": "2026-12-27",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "A IA lê o site da minha empresa em tempo real?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Depende do sistema e da pergunta. Com busca ativada, sistemas recuperam páginas na hora ou de índices próprios; sem busca, respondem do conhecimento do treinamento. São caminhos diferentes, com controles diferentes."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Por que a IA afirma coisas erradas sobre empresas?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Porque gera texto plausível a partir de padrões e de fontes recuperadas, sem garantia de verdade. Dados desatualizados, homônimos e fontes fracas aumentam o erro; por isso a correção deve ser feita na fonte publicada."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Bloquear o treinamento tira a empresa das respostas?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Não necessariamente. Rastreadores de treinamento e rastreadores de busca são agentes distintos, com configurações independentes, como documentam OpenAI e Perplexity."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

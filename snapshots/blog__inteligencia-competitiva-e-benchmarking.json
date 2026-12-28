@@ -1,0 +1,94 @@
+{
+  "url": "https://dapura.ia.br/blog/inteligencia-competitiva-e-benchmarking/",
+  "capturado_em": "2026-12-28",
+  "status_http": 200,
+  "canonical": "https://dapura.ia.br/blog/inteligencia-competitiva-e-benchmarking/",
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "CollectionPage",
+          "@id": "https://dapura.ia.br/blog/inteligencia-competitiva-e-benchmarking/#pagina",
+          "name": "Inteligência competitiva e benchmarking",
+          "inLanguage": "pt-BR",
+          "url": "https://dapura.ia.br/blog/inteligencia-competitiva-e-benchmarking/",
+          "isPartOf": {
+            "@id": "https://dapura.ia.br/#site"
+          },
+          "about": {
+            "@type": "Thing",
+            "name": "Inteligência competitiva e benchmarking"
+          },
+          "dateModified": "2026-12-27",
+          "author": {
+            "@type": "Organization",
+            "name": "daPura AEO",
+            "url": "https://dapura.ia.br/"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Início",
+              "item": "https://dapura.ia.br/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Blog",
+              "item": "https://dapura.ia.br/blog/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Inteligência competitiva e benchmarking",
+              "item": "https://dapura.ia.br/blog/inteligencia-competitiva-e-benchmarking/"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://dapura.ia.br/blog/inteligencia-competitiva-e-benchmarking/#faq",
+          "url": "https://dapura.ia.br/blog/inteligencia-competitiva-e-benchmarking/",
+          "inLanguage": "pt-BR",
+          "author": {
+            "@type": "Organization",
+            "name": "daPura AEO",
+            "url": "https://dapura.ia.br/"
+          },
+          "dateModified": "2026-12-27",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Benchmarking é copiar o concorrente?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Não. É observar publicamente onde e por que ele aparece, para decidir a própria intervenção. Copiar texto, prova ou posicionamento é outra coisa — e não constrói entidade própria."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Como escolho os concorrentes a observar?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Pelas perguntas do cliente: quem é mencionado, citado e recomendado quando ele procura a solução. Esse conjunto pode incluir alternativas indiretas que não são concorrentes formais do setor."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Posso estimar quanto o concorrente fatura?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Só como estimativa rotulada, com premissas declaradas a partir de dados públicos como preços. Receita real de concorrente não é dado público e não deve ser apresentada como fato."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

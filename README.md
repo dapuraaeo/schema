@@ -7,7 +7,7 @@ A empresa é **daPura** (Organization), o serviço é **daPura AEO** (Service), 
 | WebSite | https://dapura.ia.br/#site |
 | Service | https://dapura.ia.br/#servico |
 
-Os arquivos organization.jsonld, service.jsonld, faq.jsonld e exemplos/website.jsonld reproduzem os respectivos nós observados no HTML em 27/12/2026 (o FAQ recebe ID absoluto equivalente ao relativo). A pasta snapshots conserva os blocos originais das 15 páginas. O exemplo BlogPosting é estritamente didático, não um artigo publicado.
+Os arquivos organization.jsonld, service.jsonld, faq.jsonld e exemplos/website.jsonld reproduzem os respectivos nós observados no HTML em 28/12/2026 (o FAQ recebe ID absoluto equivalente ao relativo). A pasta snapshots conserva os blocos originais das 32 páginas do sitemap, incluindo 16 páginas-pilar e o Observatório. O exemplo BlogPosting é estritamente didático, não um artigo publicado.
 
 - Serviço: https://dapura.ia.br/aeo/
 - Planos: https://dapura.ia.br/aeo/precos/
@@ -17,3 +17,6 @@ Os arquivos organization.jsonld, service.jsonld, faq.jsonld e exemplos/website.j
 - Wikidata: conector preparado; nenhum item ou QID da empresa nesta etapa.
 
 Validar JSON, correspondência com texto visível, consistência dos IDs e links, antes de qualquer release. Schema não garante citação ou posição. Documentação oficial: https://developers.google.com/search/docs/fundamentals/ai-optimization-guide e https://schema.org/.
+
+## Biblioteca temática
+[Mapa dos 16 pilares](https://github.com/dapuraaeo/blog/blob/main/pilares/README.md). Cada pilar tem CollectionPage, BreadcrumbList e FAQPage com três perguntas; as 48 perguntas locais são adicionais ao FAQ central de 101. O site é a fonte canônica. O autor declarado nos pilares ainda utiliza nome/URL em vez de @id: preservar no snapshot e recomendar alinhamento futuro ao ID institucional, não inventar marcação. Observatório: corrigir em futura implantação a descrição WebPage atualmente reaproveitada do blog.

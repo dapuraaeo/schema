@@ -1,0 +1,94 @@
+{
+  "url": "https://dapura.ia.br/blog/monitoramento-e-mensuracao-de-visibilidade/",
+  "capturado_em": "2026-12-28",
+  "status_http": 200,
+  "canonical": "https://dapura.ia.br/blog/monitoramento-e-mensuracao-de-visibilidade/",
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "CollectionPage",
+          "@id": "https://dapura.ia.br/blog/monitoramento-e-mensuracao-de-visibilidade/#pagina",
+          "name": "Monitoramento e mensuração de visibilidade",
+          "inLanguage": "pt-BR",
+          "url": "https://dapura.ia.br/blog/monitoramento-e-mensuracao-de-visibilidade/",
+          "isPartOf": {
+            "@id": "https://dapura.ia.br/#site"
+          },
+          "about": {
+            "@type": "Thing",
+            "name": "Monitoramento e mensuração de visibilidade"
+          },
+          "dateModified": "2026-12-27",
+          "author": {
+            "@type": "Organization",
+            "name": "daPura AEO",
+            "url": "https://dapura.ia.br/"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Início",
+              "item": "https://dapura.ia.br/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Blog",
+              "item": "https://dapura.ia.br/blog/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Monitoramento e mensuração de visibilidade",
+              "item": "https://dapura.ia.br/blog/monitoramento-e-mensuracao-de-visibilidade/"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://dapura.ia.br/blog/monitoramento-e-mensuracao-de-visibilidade/#faq",
+          "url": "https://dapura.ia.br/blog/monitoramento-e-mensuracao-de-visibilidade/",
+          "inLanguage": "pt-BR",
+          "author": {
+            "@type": "Organization",
+            "name": "daPura AEO",
+            "url": "https://dapura.ia.br/"
+          },
+          "dateModified": "2026-12-27",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Por que a baseline precisa vir antes da publicação?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Porque ela registra o ponto de partida nas mesmas perguntas e sistemas. Sem baseline, qualquer presença posterior pode ser variação do sistema, e a evolução não pode ser demonstrada."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Com que frequência devo monitorar?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Com frequência regular e método constante, definida antes e mantida entre rodadas. O essencial é comparabilidade: mesmas perguntas, mesmos critérios, registro datado."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Visibilidade em IA é o mesmo que venda?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Não. Presença, citação, clique, contato e venda são etapas distintas. Cada uma deve ser medida separadamente, e a ligação entre elas exige evidência, não suposição."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

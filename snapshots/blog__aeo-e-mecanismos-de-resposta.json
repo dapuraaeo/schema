@@ -1,0 +1,94 @@
+{
+  "url": "https://dapura.ia.br/blog/aeo-e-mecanismos-de-resposta/",
+  "capturado_em": "2026-12-28",
+  "status_http": 200,
+  "canonical": "https://dapura.ia.br/blog/aeo-e-mecanismos-de-resposta/",
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "CollectionPage",
+          "@id": "https://dapura.ia.br/blog/aeo-e-mecanismos-de-resposta/#pagina",
+          "name": "AEO e mecanismos de resposta",
+          "inLanguage": "pt-BR",
+          "url": "https://dapura.ia.br/blog/aeo-e-mecanismos-de-resposta/",
+          "isPartOf": {
+            "@id": "https://dapura.ia.br/#site"
+          },
+          "about": {
+            "@type": "Thing",
+            "name": "AEO e mecanismos de resposta"
+          },
+          "dateModified": "2026-12-27",
+          "author": {
+            "@type": "Organization",
+            "name": "daPura AEO",
+            "url": "https://dapura.ia.br/"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Início",
+              "item": "https://dapura.ia.br/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Blog",
+              "item": "https://dapura.ia.br/blog/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "AEO e mecanismos de resposta",
+              "item": "https://dapura.ia.br/blog/aeo-e-mecanismos-de-resposta/"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://dapura.ia.br/blog/aeo-e-mecanismos-de-resposta/#faq",
+          "url": "https://dapura.ia.br/blog/aeo-e-mecanismos-de-resposta/",
+          "inLanguage": "pt-BR",
+          "author": {
+            "@type": "Organization",
+            "name": "daPura AEO",
+            "url": "https://dapura.ia.br/"
+          },
+          "dateModified": "2026-12-27",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "AEO garante que a IA vai citar minha empresa?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Não. AEO aumenta a elegibilidade — ser encontrável, compreensível e atribuível. A decisão de citar ou recomendar é do sistema que responde, varia por pergunta e por momento, e nenhuma técnica honesta pode garanti-la."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Qual a diferença entre AEO, GEO e SEO?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "SEO trata da presença nos resultados de busca. GEO trata da visibilidade dentro de respostas generativas. AEO trata da preparação da entidade e das respostas para mecanismos que respondem diretamente. Os três compartilham base técnica, mas medem resultados diferentes."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Por onde uma empresa começa no AEO?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Pela entidade e pelas perguntas: definir quem é a empresa sem ambiguidade, responder em texto visível às perguntas comerciais reais e garantir que os rastreadores consigam acessar essas páginas."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
