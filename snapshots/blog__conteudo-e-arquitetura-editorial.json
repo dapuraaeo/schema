@@ -1,0 +1,94 @@
+{
+  "url": "https://dapura.ia.br/blog/conteudo-e-arquitetura-editorial/",
+  "capturado_em": "2026-12-28",
+  "status_http": 200,
+  "canonical": "https://dapura.ia.br/blog/conteudo-e-arquitetura-editorial/",
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "CollectionPage",
+          "@id": "https://dapura.ia.br/blog/conteudo-e-arquitetura-editorial/#pagina",
+          "name": "Conteúdo e arquitetura editorial",
+          "inLanguage": "pt-BR",
+          "url": "https://dapura.ia.br/blog/conteudo-e-arquitetura-editorial/",
+          "isPartOf": {
+            "@id": "https://dapura.ia.br/#site"
+          },
+          "about": {
+            "@type": "Thing",
+            "name": "Conteúdo e arquitetura editorial"
+          },
+          "dateModified": "2026-12-27",
+          "author": {
+            "@type": "Organization",
+            "name": "daPura AEO",
+            "url": "https://dapura.ia.br/"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Início",
+              "item": "https://dapura.ia.br/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Blog",
+              "item": "https://dapura.ia.br/blog/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Conteúdo e arquitetura editorial",
+              "item": "https://dapura.ia.br/blog/conteudo-e-arquitetura-editorial/"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://dapura.ia.br/blog/conteudo-e-arquitetura-editorial/#faq",
+          "url": "https://dapura.ia.br/blog/conteudo-e-arquitetura-editorial/",
+          "inLanguage": "pt-BR",
+          "author": {
+            "@type": "Organization",
+            "name": "daPura AEO",
+            "url": "https://dapura.ia.br/"
+          },
+          "dateModified": "2026-12-27",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "O que é uma página-pilar?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "É a página ampla de um eixo temático: define o conceito, organiza os subtemas, responde às perguntas centrais e liga os conteúdos subordinados, o FAQ e a página de serviço relacionada."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Quantidade de conteúdo importa mais que arquitetura?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Não. Volume sem arquitetura gera duplicação e canibalização. Primeiro o mapa de intenções e eixos; depois a produção, página a página, cada uma com intenção própria."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "A resposta deve vir no início do texto?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Sim, para a pergunta principal da página. A resposta direta no início ajuda o leitor e torna o trecho recuperável por mecanismos de resposta; o desenvolvimento, a evidência e as ressalvas vêm em seguida."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

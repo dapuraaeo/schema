@@ -1,0 +1,94 @@
+{
+  "url": "https://dapura.ia.br/blog/engenharia-semantica-e-web-semantica/",
+  "capturado_em": "2026-12-28",
+  "status_http": 200,
+  "canonical": "https://dapura.ia.br/blog/engenharia-semantica-e-web-semantica/",
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "CollectionPage",
+          "@id": "https://dapura.ia.br/blog/engenharia-semantica-e-web-semantica/#pagina",
+          "name": "Engenharia semântica e Web Semântica",
+          "inLanguage": "pt-BR",
+          "url": "https://dapura.ia.br/blog/engenharia-semantica-e-web-semantica/",
+          "isPartOf": {
+            "@id": "https://dapura.ia.br/#site"
+          },
+          "about": {
+            "@type": "Thing",
+            "name": "Engenharia semântica e Web Semântica"
+          },
+          "dateModified": "2026-12-27",
+          "author": {
+            "@type": "Organization",
+            "name": "daPura AEO",
+            "url": "https://dapura.ia.br/"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Início",
+              "item": "https://dapura.ia.br/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Blog",
+              "item": "https://dapura.ia.br/blog/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Engenharia semântica e Web Semântica",
+              "item": "https://dapura.ia.br/blog/engenharia-semantica-e-web-semantica/"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://dapura.ia.br/blog/engenharia-semantica-e-web-semantica/#faq",
+          "url": "https://dapura.ia.br/blog/engenharia-semantica-e-web-semantica/",
+          "inLanguage": "pt-BR",
+          "author": {
+            "@type": "Organization",
+            "name": "daPura AEO",
+            "url": "https://dapura.ia.br/"
+          },
+          "dateModified": "2026-12-27",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Engenharia semântica é o mesmo que dados estruturados?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Não. Dados estruturados são uma forma de declarar parte do modelo na página. A engenharia semântica é o desenho anterior: entidades, conceitos, relações e identificadores que depois são declarados em texto, links e marcação."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Uma empresa pequena precisa disso?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Precisa da versão proporcional: ficha canônica da entidade, nomes consistentes, serviços e perguntas organizados e relações explícitas. O tamanho do modelo acompanha o tamanho da presença, não o contrário."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Semântica garante citação por IA?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Não. Ela reduz ambiguidade e melhora a compreensão da entidade, o que aumenta a elegibilidade. A citação continua sendo decisão do sistema que responde, a cada pergunta."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

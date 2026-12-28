@@ -1,0 +1,94 @@
+{
+  "url": "https://dapura.ia.br/blog/recuperacao-e-processamento-da-informacao/",
+  "capturado_em": "2026-12-28",
+  "status_http": 200,
+  "canonical": "https://dapura.ia.br/blog/recuperacao-e-processamento-da-informacao/",
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "CollectionPage",
+          "@id": "https://dapura.ia.br/blog/recuperacao-e-processamento-da-informacao/#pagina",
+          "name": "Recuperação e processamento da informação",
+          "inLanguage": "pt-BR",
+          "url": "https://dapura.ia.br/blog/recuperacao-e-processamento-da-informacao/",
+          "isPartOf": {
+            "@id": "https://dapura.ia.br/#site"
+          },
+          "about": {
+            "@type": "Thing",
+            "name": "Recuperação e processamento da informação"
+          },
+          "dateModified": "2026-12-27",
+          "author": {
+            "@type": "Organization",
+            "name": "daPura AEO",
+            "url": "https://dapura.ia.br/"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Início",
+              "item": "https://dapura.ia.br/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Blog",
+              "item": "https://dapura.ia.br/blog/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Recuperação e processamento da informação",
+              "item": "https://dapura.ia.br/blog/recuperacao-e-processamento-da-informacao/"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://dapura.ia.br/blog/recuperacao-e-processamento-da-informacao/#faq",
+          "url": "https://dapura.ia.br/blog/recuperacao-e-processamento-da-informacao/",
+          "inLanguage": "pt-BR",
+          "author": {
+            "@type": "Organization",
+            "name": "daPura AEO",
+            "url": "https://dapura.ia.br/"
+          },
+          "dateModified": "2026-12-27",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Qual a diferença entre recuperação e classificação?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Recuperação seleciona os candidatos relevantes numa coleção grande. Classificação ordena esses candidatos para entrega. Na busca generativa, há ainda a geração da resposta a partir dos trechos recuperados."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Por que trechos autossuficientes importam?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Porque sistemas recuperam e citam trechos, não necessariamente a página inteira. Um trecho que nomeia entidade e conceito e responde sozinho pode ser usado sem distorção fora de contexto."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Se minha página está indexada, ela será citada?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Não necessariamente. Indexação e recuperação tornam a página considerável; a citação depende da pergunta, das outras fontes recuperadas e da síntese do sistema que responde."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

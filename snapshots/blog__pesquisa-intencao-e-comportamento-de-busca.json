@@ -1,0 +1,94 @@
+{
+  "url": "https://dapura.ia.br/blog/pesquisa-intencao-e-comportamento-de-busca/",
+  "capturado_em": "2026-12-28",
+  "status_http": 200,
+  "canonical": "https://dapura.ia.br/blog/pesquisa-intencao-e-comportamento-de-busca/",
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "CollectionPage",
+          "@id": "https://dapura.ia.br/blog/pesquisa-intencao-e-comportamento-de-busca/#pagina",
+          "name": "Pesquisa, intenção e comportamento de busca",
+          "inLanguage": "pt-BR",
+          "url": "https://dapura.ia.br/blog/pesquisa-intencao-e-comportamento-de-busca/",
+          "isPartOf": {
+            "@id": "https://dapura.ia.br/#site"
+          },
+          "about": {
+            "@type": "Thing",
+            "name": "Pesquisa, intenção e comportamento de busca"
+          },
+          "dateModified": "2026-12-27",
+          "author": {
+            "@type": "Organization",
+            "name": "daPura AEO",
+            "url": "https://dapura.ia.br/"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Início",
+              "item": "https://dapura.ia.br/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Blog",
+              "item": "https://dapura.ia.br/blog/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Pesquisa, intenção e comportamento de busca",
+              "item": "https://dapura.ia.br/blog/pesquisa-intencao-e-comportamento-de-busca/"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://dapura.ia.br/blog/pesquisa-intencao-e-comportamento-de-busca/#faq",
+          "url": "https://dapura.ia.br/blog/pesquisa-intencao-e-comportamento-de-busca/",
+          "inLanguage": "pt-BR",
+          "author": {
+            "@type": "Organization",
+            "name": "daPura AEO",
+            "url": "https://dapura.ia.br/"
+          },
+          "dateModified": "2026-12-27",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "O que é intenção de busca, em uma frase?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "É o objetivo por trás da consulta: o que a pessoa quer conseguir ao pesquisar. É a intenção que define se a boa resposta é uma definição, uma comparação, um preço ou um contato."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Preciso de uma página para cada palavra-chave?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Não. Precisa de uma página principal para cada intenção relevante. Variações de formulação da mesma pergunta são respondidas pela mesma página bem estruturada."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Como sei quais perguntas o cliente faz?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Do atendimento real: orçamentos, objeções, dúvidas repetidas e consultas que já chegam ao site. Sem medição, trate a lista como hipótese a validar, não como dado de demanda."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

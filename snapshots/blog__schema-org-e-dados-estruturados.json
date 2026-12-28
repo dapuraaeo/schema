@@ -1,0 +1,94 @@
+{
+  "url": "https://dapura.ia.br/blog/schema-org-e-dados-estruturados/",
+  "capturado_em": "2026-12-28",
+  "status_http": 200,
+  "canonical": "https://dapura.ia.br/blog/schema-org-e-dados-estruturados/",
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "CollectionPage",
+          "@id": "https://dapura.ia.br/blog/schema-org-e-dados-estruturados/#pagina",
+          "name": "Schema.org e dados estruturados",
+          "inLanguage": "pt-BR",
+          "url": "https://dapura.ia.br/blog/schema-org-e-dados-estruturados/",
+          "isPartOf": {
+            "@id": "https://dapura.ia.br/#site"
+          },
+          "about": {
+            "@type": "Thing",
+            "name": "Schema.org e dados estruturados"
+          },
+          "dateModified": "2026-12-27",
+          "author": {
+            "@type": "Organization",
+            "name": "daPura AEO",
+            "url": "https://dapura.ia.br/"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Início",
+              "item": "https://dapura.ia.br/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Blog",
+              "item": "https://dapura.ia.br/blog/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Schema.org e dados estruturados",
+              "item": "https://dapura.ia.br/blog/schema-org-e-dados-estruturados/"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://dapura.ia.br/blog/schema-org-e-dados-estruturados/#faq",
+          "url": "https://dapura.ia.br/blog/schema-org-e-dados-estruturados/",
+          "inLanguage": "pt-BR",
+          "author": {
+            "@type": "Organization",
+            "name": "daPura AEO",
+            "url": "https://dapura.ia.br/"
+          },
+          "dateModified": "2026-12-27",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Dados estruturados fazem a IA citar minha página?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Não diretamente. Eles ajudam sistemas a compreender tipo, entidade e relações do conteúdo, o que melhora a elegibilidade. Citação e exibição de recursos continuam sendo decisão de cada sistema."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Posso marcar um FAQ que não aparece na página?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Não. A marcação deve espelhar o conteúdo visível. FAQ declarado sem estar na página é inconsistência e pode ser tratado como spam de dados estruturados."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Qual formato usar: JSON-LD ou microdados?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "JSON-LD é o formato recomendado pelo Google e o mais simples de manter, porque fica num bloco separado do HTML visível, desde que espelhe o que a página mostra."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

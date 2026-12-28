@@ -1,0 +1,94 @@
+{
+  "url": "https://dapura.ia.br/blog/seo-e-mecanismos-de-busca/",
+  "capturado_em": "2026-12-28",
+  "status_http": 200,
+  "canonical": "https://dapura.ia.br/blog/seo-e-mecanismos-de-busca/",
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "CollectionPage",
+          "@id": "https://dapura.ia.br/blog/seo-e-mecanismos-de-busca/#pagina",
+          "name": "SEO e mecanismos de busca",
+          "inLanguage": "pt-BR",
+          "url": "https://dapura.ia.br/blog/seo-e-mecanismos-de-busca/",
+          "isPartOf": {
+            "@id": "https://dapura.ia.br/#site"
+          },
+          "about": {
+            "@type": "Thing",
+            "name": "SEO e mecanismos de busca"
+          },
+          "dateModified": "2026-12-27",
+          "author": {
+            "@type": "Organization",
+            "name": "daPura AEO",
+            "url": "https://dapura.ia.br/"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Início",
+              "item": "https://dapura.ia.br/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Blog",
+              "item": "https://dapura.ia.br/blog/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "SEO e mecanismos de busca",
+              "item": "https://dapura.ia.br/blog/seo-e-mecanismos-de-busca/"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://dapura.ia.br/blog/seo-e-mecanismos-de-busca/#faq",
+          "url": "https://dapura.ia.br/blog/seo-e-mecanismos-de-busca/",
+          "inLanguage": "pt-BR",
+          "author": {
+            "@type": "Organization",
+            "name": "daPura AEO",
+            "url": "https://dapura.ia.br/"
+          },
+          "dateModified": "2026-12-27",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "SEO ainda importa com respostas de IA?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Sim. O Google afirma que os recursos generativos da Pesquisa se apoiam nos seus sistemas centrais de classificação e qualidade e no índice da Pesquisa, por isso as práticas fundamentais de SEO continuam relevantes para ser elegível também nas respostas de IA."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Quanto tempo leva para uma página aparecer?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Não há prazo garantido. A página precisa ser descoberta, rastreada, indexada e considerada relevante para a consulta; cada etapa depende do mecanismo de busca, não de quem publica."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "SEO garante o primeiro lugar?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Não. SEO melhora elegibilidade, compreensão e relevância. A posição final depende da consulta, da concorrência e dos sistemas de classificação, e pode variar entre usuários, locais e momentos."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

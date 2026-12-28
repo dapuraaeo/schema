@@ -1,6 +1,6 @@
 {
   "url": "https://dapura.ia.br/",
-  "capturado_em": "2026-12-27",
+  "capturado_em": "2026-12-28",
   "status_http": 200,
   "canonical": "https://dapura.ia.br/",
   "jsonld": [
@@ -39,7 +39,7 @@
             "https://www.pinterest.com/dapuraaeo/",
             "https://medium.com/@dapuraaeo",
             "https://www.reddit.com/user/dapuraaeo/",
-            "https://pt.quora.com/profile/DaPura-IA",
+            "https://pt.quora.com/profile/DaPura-AEO",
             "https://github.com/dapuraaeo",
             "https://www.pensador.com/colecao/dapuraaeo/"
           ]
@@ -65,7 +65,7 @@
           "about": {
             "@id": "https://dapura.ia.br/#servico"
           },
-          "dateModified": "2026-12-26",
+          "dateModified": "2026-12-27",
           "url": "https://dapura.ia.br/",
           "description": "Estruturamos a sua empresa para ser entendida, citada e recomendada pelas inteligências artificiais, com medição mensal e conteúdo contínuo."
         },
@@ -265,7 +265,7 @@
             {
               "@type": "DefinedTerm",
               "name": "SEO para IA",
-              "description": "O nome em português do território AEO/GEO: ser encontrado, citado e potencialmente recomendado nas respostas de inteligência artificial."
+              "description": "Expressão guarda-chuva em português para a visibilidade em busca e respostas de IA; não é sinônimo exato de AEO (mecanismos de resposta) nem de GEO (mecanismos generativos e citação de fontes)."
             },
             {
               "@type": "DefinedTerm",

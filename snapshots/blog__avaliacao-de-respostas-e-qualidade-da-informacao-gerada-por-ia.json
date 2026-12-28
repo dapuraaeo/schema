@@ -1,0 +1,94 @@
+{
+  "url": "https://dapura.ia.br/blog/avaliacao-de-respostas-e-qualidade-da-informacao-gerada-por-ia/",
+  "capturado_em": "2026-12-28",
+  "status_http": 200,
+  "canonical": "https://dapura.ia.br/blog/avaliacao-de-respostas-e-qualidade-da-informacao-gerada-por-ia/",
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "CollectionPage",
+          "@id": "https://dapura.ia.br/blog/avaliacao-de-respostas-e-qualidade-da-informacao-gerada-por-ia/#pagina",
+          "name": "Avaliação de respostas e qualidade da informação gerada por IA",
+          "inLanguage": "pt-BR",
+          "url": "https://dapura.ia.br/blog/avaliacao-de-respostas-e-qualidade-da-informacao-gerada-por-ia/",
+          "isPartOf": {
+            "@id": "https://dapura.ia.br/#site"
+          },
+          "about": {
+            "@type": "Thing",
+            "name": "Avaliação de respostas e qualidade da informação gerada por IA"
+          },
+          "dateModified": "2026-12-27",
+          "author": {
+            "@type": "Organization",
+            "name": "daPura AEO",
+            "url": "https://dapura.ia.br/"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Início",
+              "item": "https://dapura.ia.br/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Blog",
+              "item": "https://dapura.ia.br/blog/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Avaliação de respostas e qualidade da informação gerada por IA",
+              "item": "https://dapura.ia.br/blog/avaliacao-de-respostas-e-qualidade-da-informacao-gerada-por-ia/"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://dapura.ia.br/blog/avaliacao-de-respostas-e-qualidade-da-informacao-gerada-por-ia/#faq",
+          "url": "https://dapura.ia.br/blog/avaliacao-de-respostas-e-qualidade-da-informacao-gerada-por-ia/",
+          "inLanguage": "pt-BR",
+          "author": {
+            "@type": "Organization",
+            "name": "daPura AEO",
+            "url": "https://dapura.ia.br/"
+          },
+          "dateModified": "2026-12-27",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Como verifico se uma citação da IA é verdadeira?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Abra a fonte citada e compare: a afirmação da resposta precisa estar sustentada no conteúdo da fonte, com entidade, dado e data correspondentes. Citação real com afirmação não sustentada continua sendo erro."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Resposta fluente é resposta de qualidade?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Não necessariamente. Modelos geram texto plausível também quando erram. Qualidade exige correção factual, suporte das citações, atualidade e adequação à pergunta, verificados afirmação por afirmação."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "O que faço quando a IA erra um dado da minha empresa?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Localize onde o dado errado está publicado — site, perfil, diretório — e corrija na origem, mantendo consistência entre superfícies. Depois, reavalie nas mesmas perguntas para confirmar a correção."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

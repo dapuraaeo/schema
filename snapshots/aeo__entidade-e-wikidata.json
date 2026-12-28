@@ -1,6 +1,6 @@
 {
   "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/",
-  "capturado_em": "2026-12-27",
+  "capturado_em": "2026-12-28",
   "status_http": 200,
   "canonical": "https://dapura.ia.br/aeo/entidade-e-wikidata/",
   "jsonld": [
@@ -40,7 +40,7 @@
             "https://www.pinterest.com/dapuraaeo/",
             "https://medium.com/@dapuraaeo",
             "https://www.reddit.com/user/dapuraaeo/",
-            "https://pt.quora.com/profile/DaPura-IA",
+            "https://pt.quora.com/profile/DaPura-AEO",
             "https://github.com/dapuraaeo",
             "https://www.pensador.com/colecao/dapuraaeo/"
           ]
@@ -66,7 +66,7 @@
           "about": {
             "@id": "https://dapura.ia.br/#servico"
           },
-          "dateModified": "2026-12-26",
+          "dateModified": "2026-12-27",
           "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/",
           "description": "Entidade é a empresa como fato reconhecível e consistente. Wikidata só entra quando a empresa cumpre os critérios de notabilidade; antes disso, conectores preparados e entidade forte.",
           "breadcrumb": {

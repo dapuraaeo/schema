@@ -1,0 +1,94 @@
+{
+  "url": "https://dapura.ia.br/blog/rastreamento-indexacao-e-infraestrutura-web/",
+  "capturado_em": "2026-12-28",
+  "status_http": 200,
+  "canonical": "https://dapura.ia.br/blog/rastreamento-indexacao-e-infraestrutura-web/",
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "CollectionPage",
+          "@id": "https://dapura.ia.br/blog/rastreamento-indexacao-e-infraestrutura-web/#pagina",
+          "name": "Rastreamento, indexação e infraestrutura web",
+          "inLanguage": "pt-BR",
+          "url": "https://dapura.ia.br/blog/rastreamento-indexacao-e-infraestrutura-web/",
+          "isPartOf": {
+            "@id": "https://dapura.ia.br/#site"
+          },
+          "about": {
+            "@type": "Thing",
+            "name": "Rastreamento, indexação e infraestrutura web"
+          },
+          "dateModified": "2026-12-27",
+          "author": {
+            "@type": "Organization",
+            "name": "daPura AEO",
+            "url": "https://dapura.ia.br/"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Início",
+              "item": "https://dapura.ia.br/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Blog",
+              "item": "https://dapura.ia.br/blog/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Rastreamento, indexação e infraestrutura web",
+              "item": "https://dapura.ia.br/blog/rastreamento-indexacao-e-infraestrutura-web/"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://dapura.ia.br/blog/rastreamento-indexacao-e-infraestrutura-web/#faq",
+          "url": "https://dapura.ia.br/blog/rastreamento-indexacao-e-infraestrutura-web/",
+          "inLanguage": "pt-BR",
+          "author": {
+            "@type": "Organization",
+            "name": "daPura AEO",
+            "url": "https://dapura.ia.br/"
+          },
+          "dateModified": "2026-12-27",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Bloquear o robô de treinamento tira a empresa das respostas?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Não necessariamente. Agentes de treinamento e de busca são distintos e configuráveis separadamente, como documentam OpenAI e Perplexity. É preciso decidir função por função."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "robots.txt remove uma página do Google?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Não. O robots.txt orienta o rastreamento; uma URL bloqueada pode continuar no índice sem conteúdo lido. Remoção e não indexação usam outros controles, documentados pelo Google."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "O que verificar primeiro quando a página não aparece?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Acesso e indexação: status de resposta, bloqueio no robots.txt, presença no sitemap, canonical correta e registro nas ferramentas oficiais do mecanismo."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

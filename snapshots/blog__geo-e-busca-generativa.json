@@ -1,0 +1,94 @@
+{
+  "url": "https://dapura.ia.br/blog/geo-e-busca-generativa/",
+  "capturado_em": "2026-12-28",
+  "status_http": 200,
+  "canonical": "https://dapura.ia.br/blog/geo-e-busca-generativa/",
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "CollectionPage",
+          "@id": "https://dapura.ia.br/blog/geo-e-busca-generativa/#pagina",
+          "name": "GEO e busca generativa",
+          "inLanguage": "pt-BR",
+          "url": "https://dapura.ia.br/blog/geo-e-busca-generativa/",
+          "isPartOf": {
+            "@id": "https://dapura.ia.br/#site"
+          },
+          "about": {
+            "@type": "Thing",
+            "name": "GEO e busca generativa"
+          },
+          "dateModified": "2026-12-27",
+          "author": {
+            "@type": "Organization",
+            "name": "daPura AEO",
+            "url": "https://dapura.ia.br/"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Início",
+              "item": "https://dapura.ia.br/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Blog",
+              "item": "https://dapura.ia.br/blog/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "GEO e busca generativa",
+              "item": "https://dapura.ia.br/blog/geo-e-busca-generativa/"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://dapura.ia.br/blog/geo-e-busca-generativa/#faq",
+          "url": "https://dapura.ia.br/blog/geo-e-busca-generativa/",
+          "inLanguage": "pt-BR",
+          "author": {
+            "@type": "Organization",
+            "name": "daPura AEO",
+            "url": "https://dapura.ia.br/"
+          },
+          "dateModified": "2026-12-27",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "GEO substitui o SEO?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Não. A recuperação de fontes nos mecanismos generativos depende de rastreamento, indexação e relevância, que são a base do SEO. GEO acrescenta o trabalho de tornar o conteúdo citável dentro da resposta gerada."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "O estudo de GEO prova que minha página será citada?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Não. O estudo mediu visibilidade num sistema de teste construído pelos autores. Ele indica que fontes, citações e dados ajudam a visibilidade medida, mas não garante citação em nenhum serviço comercial."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "O que torna um trecho citável?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Responder diretamente a uma pergunta, ser compreensível isolado, nomear entidade e conceito sem ambiguidade e sustentar a afirmação com fonte verificável ligada ao próprio trecho."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

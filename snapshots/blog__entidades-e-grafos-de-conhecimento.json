@@ -1,0 +1,94 @@
+{
+  "url": "https://dapura.ia.br/blog/entidades-e-grafos-de-conhecimento/",
+  "capturado_em": "2026-12-28",
+  "status_http": 200,
+  "canonical": "https://dapura.ia.br/blog/entidades-e-grafos-de-conhecimento/",
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "CollectionPage",
+          "@id": "https://dapura.ia.br/blog/entidades-e-grafos-de-conhecimento/#pagina",
+          "name": "Entidades e grafos de conhecimento",
+          "inLanguage": "pt-BR",
+          "url": "https://dapura.ia.br/blog/entidades-e-grafos-de-conhecimento/",
+          "isPartOf": {
+            "@id": "https://dapura.ia.br/#site"
+          },
+          "about": {
+            "@type": "Thing",
+            "name": "Entidades e grafos de conhecimento"
+          },
+          "dateModified": "2026-12-27",
+          "author": {
+            "@type": "Organization",
+            "name": "daPura AEO",
+            "url": "https://dapura.ia.br/"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Início",
+              "item": "https://dapura.ia.br/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Blog",
+              "item": "https://dapura.ia.br/blog/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Entidades e grafos de conhecimento",
+              "item": "https://dapura.ia.br/blog/entidades-e-grafos-de-conhecimento/"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://dapura.ia.br/blog/entidades-e-grafos-de-conhecimento/#faq",
+          "url": "https://dapura.ia.br/blog/entidades-e-grafos-de-conhecimento/",
+          "inLanguage": "pt-BR",
+          "author": {
+            "@type": "Organization",
+            "name": "daPura AEO",
+            "url": "https://dapura.ia.br/"
+          },
+          "dateModified": "2026-12-27",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "O que é uma entidade, na prática?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "É a empresa como objeto identificável: nome, área de atuação, serviços e canais oficiais ligados de forma consistente, de modo que um sistema saiba de quem se trata e a diferencie de homônimos."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Preciso estar na Wikidata?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Só quando houver notabilidade verificável, com fontes independentes e substanciais. Antes disso, o trabalho é consistência entre site e perfis oficiais e construção de presença que possa ser citada."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Como os perfis sociais ajudam a entidade?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Quando usam o mesmo nome e descrição e se ligam ao site e entre si, eles confirmam que aquelas superfícies representam a mesma empresa, reduzindo ambiguidade para os sistemas."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

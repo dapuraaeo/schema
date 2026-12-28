@@ -19,17 +19,32 @@ for r in rows:
     assert hashlib.sha256(f.read_bytes()).hexdigest()==r['sha256'],r['url']
     assert s['url']==r['url']==s['canonical']==r['canonical'], r['url']
     assert s['status_http']==int(r['http'])==200
-    assert one(ns,'Organization')['@id']==ORG and one(ns,'Organization')['name']=='daPura'
-    assert one(ns,'WebSite')['@id']==SITE and one(ns,'WebSite')['publisher']['@id']==ORG
-    assert one(ns,'Service')['@id']==SERVICE and one(ns,'Service')['name']=='daPura AEO'
-    assert one(ns,'Service')['provider']['@id']==ORG
-    assert all('wikidata.org' not in u for u in one(ns,'Organization').get('sameAs', []))
+    if s['url'].startswith('https://dapura.ia.br/blog/') and s['url']!='https://dapura.ia.br/blog/':
+        page=one(ns,'CollectionPage')
+        assert page['@id']==s['url']+'#pagina' and page['url']==s['url']
+        assert page['isPartOf']['@id']==SITE and page['author']['url']=='https://dapura.ia.br/'
+        assert page['author']['name']=='daPura AEO'
+        faq=one(ns,'FAQPage')
+        assert faq['@id']==s['url']+'#faq' and len(faq['mainEntity'])==3
+        assert len({q['name'] for q in faq['mainEntity']})==3
+        assert all(q['acceptedAnswer']['text'] for q in faq['mainEntity'])
+        one(ns,'BreadcrumbList')
+        assert not any(n.get('@type') in ('Organization','WebSite','Service') for n in ns)
+    else:
+        assert one(ns,'Organization')['@id']==ORG and one(ns,'Organization')['name']=='daPura'
+        assert one(ns,'WebSite')['@id']==SITE and one(ns,'WebSite')['publisher']['@id']==ORG
+        assert one(ns,'Service')['@id']==SERVICE and one(ns,'Service')['name']=='daPura AEO'
+        assert one(ns,'Service')['provider']['@id']==ORG
+        assert all('wikidata.org' not in u for u in one(ns,'Organization').get('sameAs', []))
     byurl[s['url']]=s
 main=nodes(byurl['https://dapura.ia.br/'])
+assert sum(any(n.get('@type')=='CollectionPage' for n in nodes(s)) for s in byurl.values())>=16
+assert all(one(nodes(s),'Organization')['sameAs']==one(main,'Organization')['sameAs'] for s in byurl.values() if any(n.get('@type')=='Organization' for n in nodes(s)))
 assert without_context(load(ROOT/'organization.jsonld'))==one(main,'Organization')
 assert without_context(load(ROOT/'service.jsonld'))==one(main,'Service')
 assert without_context(load(ROOT/'exemplos/website.jsonld'))==one(main,'WebSite')
 faq=one(nodes(byurl['https://dapura.ia.br/faq/']),'FAQPage');model=load(ROOT/'faq.jsonld')
+assert len(faq['mainEntity'])==101
 assert model['mainEntity']==faq['mainEntity']
 assert len({q['name'] for q in model['mainEntity']})==len(model['mainEntity'])
 print(f'OK: {len(rows)} snapshots, {len(faq["mainEntity"])} perguntas e IDs consistentes. Não valida indexação nem rich results.')

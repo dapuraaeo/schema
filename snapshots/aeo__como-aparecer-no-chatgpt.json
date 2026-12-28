@@ -1,6 +1,6 @@
 {
   "url": "https://dapura.ia.br/aeo/como-aparecer-no-chatgpt/",
-  "capturado_em": "2026-12-27",
+  "capturado_em": "2026-12-28",
   "status_http": 200,
   "canonical": "https://dapura.ia.br/aeo/como-aparecer-no-chatgpt/",
   "jsonld": [
@@ -40,7 +40,7 @@
             "https://www.pinterest.com/dapuraaeo/",
             "https://medium.com/@dapuraaeo",
             "https://www.reddit.com/user/dapuraaeo/",
-            "https://pt.quora.com/profile/DaPura-IA",
+            "https://pt.quora.com/profile/DaPura-AEO",
             "https://github.com/dapuraaeo",
             "https://www.pensador.com/colecao/dapuraaeo/"
           ]
@@ -66,7 +66,7 @@
           "about": {
             "@id": "https://dapura.ia.br/#servico"
           },
-          "dateModified": "2026-12-26",
+          "dateModified": "2026-12-27",
           "url": "https://dapura.ia.br/aeo/como-aparecer-no-chatgpt/",
           "description": "Para poder ser citado nas respostas com busca do ChatGPT, o site precisa estar acessível ao OAI-SearchBot, indexável e com respostas diretas e prova. Sem garantia de citação.",
           "breadcrumb": {
