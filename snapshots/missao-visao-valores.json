@@ -1,6 +1,6 @@
 {
   "url": "https://dapura.ia.br/missao-visao-valores/",
-  "capturado_em": "2026-12-28",
+  "capturado_em": "2026-12-29",
   "status_http": 200,
   "canonical": "https://dapura.ia.br/missao-visao-valores/",
   "jsonld": [
@@ -90,6 +90,7 @@
             {
               "@type": "Offer",
               "name": "Essencial",
+              "description": "Implantação de R$ 4.900 à vista; em todos os planos, o primeiro pagamento é o critério de adesão.",
               "price": "4900",
               "priceCurrency": "BRL",
               "url": "https://dapura.ia.br/aeo/precos/"

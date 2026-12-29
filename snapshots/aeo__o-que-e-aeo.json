@@ -1,6 +1,6 @@
 {
   "url": "https://dapura.ia.br/aeo/o-que-e-aeo/",
-  "capturado_em": "2026-12-28",
+  "capturado_em": "2026-12-29",
   "status_http": 200,
   "canonical": "https://dapura.ia.br/aeo/o-que-e-aeo/",
   "jsonld": [
@@ -82,7 +82,7 @@
             "@id": "https://dapura.ia.br/#organizacao"
           },
           "areaServed": "BR",
-          "description": "Implementação de entidade, monitoramento de citações em IA, alimentação de conteúdo citável e roteiros sociais.",
+          "description": "Serviço em quatro frentes. Implementação: entrega contratada de estruturação da identidade canônica, engenharia semântica, mapa estratégico de 1.000 temas, intervenções técnicas nas páginas estratégicas, alinhamento da presença oficial e medição inicial; finalidade técnica de constituir infraestrutura de entidade digital coerente e verificável; resultado esperado de fortalecer a elegibilidade para ser encontrada, citada, nomeada e recomendada, sem garantia. Monitoramento: acompanhamento semanal, análise comparativa com concorrentes, relatório mensal e recomendações, para medir citações, nomeação e recomendações e decidir com evidências. Alimentação de conteúdo: 52 conteúdos mensais nos planos Autoridade e Completo, incluindo artigos para o blog da empresa, para fortalecer autoridade temática e informações citáveis. Roteiros sociais: 20 roteiros de vídeo mensais adicionais no plano Completo, para produção audiovisual pela equipe do cliente. O prazo de até 21 dias da implementação inicia-se após recebimento e validação integral de dados, informações, autorizações e acessos; as entregas mensais iniciam-se após a conclusão da implementação e o atendimento dos pré-requisitos. Resultados esperados não constituem garantia de posicionamento, citação, recomendação, tráfego, conversão ou receita.",
           "offers": [
             {
               "@type": "Offer",
@@ -190,7 +190,7 @@
               "name": "Em quanto tempo aparece resultado?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "A implementação leva até 21 dias a partir do acesso técnico e dos dados oficiais. Citação e recomendação dependem de indexação, consistência e alimentação contínua — por isso o monitoramento mensal existe: para medir, não para prometer prazo de recomendação."
+                "text": "O prazo de até 21 dias da implementação inicia-se após o recebimento e a validação integral dos dados, informações, autorizações e acessos necessários. Citação e recomendação dependem de indexação, consistência e alimentação contínua — por isso o monitoramento mensal existe: para medir, não para prometer prazo de recomendação."
               }
             }
           ]

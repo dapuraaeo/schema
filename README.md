@@ -20,3 +20,6 @@ Validar JSON, correspondência com texto visível, consistência dos IDs e links
 
 ## Biblioteca temática
 [Mapa dos 16 pilares](https://github.com/dapuraaeo/blog/blob/main/pilares/README.md). Cada pilar tem CollectionPage, BreadcrumbList e FAQPage com três perguntas; as 48 perguntas locais são adicionais ao FAQ central de 101. O site é a fonte canônica. O autor declarado nos pilares ainda utiliza nome/URL em vez de @id: preservar no snapshot e recomendar alinhamento futuro ao ID institucional, não inventar marcação. Observatório: corrigir em futura implantação a descrição WebPage atualmente reaproveitada do blog.
+
+## Revisão de 29/12/2026
+O Service canônico, os snapshots alterados e o FAQ central refletem as inclusões publicadas. [Consistência da oferta](mapeamento/consistencia-oferta.md) diferencia o nó canônico de divergências observadas em rotas secundárias; não é alteração no site.
