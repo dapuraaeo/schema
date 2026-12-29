@@ -19,6 +19,7 @@
           "description": "Infraestrutura de entidade para IA: estruturação de empresas para serem compreendidas, citadas e potencialmente recomendadas por mecanismos de resposta baseados em inteligência artificial, com monitoramento mensal de citações.",
           "taxID": "33.460.357/0001-01",
           "telephone": "+55-34-99938-6972",
+          "email": "contato@dapura.ia.br",
           "knowsAbout": [
             "Answer Engine Optimization",
             "Generative Engine Optimization",
@@ -65,7 +66,7 @@
           "about": {
             "@id": "https://dapura.ia.br/#servico"
           },
-          "dateModified": "2026-12-25",
+          "dateModified": "2026-12-29",
           "url": "https://dapura.ia.br/blog/",
           "description": "Blog da daPura AEO: temas e categorias para responder às perguntas do cliente antes da contratação e ser citado pelas IAs."
         },
@@ -78,42 +79,108 @@
             "@id": "https://dapura.ia.br/#organizacao"
           },
           "areaServed": "BR",
-          "description": "Implementação de entidade, monitoramento de citações em IA, alimentação de conteúdo citável e roteiros sociais.",
+          "description": "Serviço em quatro frentes. Implementação: entrega contratada de estruturação da identidade canônica, engenharia semântica, mapa estratégico de 1.000 temas, intervenções técnicas nas páginas estratégicas, alinhamento da presença oficial e medição inicial; finalidade técnica de constituir infraestrutura de entidade digital coerente e verificável; resultado esperado de fortalecer a elegibilidade para ser encontrada, citada, nomeada e recomendada, sem garantia. Monitoramento: acompanhamento semanal, análise comparativa com concorrentes, relatório mensal e recomendações, para medir citações, nomeação e recomendações e decidir com evidências. Alimentação de conteúdo: 52 conteúdos mensais nos planos Autoridade e Completo, incluindo artigos para o blog da empresa, para fortalecer autoridade temática e informações citáveis. Roteiros de vídeo para redes sociais: 20 roteiros mensais adicionais no plano Completo, destinados à produção audiovisual pela equipe do cliente. A implementação é entregue em até 21 dias após o recebimento e a validação integral de dados, informações, autorizações e acessos necessários; as entregas recorrentes iniciam-se após a conclusão da implementação e o atendimento dos pré-requisitos da atividade. O primeiro pagamento é o critério de adesão e não se confunde com o marco de início dos prazos técnicos. Volumes projetados em horizontes de 6, 12 e 24 meses dependem do plano contratado e da continuidade das entregas, e não constituem resultados comprovados. Resultados esperados não constituem garantia de posicionamento, citação, recomendação, tráfego, conversão ou receita.",
           "offers": [
             {
               "@type": "Offer",
               "name": "Auditoria completa",
+              "description": "Pagamento único de R$ 1.490, valor fechado e sem abatimento. Nos planos com monitoramento (Monitorado, Autoridade e Completo), a auditoria completa está inclusa no monitoramento, sem pagamento à parte; no Essencial, não está inclusa.",
               "price": "1490",
               "priceCurrency": "BRL",
+              "priceSpecification": {
+                "@type": "PriceSpecification",
+                "name": "Pagamento único",
+                "description": "Pagamento único da auditoria completa avulsa.",
+                "price": "1490",
+                "priceCurrency": "BRL"
+              },
               "url": "https://dapura.ia.br/aeo/auditoria/"
             },
             {
               "@type": "Offer",
               "name": "Essencial",
-              "description": "Implantação de R$ 4.900 à vista; em todos os planos, o primeiro pagamento é o critério de adesão.",
+              "description": "Implantação de R$ 4.900 à vista, sem mensalidade. Em todos os planos, o primeiro pagamento é o critério de adesão e não se confunde com o marco de início dos prazos técnicos, que depende da validação integral de dados, informações, autorizações e acessos.",
               "price": "4900",
               "priceCurrency": "BRL",
+              "priceSpecification": {
+                "@type": "PriceSpecification",
+                "name": "Implantação à vista",
+                "description": "Implantação de R$ 4.900 à vista, adicional à mensalidade. Em todos os planos, o primeiro pagamento é o critério de adesão e não se confunde com o marco de início dos prazos técnicos.",
+                "price": "4900",
+                "priceCurrency": "BRL"
+              },
               "url": "https://dapura.ia.br/aeo/precos/"
             },
             {
               "@type": "Offer",
               "name": "Monitorado",
-              "price": "890",
-              "priceCurrency": "BRL",
+              "description": "Implantação de R$ 4.900 à vista, adicional à mensalidade de R$ 890/mês; prazo mínimo de 6 meses. Inclui implementação e monitoramento com coleta semanal e relatório mensal. A auditoria completa está inclusa no monitoramento, sem pagamento à parte. O primeiro pagamento é o critério de adesão e não se confunde com o marco de início dos prazos técnicos, que depende da validação integral de dados, informações, autorizações e acessos.",
+              "priceSpecification": [
+                {
+                  "@type": "PriceSpecification",
+                  "name": "Implantação",
+                  "description": "Implantação de R$ 4.900 à vista, adicional à mensalidade. Em todos os planos, o primeiro pagamento é o critério de adesão e não se confunde com o marco de início dos prazos técnicos.",
+                  "price": "4900",
+                  "priceCurrency": "BRL"
+                },
+                {
+                  "@type": "UnitPriceSpecification",
+                  "name": "Mensalidade",
+                  "description": "Mensalidade do plano, com prazo mínimo de 6 meses; a mensalidade não é o preço total do serviço, pois a implantação de R$ 4.900 é adicional.",
+                  "price": "890",
+                  "priceCurrency": "BRL",
+                  "billingDuration": "P1M",
+                  "unitText": "mês"
+                }
+              ],
               "url": "https://dapura.ia.br/aeo/precos/"
             },
             {
               "@type": "Offer",
               "name": "Autoridade",
-              "price": "2490",
-              "priceCurrency": "BRL",
+              "description": "Implantação de R$ 4.900 à vista, adicional à mensalidade de R$ 2.490/mês; prazo mínimo de 6 meses. Inclui implementação, monitoramento e alimentação de 52 conteúdos mensais. A auditoria completa está inclusa no monitoramento, sem pagamento à parte. O primeiro pagamento é o critério de adesão e não se confunde com o marco de início dos prazos técnicos, que depende da validação integral de dados, informações, autorizações e acessos.",
+              "priceSpecification": [
+                {
+                  "@type": "PriceSpecification",
+                  "name": "Implantação",
+                  "description": "Implantação de R$ 4.900 à vista, adicional à mensalidade. Em todos os planos, o primeiro pagamento é o critério de adesão e não se confunde com o marco de início dos prazos técnicos.",
+                  "price": "4900",
+                  "priceCurrency": "BRL"
+                },
+                {
+                  "@type": "UnitPriceSpecification",
+                  "name": "Mensalidade",
+                  "description": "Mensalidade do plano, com prazo mínimo de 6 meses; a mensalidade não é o preço total do serviço, pois a implantação de R$ 4.900 é adicional.",
+                  "price": "2490",
+                  "priceCurrency": "BRL",
+                  "billingDuration": "P1M",
+                  "unitText": "mês"
+                }
+              ],
               "url": "https://dapura.ia.br/aeo/precos/"
             },
             {
               "@type": "Offer",
               "name": "Completo",
-              "price": "2990",
-              "priceCurrency": "BRL",
+              "description": "Implantação de R$ 4.900 à vista, adicional à mensalidade de R$ 2.990/mês; prazo mínimo de 6 meses. Inclui implementação, monitoramento, alimentação de 52 conteúdos mensais e 20 roteiros de vídeo mensais adicionais para produção pela equipe do cliente. A auditoria completa está inclusa no monitoramento, sem pagamento à parte. O primeiro pagamento é o critério de adesão e não se confunde com o marco de início dos prazos técnicos, que depende da validação integral de dados, informações, autorizações e acessos.",
+              "priceSpecification": [
+                {
+                  "@type": "PriceSpecification",
+                  "name": "Implantação",
+                  "description": "Implantação de R$ 4.900 à vista, adicional à mensalidade. Em todos os planos, o primeiro pagamento é o critério de adesão e não se confunde com o marco de início dos prazos técnicos.",
+                  "price": "4900",
+                  "priceCurrency": "BRL"
+                },
+                {
+                  "@type": "UnitPriceSpecification",
+                  "name": "Mensalidade",
+                  "description": "Mensalidade do plano, com prazo mínimo de 6 meses; a mensalidade não é o preço total do serviço, pois a implantação de R$ 4.900 é adicional.",
+                  "price": "2990",
+                  "priceCurrency": "BRL",
+                  "billingDuration": "P1M",
+                  "unitText": "mês"
+                }
+              ],
               "url": "https://dapura.ia.br/aeo/precos/"
             }
           ],

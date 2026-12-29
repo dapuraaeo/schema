@@ -3,3 +3,6 @@ Captura de 2026-12-28 das 32 páginas do sitemap oficial: 16 rotas gerais e 16 p
 
 ## Reconferência de 2026-12-29
 32 URLs novamente retornaram HTTP 200, canonical próprio e um H1. Atualizados apenas 12 snapshots cujo JSON-LD mudou; os demais preservam a data de sua captura equivalente. O manifesto contém hashes individuais. FAQ central: 101 pares pergunta/resposta conferidos com HTML, incluindo mudanças de prazo e pagamento. Ver [auditoria de consistência da oferta](../mapeamento/consistencia-oferta.md).
+
+## Segunda reconferência de 29/12/2026, após harmonização
+Todos os 16 nós Service das rotas gerais passaram a ser estruturalmente iguais ao Service canônico da home; 16 snapshots atualizados e 16 páginas-pilar preservadas. As mensalidades estão separadas da implantação em priceSpecification; as 101 perguntas centrais continuam correspondentes ao HTML. O validador agora testa a identidade estrutural dos 16 Service e a separação dos valores recorrentes.

@@ -23,3 +23,6 @@ Validar JSON, correspondência com texto visível, consistência dos IDs e links
 
 ## Revisão de 29/12/2026
 O Service canônico, os snapshots alterados e o FAQ central refletem as inclusões publicadas. [Consistência da oferta](mapeamento/consistencia-oferta.md) diferencia o nó canônico de divergências observadas em rotas secundárias; não é alteração no site.
+
+## Harmonização confirmada (segunda revisão de 29/12/2026)
+As 12 divergências registradas anteriormente foram resolvidas na matriz Service. Os 16 nós são iguais e o validador confere os componentes de preço recorrente. O [registro de consistência](mapeamento/consistencia-oferta.md) mantém histórico e a ressalva textual restante.
