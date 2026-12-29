@@ -42,6 +42,17 @@ assert sum(any(n.get('@type')=='CollectionPage' for n in nodes(s)) for s in byur
 assert all(one(nodes(s),'Organization')['sameAs']==one(main,'Organization')['sameAs'] for s in byurl.values() if any(n.get('@type')=='Organization' for n in nodes(s)))
 assert without_context(load(ROOT/'organization.jsonld'))==one(main,'Organization')
 assert without_context(load(ROOT/'service.jsonld'))==one(main,'Service')
+services=[one(nodes(s),'Service') for s in byurl.values() if any(n.get('@type')=='Service' for n in nodes(s))]
+assert len(services)==16
+assert all(x==one(main,'Service') for x in services), 'Service deve ser canônico em todas as 16 rotas que o declaram'
+for o in one(main,'Service')['offers']:
+    if o['name'] in ('Monitorado','Autoridade','Completo'):
+        entry,monthly=o['priceSpecification']
+        assert entry['price']=='4900' and entry['priceCurrency']=='BRL'
+        assert monthly['price']=={'Monitorado':'890','Autoridade':'2490','Completo':'2990'}[o['name']]
+        assert monthly['billingDuration']=='P1M' and monthly['priceCurrency']=='BRL'
+        assert 'price' not in o, 'Não confundir mensalidade com preço total'
+
 assert without_context(load(ROOT/'exemplos/website.jsonld'))==one(main,'WebSite')
 faq=one(nodes(byurl['https://dapura.ia.br/faq/']),'FAQPage');model=load(ROOT/'faq.jsonld')
 assert len(faq['mainEntity'])==101
