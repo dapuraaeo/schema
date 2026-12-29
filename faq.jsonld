@@ -89,7 +89,7 @@
       "name": "Em quanto tempo aparece resultado?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A implementação fica pronta em até 21 dias a partir do acesso técnico e dos dados oficiais. Citação é construção de semanas a meses, medida todo mês contra a baseline. Quem promete dias está vendendo ilusão."
+        "text": "O prazo de até 21 dias para a implementação inicia-se após o recebimento e a validação integral dos dados, informações, autorizações e acessos necessários aos ambientes digitais previstos no serviço, existentes ou a serem criados. As entregas mensais — monitoramento e relatório, 52 conteúdos mensais nos planos Autoridade e Completo e 20 roteiros de vídeo mensais adicionais no plano Completo — iniciam-se após a conclusão da implementação e o atendimento dos pré-requisitos das respectivas atividades. Citação é construção de semanas a meses, medida todo mês contra a baseline. Os resultados esperados são objetivos técnicos do serviço e não constituem garantia de posicionamento, citação, recomendação, tráfego, conversão ou receita."
       }
     },
     {
@@ -193,7 +193,7 @@
       "name": "Quanto custa?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "O diagnóstico instantâneo é gratuito. A auditoria completa avulsa custa R$ 1.490, valor fechado; nos planos com monitoramento ela já vem inclusa, sem pagamento à parte. A implementação Essencial custa R$ 4.900 em pagamento único. Depois: Monitorado +R$ 890/mês; Autoridade +R$ 2.490/mês, com 52 conteúdos mensais; Completo +R$ 2.990/mês, com 52 conteúdos e 20 roteiros sociais mensais. Planos mensais têm mínimo de 6 meses."
+        "text": "O diagnóstico instantâneo é gratuito. A auditoria completa avulsa custa R$ 1.490, valor fechado; nos planos com monitoramento ela já vem inclusa, sem pagamento à parte. A implantação custa R$ 4.900 à vista e, em todos os planos — Essencial, Monitorado, Autoridade e Completo — o primeiro pagamento é o critério de adesão. Depois: Monitorado +R$ 890/mês; Autoridade +R$ 2.490/mês, com 52 conteúdos mensais; Completo +R$ 2.990/mês, com 52 conteúdos e 20 roteiros sociais mensais. Planos mensais têm mínimo de 6 meses."
       }
     },
     {
