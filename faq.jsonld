@@ -193,7 +193,7 @@
       "name": "Quanto custa?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "O diagnóstico instantâneo é gratuito. A auditoria completa avulsa custa R$ 1.490, valor fechado; nos planos com monitoramento ela já vem inclusa, sem pagamento à parte. A implantação custa R$ 4.900 à vista e, em todos os planos — Essencial, Monitorado, Autoridade e Completo — o primeiro pagamento é o critério de adesão. Depois: Monitorado +R$ 890/mês; Autoridade +R$ 2.490/mês, com 52 conteúdos mensais; Completo +R$ 2.990/mês, com 52 conteúdos e 20 roteiros sociais mensais. Planos mensais têm mínimo de 6 meses."
+        "text": "O diagnóstico instantâneo é gratuito. A auditoria completa avulsa custa R$ 1.490, valor fechado; nos planos com monitoramento ela já vem inclusa, sem pagamento à parte. A implantação custa R$ 4.900 à vista e, em todos os planos — Essencial, Monitorado, Autoridade e Completo — o primeiro pagamento é o critério de adesão. Depois: Monitorado +R$ 890/mês; Autoridade +R$ 2.490/mês, com 52 conteúdos mensais; Completo +R$ 2.990/mês, com 52 conteúdos e 20 roteiros sociais mensais. Planos mensais têm mínimo de 6 meses. Detalhes em Planos e Auditoria."
       }
     },
     {
@@ -561,7 +561,7 @@
       "name": "FAQ no site ajuda nas buscas e nas IAs?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ajuda como resposta direta à pergunta real, linkada às páginas do serviço. É por isso que este FAQ tem 101 perguntas estratégicas."
+        "text": "Ajuda como resposta direta à pergunta real, linkada às páginas do serviço. É por isso que este FAQ tem 110 perguntas estratégicas."
       }
     },
     {
@@ -810,6 +810,78 @@
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Comece pelo diagnóstico instantâneo nesta página e, se fizer sentido, pela auditoria completa: ela mostra onde sua empresa está em cada IA e qual correção vem primeiro, com histórico para medir a evolução e a renovação."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O que é o Portal do Cliente e o Painel à Vista da daPura AEO?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O Portal do Cliente é a área individual de acompanhamento do contrato. O Painel à Vista é a visão de entregas, indicadores e documentos pertinentes ao serviço contratado. A interface individual está em homologação; até sua liberação, o atendimento oficial permanece disponível."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Como acessar o Portal do Cliente da daPura AEO?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Use o botão Área do Cliente no cabeçalho do site oficial, inclusive no celular. Após a liberação do acesso individual, a identificação será validada pelo e-mail cadastrado no contrato. Cada empresa terá acesso apenas às informações do próprio vínculo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O que fazer se não conseguir entrar ou recuperar o acesso ao Portal do Cliente?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Use os canais oficiais indicados na Área do Cliente. A recuperação será condicionada à confirmação de identidade pelo e-mail cadastrado no contrato, sem revelar a existência de outros cadastros. Não envie senhas ou códigos de verificação por mensagens."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Todos os planos têm os mesmos indicadores no Painel à Vista?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não. Auditoria avulsa tem diagnóstico pontual e relatório, sem monitoramento recorrente. Essencial tem implementação e baseline, sem auditoria completa incluída nem monitoramento mensal. Monitorado inclui auditoria inicial, coleta semanal e relatório mensal. Autoridade acrescenta 52 conteúdos mensais; Completo acrescenta 20 roteiros de vídeo mensais ao escopo do Autoridade. O painel deve mostrar somente o escopo do contrato, quando liberado."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Como os indicadores de presença em IA são medidos no Painel à Vista?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nos planos com monitoramento, a matriz padronizada usa 30 perguntas comerciais, cinco sistemas de IA e três concorrentes de referência. Citação, nomeação, recomendação e exatidão são registradas separadamente; a coleta semanal fundamenta o relatório mensal comparado à baseline e ao histórico. As medições são observações e não garantem recomendação, posição ou vendas."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O que significam baseline e evolução dos indicadores no painel?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Baseline é a referência inicial, registrada antes da implementação. Evolução é a comparação das novas medições com essa referência e períodos anteriores, apenas quando houver monitoramento contratado. Ausência de medição não equivale a resultado zero."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quais relatórios posso consultar e emitir no Portal do Cliente?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O ambiente está em preparação para reunir os documentos aplicáveis ao plano, como auditoria, monitoramento, entregas e orientações sobre pendências. A consulta por período e a emissão de documentos serão disponibilizadas conforme escopo e liberação de segurança; não se presume que todos os relatórios estejam incluídos em todos os planos."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Como acompanhar pendências no Portal do Cliente?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pendências são providências necessárias para avançar no serviço, como dados, autorizações ou acessos. A área individual está sendo preparada para identificar pendência, orientação e situação de resolução. Uma pendência específica pode existir mesmo sem monitoramento recorrente; as instruções devem vir pelos canais autorizados, sem expor credenciais nem dados de outras empresas."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Como o painel distingue entregas, roteiros e publicações?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Quando o plano contempla produção editorial, o painel previsto distingue quantidade contratada, entregas comprovadas e publicações verificadas por link. Nos serviços de roteiro, a entrega do roteiro não equivale à publicação de um vídeo. O acompanhamento depende das responsabilidades e autorizações do contrato."
       }
     }
   ]
