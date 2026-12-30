@@ -55,8 +55,8 @@ for o in one(main,'Service')['offers']:
 
 assert without_context(load(ROOT/'exemplos/website.jsonld'))==one(main,'WebSite')
 faq=one(nodes(byurl['https://dapura.ia.br/faq/']),'FAQPage');model=load(ROOT/'faq.jsonld')
-assert len(faq['mainEntity'])==110
-assert len(one(main,'FAQPage')['mainEntity'])==12
+assert len(faq['mainEntity'])==112
+assert len(one(main,'FAQPage')['mainEntity'])==14
 images=[n for n in main if n.get('@type')=='ImageObject']
 assert len(images)==3
 assert len({n['@id'] for n in images})==3
@@ -70,3 +70,7 @@ for image in images:
 assert model['mainEntity']==faq['mainEntity']
 assert len({q['name'] for q in model['mainEntity']})==len(model['mainEntity'])
 print(f'OK: {len(rows)} snapshots, {len(faq["mainEntity"])} perguntas e IDs consistentes. Não valida indexação nem rich results.')
+
+q_indicadores = {'Qual é a diferença entre indicadores de IA e indicadores de AEO?', 'Como medir se a inteligência artificial indica a minha empresa?'}
+assert q_indicadores.issubset({q['name'] for q in faq['mainEntity']})
+assert q_indicadores.issubset({q['name'] for q in one(main,'FAQPage')['mainEntity']})
