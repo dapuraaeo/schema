@@ -55,7 +55,18 @@ for o in one(main,'Service')['offers']:
 
 assert without_context(load(ROOT/'exemplos/website.jsonld'))==one(main,'WebSite')
 faq=one(nodes(byurl['https://dapura.ia.br/faq/']),'FAQPage');model=load(ROOT/'faq.jsonld')
-assert len(faq['mainEntity'])==101
+assert len(faq['mainEntity'])==110
+assert len(one(main,'FAQPage')['mainEntity'])==12
+images=[n for n in main if n.get('@type')=='ImageObject']
+assert len(images)==3
+assert len({n['@id'] for n in images})==3
+page=one(main,'WebPage')
+assert {x['@id'] for x in page['image']}=={n['@id'] for n in images}
+assert page['primaryImageOfPage']['@id']==images[0]['@id']
+for image in images:
+    assert image['contentUrl'].startswith('https://dapura.ia.br/painel-') and image['contentUrl'].endswith('.webp')
+    assert image['encodingFormat']=='image/webp' and image['width']==3840 and image['height']==2160
+    assert image['description'] and image['caption'] and image['creator']['@id']==ORG
 assert model['mainEntity']==faq['mainEntity']
 assert len({q['name'] for q in model['mainEntity']})==len(model['mainEntity'])
 print(f'OK: {len(rows)} snapshots, {len(faq["mainEntity"])} perguntas e IDs consistentes. Não valida indexação nem rich results.')
