@@ -12,7 +12,7 @@ Os arquivos organization.jsonld, service.jsonld, faq.jsonld e exemplos/website.j
 - Serviço: https://dapura.ia.br/aeo/
 - Planos: https://dapura.ia.br/aeo/precos/
 - Diagnóstico/auditoria: https://dapura.ia.br/aeo/auditoria/
-- FAQ (101 perguntas): https://dapura.ia.br/faq/
+- FAQ (110 perguntas): https://dapura.ia.br/faq/
 - Mapeamento: [mapeamento.md](mapeamento.md).
 - Wikidata: conector preparado; nenhum item ou QID da empresa nesta etapa.
 
@@ -26,3 +26,6 @@ O Service canônico, os snapshots alterados e o FAQ central refletem as inclusõ
 
 ## Harmonização confirmada (segunda revisão de 29/12/2026)
 As 12 divergências registradas anteriormente foram resolvidas na matriz Service. Os 16 nós são iguais e o validador confere os componentes de preço recorrente. O [registro de consistência](mapeamento/consistencia-oferta.md) mantém histórico e a ressalva textual restante.
+
+## Revisão de 30/12/2026
+FAQ central com 110 perguntas pareadas; 12 no destaque da home e três ImageObject vinculados ao WebPage, com conteúdo demonstrativo. Nenhuma mudança nos IDs da Organization, Service e WebSite. [Painel público](https://dapura.ia.br/#painel-a-vista) · [FAQ](https://dapura.ia.br/faq/#portal-do-cliente). A rota da Área do Cliente não é conteúdo indexável.
