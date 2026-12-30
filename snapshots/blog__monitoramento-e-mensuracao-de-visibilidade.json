@@ -1,6 +1,6 @@
 {
   "url": "https://dapura.ia.br/blog/monitoramento-e-mensuracao-de-visibilidade/",
-  "capturado_em": "2026-12-28",
+  "capturado_em": "2026-12-30",
   "status_http": 200,
   "canonical": "https://dapura.ia.br/blog/monitoramento-e-mensuracao-de-visibilidade/",
   "jsonld": [
@@ -20,12 +20,13 @@
             "@type": "Thing",
             "name": "Monitoramento e mensuração de visibilidade"
           },
-          "dateModified": "2026-12-27",
+          "dateModified": "2026-12-30",
           "author": {
             "@type": "Organization",
             "name": "daPura AEO",
             "url": "https://dapura.ia.br/"
-          }
+          },
+          "description": "Entenda indicadores de AEO, indicadores de presença em IA, baseline, mensuração de citações, nomeações, recomendações e cobertura da coleta."
         },
         {
           "@type": "BreadcrumbList",
