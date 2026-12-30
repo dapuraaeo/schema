@@ -561,7 +561,7 @@
       "name": "FAQ no site ajuda nas buscas e nas IAs?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ajuda como resposta direta à pergunta real, linkada às páginas do serviço. É por isso que este FAQ tem 110 perguntas estratégicas."
+        "text": "Ajuda como resposta direta à pergunta real, linkada às páginas do serviço. É por isso que este FAQ tem 112 perguntas estratégicas."
       }
     },
     {
@@ -882,6 +882,22 @@
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Quando o plano contempla produção editorial, o painel previsto distingue quantidade contratada, entregas comprovadas e publicações verificadas por link. Nos serviços de roteiro, a entrega do roteiro não equivale à publicação de um vídeo. O acompanhamento depende das responsabilidades e autorizações do contrato."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Qual é a diferença entre indicadores de IA e indicadores de AEO?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Indicadores de IA são um termo amplo, que pode abranger métricas de modelos, sistemas e processos. Indicadores de AEO acompanham a otimização para mecanismos de resposta. Na daPura AEO, os indicadores de presença em IA medem citações, nomeações, recomendações e exatidão sobre a empresa em respostas observadas e comparáveis. Não medem o desempenho técnico geral da IA nem garantem vendas."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Como medir se a inteligência artificial indica a minha empresa?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A taxa de recomendação informa a proporção de respostas comerciais válidas e comparáveis nas quais a IA recomenda explicitamente a empresa. Divide-se o número de respostas com indicação favorável pelo total de respostas elegíveis e multiplica-se por 100. Nos planos com monitoramento, a daPura AEO usa 30 perguntas comerciais, cinco sistemas de IA e três concorrentes de referência, com coleta semanal e relatório mensal comparado à baseline original. Nomeação, citação e recomendação são critérios distintos; sem respostas elegíveis, a taxa fica indisponível, não zero. Não é medida de vendas ou garantia de indicação futura."
       }
     }
   ]
