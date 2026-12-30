@@ -1,6 +1,6 @@
 {
   "url": "https://dapura.ia.br/",
-  "capturado_em": "2026-12-29",
+  "capturado_em": "2026-12-30",
   "status_http": 200,
   "canonical": "https://dapura.ia.br/",
   "jsonld": [
@@ -68,7 +68,21 @@
           },
           "dateModified": "2026-12-29",
           "url": "https://dapura.ia.br/",
-          "description": "Estruturamos a sua empresa para ser entendida, citada e recomendada pelas inteligências artificiais, com medição mensal e conteúdo contínuo."
+          "description": "Estruturamos a sua empresa para ser entendida, citada e recomendada pelas inteligências artificiais, com medição mensal e conteúdo contínuo.",
+          "primaryImageOfPage": {
+            "@id": "https://dapura.ia.br/#imagem-painel-1"
+          },
+          "image": [
+            {
+              "@id": "https://dapura.ia.br/#imagem-painel-1"
+            },
+            {
+              "@id": "https://dapura.ia.br/#imagem-painel-2"
+            },
+            {
+              "@id": "https://dapura.ia.br/#imagem-painel-3"
+            }
+          ]
         },
         {
           "@type": "Service",
@@ -196,6 +210,54 @@
               "item": "https://dapura.ia.br/"
             }
           ]
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://dapura.ia.br/#imagem-painel-1",
+          "name": "Painel à Vista em notebook e celular",
+          "contentUrl": "https://dapura.ia.br/painel-a-vista.webp",
+          "description": "Demonstração do painel da daPura AEO em notebook e celular, acompanhada de três amostras de relatórios em PDF. As telas mostram indicadores de presença em IA e gráficos com dados fictícios.",
+          "caption": "Representação ilustrativa do Painel à Vista em notebook e celular. Interface em homologação, com dados fictícios; não representa resultados de clientes nem garantia de desempenho.",
+          "encodingFormat": "image/webp",
+          "width": 3840,
+          "height": 2160,
+          "inLanguage": "pt-BR",
+          "creator": {
+            "@id": "https://dapura.ia.br/#organizacao"
+          },
+          "representativeOfPage": true
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://dapura.ia.br/#imagem-painel-2",
+          "name": "Modelos de relatórios de auditoria, monitoramento e entregas",
+          "contentUrl": "https://dapura.ia.br/painel-relatorios.webp",
+          "description": "Três amostras demonstrativas de relatórios: auditoria inicial e baseline; monitoramento de presença em IA; e relatório semanal de entregas e orientações. Dados fictícios, disponibilidade conforme plano.",
+          "caption": "Modelos ilustrativos de relatórios de auditoria, monitoramento e acompanhamento de entregas. Emissão e disponibilidade dependem do escopo contratado e da liberação do serviço.",
+          "encodingFormat": "image/webp",
+          "width": 3840,
+          "height": 2160,
+          "inLanguage": "pt-BR",
+          "creator": {
+            "@id": "https://dapura.ia.br/#organizacao"
+          },
+          "representativeOfPage": false
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://dapura.ia.br/#imagem-painel-3",
+          "name": "Da medição à decisão com evidências",
+          "contentUrl": "https://dapura.ia.br/painel-decisoes.webp",
+          "description": "Ilustração estratégica em três momentos: conhecer o ponto de partida com auditoria e baseline; acompanhar indicadores e histórico; decidir o próximo passo com análise e orientação conforme plano.",
+          "caption": "Conheça o ponto de partida, acompanhe a evolução quando contratada e use evidências para definir prioridades. Acompanhamento conforme plano e recursos efetivamente liberados.",
+          "encodingFormat": "image/webp",
+          "width": 3840,
+          "height": 2160,
+          "inLanguage": "pt-BR",
+          "creator": {
+            "@id": "https://dapura.ia.br/#organizacao"
+          },
+          "representativeOfPage": false
         }
       ]
     },
@@ -244,7 +306,7 @@
               "name": "Quanto custa?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "O diagnóstico instantâneo é gratuito. A auditoria completa avulsa custa R$ 1.490, valor fechado; nos planos com monitoramento ela já vem inclusa, sem pagamento à parte. A implantação custa R$ 4.900 à vista e, em todos os planos — Essencial, Monitorado, Autoridade e Completo — o primeiro pagamento é o critério de adesão. Depois: Monitorado +R$ 890/mês; Autoridade +R$ 2.490/mês, com 52 conteúdos mensais; Completo +R$ 2.990/mês, com 52 conteúdos e 20 roteiros sociais mensais. Planos mensais têm mínimo de 6 meses."
+                "text": "O diagnóstico instantâneo é gratuito. A auditoria completa avulsa custa R$ 1.490, valor fechado; nos planos com monitoramento ela já vem inclusa, sem pagamento à parte. A implantação custa R$ 4.900 à vista e, em todos os planos — Essencial, Monitorado, Autoridade e Completo — o primeiro pagamento é o critério de adesão. Depois: Monitorado +R$ 890/mês; Autoridade +R$ 2.490/mês, com 52 conteúdos mensais; Completo +R$ 2.990/mês, com 52 conteúdos e 20 roteiros sociais mensais. Planos mensais têm mínimo de 6 meses. Detalhes em Planos e Auditoria."
               }
             },
             {
@@ -285,6 +347,22 @@
               "acceptedAnswer": {
                 "@type": "Answer",
                 "text": "Sim: a DoctorAmo. Parceiros chegaram das 27 UFs, de todos os estados do Brasil, houve convite a processo público de pesquisa de preços para 741.217 habitantes, e quem chegava dizia “o GPT te indicou”, “o Google te indicou”. A operação foi descontinuada para negociação com grupo especializado em saúde. Veja em Case."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "O que é o Portal do Cliente e o Painel à Vista da daPura AEO?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "O Portal do Cliente é a área individual de acompanhamento do contrato. O Painel à Vista é a visão de entregas, indicadores e documentos pertinentes ao serviço contratado. A interface individual está em homologação; até sua liberação, o atendimento oficial permanece disponível."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Como acessar o Portal do Cliente da daPura AEO?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Use o botão Área do Cliente no cabeçalho do site oficial, inclusive no celular. Após a liberação do acesso individual, a identificação será validada pelo e-mail cadastrado no contrato. Cada empresa terá acesso apenas às informações do próprio vínculo."
               }
             }
           ]
