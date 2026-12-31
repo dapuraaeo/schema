@@ -12,3 +12,7 @@ Todos os 16 nós Service das rotas gerais passaram a ser estruturalmente iguais 
 R215 — 2026-12-31. HTML comparado à fonte R215; o estado HTTP das alterações depende de conferência pública. Esta referência não comprova indexação nem desempenho. Foram comparados todos os 32 snapshots e atualizados somente 24 blocos alterados; status HTTP nulo significa que a revisão não registra resposta HTTP observada. Datas anteriores foram preservadas para snapshots estruturalmente equivalentes.
 
 [FAQ central](https://dapura.ia.br/faq/): 118 perguntas; 48 FAQs locais (3 em cada pilar) e 14 destaques na home. Não confundir as três contagens.
+
+## R216 — coerência do FAQ
+
+Fonte R216 integralmente comparada; HTTP não confirmado nesta revisão. O FAQ central preserva 118 pares visíveis/estruturados; os 14 destaques da home e as 4 perguntas da página [O que é AEO?](https://dapura.ia.br/aeo/o-que-e-aeo/) continuam visíveis, mas não repetidos em FAQPage. Mantidas 48 perguntas locais únicas dos pilares e demais perguntas contextuais. Sem alegação de ganho de ranking, indexação ou rich result.

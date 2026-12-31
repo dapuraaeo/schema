@@ -220,51 +220,9 @@
               "item": "https://dapura.ia.br/aeo/o-que-e-aeo/"
             }
           ]
-        },
-        {
-          "@type": "FAQPage",
-          "@id": "https://dapura.ia.br/aeo/o-que-e-aeo/#faq",
-          "inLanguage": "pt-BR",
-          "isPartOf": {
-            "@id": "https://dapura.ia.br/#site"
-          },
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "AEO garante que a IA vai recomendar a minha empresa?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Não. Nenhum motor garante citação ou recomendação. O AEO constrói elegibilidade — entidade clara, conteúdo citável e prova — e mede o resultado com registro datado."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Preciso de site para fazer AEO?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "A daPura não cria o site do cliente. Sem site, você recebe a estrutura semântica e a direção técnica para criar site e blog por conta própria ou com o seu terceiro; com site, intervimos nas páginas estratégicas."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Quanto custa começar?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "O diagnóstico instantâneo é gratuito. A auditoria completa avulsa custa R$ 1.490, valor fechado; nos planos com monitoramento ela já vem inclusa, sem pagamento à parte. A implementação Essencial custa R$ 4.900 em pagamento único. Depois: Monitorado +R$ 890/mês; Autoridade +R$ 2.490/mês, com 52 conteúdos mensais; Completo +R$ 2.990/mês, com 52 conteúdos e 20 roteiros sociais mensais. Planos mensais têm mínimo de 6 meses."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Em quanto tempo aparece resultado?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "O prazo de até 21 dias da implementação inicia-se após o recebimento e a validação integral dos dados, informações, autorizações e acessos necessários. Citação e recomendação dependem de indexação, consistência e alimentação contínua — por isso o monitoramento mensal existe: para medir, não para prometer prazo de recomendação."
-              }
-            }
-          ]
         }
       ]
     }
   ],
-  "proveniencia": "JSON-LD da release R215; resposta HTTP ainda não observada nesta revisão"
+  "proveniencia": "JSON-LD da release R216; resposta HTTP ainda não observada nesta revisão"
 }
