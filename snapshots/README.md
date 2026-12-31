@@ -6,3 +6,9 @@ Captura de 2026-12-28 das 32 páginas do sitemap oficial: 16 rotas gerais e 16 p
 
 ## Segunda reconferência de 29/12/2026, após harmonização
 Todos os 16 nós Service das rotas gerais passaram a ser estruturalmente iguais ao Service canônico da home; 16 snapshots atualizados e 16 páginas-pilar preservadas. As mensalidades estão separadas da implantação em priceSpecification; as 101 perguntas centrais continuam correspondentes ao HTML. O validador agora testa a identidade estrutural dos 16 Service e a separação dos valores recorrentes.
+
+## R215 — revisão da fonte
+
+R215 — 2026-12-31. HTML comparado à fonte R215; o estado HTTP das alterações depende de conferência pública. Esta referência não comprova indexação nem desempenho. Foram comparados todos os 32 snapshots e atualizados somente 24 blocos alterados; status HTTP nulo significa que a revisão não registra resposta HTTP observada. Datas anteriores foram preservadas para snapshots estruturalmente equivalentes.
+
+[FAQ central](https://dapura.ia.br/faq/): 118 perguntas; 48 FAQs locais (3 em cada pilar) e 14 destaques na home. Não confundir as três contagens.

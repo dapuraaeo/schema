@@ -1,7 +1,7 @@
 {
   "url": "https://dapura.ia.br/blog/seo-e-mecanismos-de-busca/",
-  "capturado_em": "2026-12-28",
-  "status_http": 200,
+  "capturado_em": "2026-12-31",
+  "status_http": null,
   "canonical": "https://dapura.ia.br/blog/seo-e-mecanismos-de-busca/",
   "jsonld": [
     {
@@ -20,7 +20,7 @@
             "@type": "Thing",
             "name": "SEO e mecanismos de busca"
           },
-          "dateModified": "2026-12-27",
+          "dateModified": "2026-12-31",
           "author": {
             "@type": "Organization",
             "name": "daPura AEO",
@@ -60,7 +60,7 @@
             "name": "daPura AEO",
             "url": "https://dapura.ia.br/"
           },
-          "dateModified": "2026-12-27",
+          "dateModified": "2026-12-31",
           "mainEntity": [
             {
               "@type": "Question",
@@ -90,5 +90,6 @@
         }
       ]
     }
-  ]
+  ],
+  "proveniencia": "JSON-LD da release R215; resposta HTTP ainda não observada nesta revisão"
 }

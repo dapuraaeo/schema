@@ -1,7 +1,7 @@
 {
   "url": "https://dapura.ia.br/aeo/o-que-e-aeo/",
-  "capturado_em": "2026-12-30",
-  "status_http": 200,
+  "capturado_em": "2026-12-31",
+  "status_http": null,
   "canonical": "https://dapura.ia.br/aeo/o-que-e-aeo/",
   "jsonld": [
     {
@@ -67,7 +67,7 @@
           "about": {
             "@id": "https://dapura.ia.br/#servico"
           },
-          "dateModified": "2026-12-29",
+          "dateModified": "2026-12-31",
           "url": "https://dapura.ia.br/aeo/o-que-e-aeo/",
           "description": "AEO é a otimização para mecanismos de resposta baseados em IA entenderem, citarem e potencialmente recomendarem a sua empresa. Definição, limites e como medir.",
           "breadcrumb": {
@@ -265,5 +265,6 @@
         }
       ]
     }
-  ]
+  ],
+  "proveniencia": "JSON-LD da release R215; resposta HTTP ainda não observada nesta revisão"
 }

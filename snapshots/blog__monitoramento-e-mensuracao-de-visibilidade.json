@@ -1,7 +1,7 @@
 {
   "url": "https://dapura.ia.br/blog/monitoramento-e-mensuracao-de-visibilidade/",
-  "capturado_em": "2026-12-30",
-  "status_http": 200,
+  "capturado_em": "2026-12-31",
+  "status_http": null,
   "canonical": "https://dapura.ia.br/blog/monitoramento-e-mensuracao-de-visibilidade/",
   "jsonld": [
     {
@@ -20,7 +20,7 @@
             "@type": "Thing",
             "name": "Monitoramento e mensuração de visibilidade"
           },
-          "dateModified": "2026-12-30",
+          "dateModified": "2026-12-31",
           "author": {
             "@type": "Organization",
             "name": "daPura AEO",
@@ -61,7 +61,7 @@
             "name": "daPura AEO",
             "url": "https://dapura.ia.br/"
           },
-          "dateModified": "2026-12-27",
+          "dateModified": "2026-12-31",
           "mainEntity": [
             {
               "@type": "Question",
@@ -91,5 +91,6 @@
         }
       ]
     }
-  ]
+  ],
+  "proveniencia": "JSON-LD da release R215; resposta HTTP ainda não observada nesta revisão"
 }
