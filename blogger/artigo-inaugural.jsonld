@@ -1,0 +1,37 @@
+{
+  "@context": "https://schema.org",
+  "@id": "https://dapuraaeo.blogspot.com/2026/12/blog-post.html#artigo",
+  "@type": "BlogPosting",
+  "author": {
+    "@id": "https://dapura.ia.br/#organizacao",
+    "@type": "Organization",
+    "name": "daPura AEO",
+    "url": "https://dapura.ia.br/"
+  },
+  "dateModified": "2026-12-31T10:50:49-03:00",
+  "datePublished": "2026-12-31T10:50:00-03:00",
+  "description": "Descubra por que sua empresa não aparece nas respostas das IAs e como diagnosticar identidade, indexação, conteúdo e indicadores de visibilidade.",
+  "headline": "Por que minha empresa não aparece nas respostas das IAs? Um diagnóstico em cinco etapas",
+  "inLanguage": "pt-BR",
+  "isPartOf": {
+    "@id": "https://dapuraaeo.blogspot.com/#blog",
+    "@type": "Blog",
+    "name": "Biblioteca editorial da daPura AEO",
+    "url": "https://dapuraaeo.blogspot.com/"
+  },
+  "mainEntityOfPage": {
+    "@id": "https://dapuraaeo.blogspot.com/2026/12/blog-post.html",
+    "@type": "WebPage"
+  },
+  "publisher": {
+    "@id": "https://dapura.ia.br/#organizacao",
+    "@type": "Organization",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://dapura.ia.br/logo-dapura-transparente.png"
+    },
+    "name": "daPura",
+    "url": "https://dapura.ia.br/"
+  },
+  "url": "https://dapuraaeo.blogspot.com/2026/12/blog-post.html"
+}
