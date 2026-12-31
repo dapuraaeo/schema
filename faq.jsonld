@@ -561,7 +561,7 @@
       "name": "FAQ no site ajuda nas buscas e nas IAs?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ajuda como resposta direta à pergunta real, linkada às páginas do serviço. É por isso que este FAQ tem 112 perguntas estratégicas."
+        "text": "Ajuda como resposta direta à pergunta real, linkada às páginas do serviço. É por isso que este FAQ tem 118 perguntas estratégicas."
       }
     },
     {
@@ -898,6 +898,54 @@
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A taxa de recomendação informa a proporção de respostas comerciais válidas e comparáveis nas quais a IA recomenda explicitamente a empresa. Divide-se o número de respostas com indicação favorável pelo total de respostas elegíveis e multiplica-se por 100. Nos planos com monitoramento, a daPura AEO usa 30 perguntas comerciais, cinco sistemas de IA e três concorrentes de referência, com coleta semanal e relatório mensal comparado à baseline original. Nomeação, citação e recomendação são critérios distintos; sem respostas elegíveis, a taxa fica indisponível, não zero. Não é medida de vendas ou garantia de indicação futura."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O que significam os 172 conceitos e os 81 QIDs na arquitetura semântica da daPura AEO?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Os 172 conceitos compõem o catálogo editorial e técnico; 81 identificadores distintos remetem a conceitos ou referências no Wikidata. O catálogo organiza três níveis, 16 eixos, oito grafos e 51 relações tipadas, com correspondências e limitações documentadas. Isso não representa 81 itens criados pela daPura, nem equivalências universais ou garantia de aparecer na IA."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Como os temas e lemas são organizados nos 16 grupos e 41 subgrupos do Blog?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Os grupos são os 16 eixos temáticos e cada tema planejado tem um subgrupo específico entre os 41. O Manual Mestre organiza 1.000 temas, relacionando cada tema a três grafos pertinentes. A página-pilar mostra o assunto e os subgrupos; o planejamento não significa que os artigos já foram publicados."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "A pontuação de visibilidade em IA equivale a todos os indicadores de AEO?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não. Uma pontuação pode sintetizar uma medida específica de visibilidade, dependendo da metodologia. Nomeação, citação, recomendação, exatidão e cobertura têm definições próprias, e cliques em ferramentas de busca são outra unidade. Compare apenas medidas de mesma definição e amostras comparáveis."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Como comparar minha empresa com concorrentes nas respostas de inteligência artificial?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Observe a mesma matriz de perguntas comerciais, sistemas, momentos e critérios para a empresa e os concorrentes. Registre respostas válidas e fontes, indique as limitações da amostra e compare as proporções por critério. Não use uma única resposta ou um resultado sem evidência como ranking universal."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "O que acontece quando uma pergunta não gera uma resposta válida no monitoramento?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Registre a indisponibilidade ou o motivo de exclusão, preserve a evidência e informe a cobertura da amostra. Não atribua zero a uma métrica que não pôde ser calculada. Uma resposta inválida não deve entrar no denominador dos indicadores elegíveis, nem ser apagada da trilha de auditoria."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Como a daPura distingue relações semânticas locais de equivalências no Wikidata?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Uma relação local organiza conceitos para o conteúdo e a navegação; não é uma declaração oficial no Wikidata. Um identificador de referência precisa corresponder ao significado documentado, e relações aproximadas não devem ser marcadas como identidade. O catálogo usa referências existentes e a daPura permanece sem QID institucional."
       }
     }
   ]

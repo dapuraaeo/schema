@@ -18,7 +18,10 @@ for r in rows:
     f=ROOT/'snapshots'/r['snapshot'];s=load(f);ns=nodes(s)
     assert hashlib.sha256(f.read_bytes()).hexdigest()==r['sha256'],r['url']
     assert s['url']==r['url']==s['canonical']==r['canonical'], r['url']
-    assert s['status_http']==int(r['http'])==200
+    if r['http']:
+        assert s['status_http']==int(r['http'])==200
+    else:
+        assert s['status_http'] is None and s.get('proveniencia')=='JSON-LD da release R215; resposta HTTP ainda não observada nesta revisão'
     if s['url'].startswith('https://dapura.ia.br/blog/') and s['url']!='https://dapura.ia.br/blog/':
         page=one(ns,'CollectionPage')
         assert page['@id']==s['url']+'#pagina' and page['url']==s['url']
@@ -55,7 +58,7 @@ for o in one(main,'Service')['offers']:
 
 assert without_context(load(ROOT/'exemplos/website.jsonld'))==one(main,'WebSite')
 faq=one(nodes(byurl['https://dapura.ia.br/faq/']),'FAQPage');model=load(ROOT/'faq.jsonld')
-assert len(faq['mainEntity'])==112
+assert len(faq['mainEntity'])==118
 assert len(one(main,'FAQPage')['mainEntity'])==14
 images=[n for n in main if n.get('@type')=='ImageObject']
 assert len(images)==3
@@ -78,3 +81,11 @@ assert q_indicadores.issubset({q['name'] for q in one(main,'FAQPage')['mainEntit
 perfis = one(main,'Organization')['sameAs']
 assert len(perfis)==len(set(perfis))==13
 assert perfis.count('https://dapuraaeo.blogspot.com/')==1
+
+# R215 catálogo de referências, não equivalências automáticas.
+tech='https://dapura.ia.br/aeo/entidade-e-wikidata/'
+catalog=one(nodes(byurl[tech]),'DefinedTermSet')
+assert catalog['@id']==tech+'#catalogo-81'
+terms=catalog['hasDefinedTerm']
+assert len(terms)==len({x['termCode'] for x in terms})==81
+assert all(x['@id']==tech+'#ref-'+x['termCode'].lower() and 'sameAs' not in x for x in terms)

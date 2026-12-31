@@ -1,7 +1,7 @@
 {
   "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/",
-  "capturado_em": "2026-12-30",
-  "status_http": 200,
+  "capturado_em": "2026-12-31",
+  "status_http": null,
   "canonical": "https://dapura.ia.br/aeo/entidade-e-wikidata/",
   "jsonld": [
     {
@@ -59,7 +59,7 @@
         {
           "@type": "WebPage",
           "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#pagina",
-          "name": "Entidade e Wikidata: quando ligar a empresa — daPura AEO",
+          "name": "Entidade, Wikidata e arquitetura semântica — daPura AEO",
           "inLanguage": "pt-BR",
           "isPartOf": {
             "@id": "https://dapura.ia.br/#site"
@@ -67,9 +67,9 @@
           "about": {
             "@id": "https://dapura.ia.br/#servico"
           },
-          "dateModified": "2026-12-29",
+          "dateModified": "2026-12-31",
           "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/",
-          "description": "Entidade é a empresa como fato reconhecível e consistente. Wikidata só entra quando a empresa cumpre os critérios de notabilidade; antes disso, conectores preparados e entidade forte.",
+          "description": "Arquitetura semântica da daPura AEO: 81 referências Wikidata, 16 eixos, oito grafos e três níveis para organizar presença digital e entender indicadores de IA.",
           "breadcrumb": {
             "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#breadcrumb"
           }
@@ -262,8 +262,909 @@
               }
             }
           ]
+        },
+        {
+          "@type": "DefinedTermSet",
+          "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81",
+          "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81",
+          "name": "Catálogo de 81 referências Wikidata",
+          "description": "As 81 referências abaixo estão organizadas em três níveis: núcleo estratégico, sustentação técnica e infraestrutura de autoridade.",
+          "hasDefinedTerm": [
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q97171941",
+              "name": "Answer Engine Optimization (AEO)",
+              "description": "Práticas de organização de informações para que mecanismos de resposta possam encontrá-las, interpretá-las e utilizá-las.",
+              "termCode": "Q97171941",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q97171941",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q134083964",
+              "name": "Generative Engine Optimization (GEO)",
+              "description": "Otimização de conteúdo para ambientes de busca que produzem respostas generativas, sem implicar inclusão garantida.",
+              "termCode": "Q134083964",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q134083964",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q180711",
+              "name": "Search Engine Optimization (SEO)",
+              "description": "Práticas de melhoria da descoberta e compreensão de páginas por mecanismos de busca.",
+              "termCode": "Q180711",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q180711",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q1323528",
+              "name": "marketing digital",
+              "description": "Atividades de marketing realizadas em canais digitais, incluindo estratégias que não se restringem à busca.",
+              "termCode": "Q1323528",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q1323528",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q39809",
+              "name": "marketing",
+              "description": "Disciplina de compreensão de necessidades e criação de valor para públicos.",
+              "termCode": "Q39809",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q39809",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q1363963",
+              "name": "estratégia de marketing",
+              "description": "Planejamento de objetivos, públicos, canais e ações de marketing.",
+              "termCode": "Q1363963",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q1363963",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q11660",
+              "name": "inteligência artificial",
+              "description": "Campo computacional que desenvolve sistemas capazes de realizar tarefas associadas à inteligência.",
+              "termCode": "Q11660",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q11660",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q115305900",
+              "name": "modelo de linguagem de grande escala (LLM)",
+              "description": "Modelo treinado em grandes conjuntos de dados para processar e gerar linguagem.",
+              "termCode": "Q115305900",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q115305900",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q870780",
+              "name": "chatbot",
+              "description": "Aplicação que permite interação conversacional automatizada.",
+              "termCode": "Q870780",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q870780",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q115564437",
+              "name": "ChatGPT",
+              "description": "Aplicação conversacional da OpenAI; resultados dependem de versão, recursos e contexto.",
+              "termCode": "Q115564437",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q115564437",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q116793893",
+              "name": "Microsoft Copilot",
+              "description": "Assistente da Microsoft; a interface deve ser identificada no protocolo de cada teste.",
+              "termCode": "Q116793893",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q116793893",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q124333951",
+              "name": "Perplexity AI",
+              "description": "Referência contextual à empresa Perplexity AI, não à identidade da interface de busca monitorada.",
+              "termCode": "Q124333951",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q124333951",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q116698014",
+              "name": "Gemini (chatbot)",
+              "description": "Referência registrada para Gemini; confirmar escopo do item antes de afirmar identidade da interface.",
+              "termCode": "Q116698014",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q116698014",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q118876059",
+              "name": "Claude",
+              "description": "Referência contextual à família de modelos Claude, não à identidade da interface conversacional monitorada.",
+              "termCode": "Q118876059",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q118876059",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q112114913",
+              "name": "Meta AI (chatbot)",
+              "description": "Referência registrada para Meta AI; identidade e escopo da interface exigem revisão antes de equivalência.",
+              "termCode": "Q112114913",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q112114913",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q121362277",
+              "name": "recuperação aumentada por geração (RAG)",
+              "description": "Técnica de geração que usa informação recuperada como contexto adicional.",
+              "termCode": "Q121362277",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q121362277",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q33002955",
+              "name": "grafo de conhecimento",
+              "description": "Estrutura de entidades e relações identificáveis; não é um ranking de relevância.",
+              "termCode": "Q33002955",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q33002955",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q54837",
+              "name": "web semântica",
+              "description": "Abordagem para representar dados e relações interpretáveis por máquinas na Web.",
+              "termCode": "Q54837",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q54837",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q515701",
+              "name": "dados ligados (linked data)",
+              "description": "Princípios de publicação e conexão de dados identificados por URIs.",
+              "termCode": "Q515701",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q515701",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q2013",
+              "name": "Wikidata",
+              "description": "Base aberta de conhecimento estruturado; suas políticas não permitem divulgação promocional arbitrária.",
+              "termCode": "Q2013",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q2013",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q3475322",
+              "name": "Schema.org",
+              "description": "Vocabulário de dados estruturados para descrever recursos; revisar as equivalências semânticas registradas.",
+              "termCode": "Q3475322",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q3475322",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q6108942",
+              "name": "JSON-LD",
+              "description": "Serialização JSON para representar dados ligados.",
+              "termCode": "Q6108942",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q6108942",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q4182287",
+              "name": "mecanismo de busca na web",
+              "description": "Sistema especializado em localizar recursos da Web; não confundir com todos os tipos de busca.",
+              "termCode": "Q4182287",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q4182287",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q19541",
+              "name": "motor de busca",
+              "description": "Sistema que localiza informações relevantes em um conjunto de recursos.",
+              "termCode": "Q19541",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q19541",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q816826",
+              "name": "recuperação de informação",
+              "description": "Área que estuda como localizar informações relevantes para uma necessidade.",
+              "termCode": "Q816826",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q816826",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q143163462",
+              "name": "busca com IA",
+              "description": "Busca mediada por técnicas de IA, que não é necessariamente generativa.",
+              "termCode": "Q143163462",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q143163462",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q143163465",
+              "name": "intenção de busca",
+              "description": "Objetivo ou necessidade que motiva uma consulta; pode ser informativa, comercial, transacional ou navegacional.",
+              "termCode": "Q143163465",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q143163465",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q47525747",
+              "name": "mecanismo de resposta",
+              "description": "Sistema voltado à recuperação ou produção de respostas a perguntas; não equivale a todo motor de busca.",
+              "termCode": "Q47525747",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q47525747",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q138646003",
+              "name": "visibilidade em busca com IA",
+              "description": "Grau de presença observada nas respostas de busca com IA, conforme protocolo de medição.",
+              "termCode": "Q138646003",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q138646003",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q122958273",
+              "name": "resultado sem clique",
+              "description": "Situação em que a busca termina sem clique em uma página de resultado.",
+              "termCode": "Q122958273",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q122958273",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q133958690",
+              "name": "llms.txt",
+              "description": "Proposta de arquivo para indicar conteúdo a modelos de linguagem; não é padrão universal nem fator de classificação confirmado.",
+              "termCode": "Q133958690",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q133958690",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q4830453",
+              "name": "empresa (business)",
+              "description": "Conceito geral de organização empresarial, não identificador da daPura.",
+              "termCode": "Q4830453",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q4830453",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q155",
+              "name": "Brasil",
+              "description": "Referência geográfica institucional; não representa uma entidade empresarial particular.",
+              "termCode": "Q155",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q155",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q63769412",
+              "name": "consultoria (serviço)",
+              "description": "Serviço de orientação especializada, não identificador da daPura.",
+              "termCode": "Q63769412",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q63769412",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q30849",
+              "name": "blog",
+              "description": "Coleção editorial de conteúdos publicados em uma estrutura navegável.",
+              "termCode": "Q30849",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q30849",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q189293",
+              "name": "perguntas frequentes (FAQ)",
+              "description": "Conjunto de perguntas recorrentes e respostas voltadas à compreensão de um assunto.",
+              "termCode": "Q189293",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q189293",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q364",
+              "name": "GitHub",
+              "description": "Plataforma de versionamento e colaboração em repositórios de código e documentação.",
+              "termCode": "Q364",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q364",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q138644643",
+              "name": "pontuação de visibilidade em busca com IA",
+              "description": "Medida sintetizada de visibilidade observada em busca com IA; fórmula e universo precisam ser declarados.",
+              "termCode": "Q138644643",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q138644643",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q2704141",
+              "name": "search engine results page",
+              "description": "Página que exibe os resultados de uma consulta em um mecanismo de busca.",
+              "termCode": "Q2704141",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q2704141",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q148461",
+              "name": "busca orgânica",
+              "description": "Resultados obtidos sem pagamento direto pela posição exibida.",
+              "termCode": "Q148461",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q148461",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q1569371",
+              "name": "link building",
+              "description": "Trabalho de obtenção de links relevantes; não substitui qualidade ou evidência editorial.",
+              "termCode": "Q1569371",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q1569371",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q30324357",
+              "name": "SEO local",
+              "description": "Práticas de presença em resultados relacionados à localização, conforme elegibilidade.",
+              "termCode": "Q30324357",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q30324357",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q117246174",
+              "name": "IA generativa",
+              "description": "Técnicas de IA capazes de produzir conteúdo novo a partir de padrões aprendidos.",
+              "termCode": "Q117246174",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q117246174",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q2539",
+              "name": "aprendizagem de máquina",
+              "description": "Área de métodos computacionais que aprendem padrões com dados.",
+              "termCode": "Q2539",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q2539",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q197536",
+              "name": "deep learning",
+              "description": "Subárea de aprendizagem de máquina baseada em redes neurais com múltiplas camadas.",
+              "termCode": "Q197536",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q197536",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q30642",
+              "name": "processamento de linguagem natural",
+              "description": "Campo que trata do processamento computacional da linguagem humana.",
+              "termCode": "Q30642",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q30642",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q85810444",
+              "name": "Transformer",
+              "description": "Arquitetura de rede neural baseada em mecanismos de atenção.",
+              "termCode": "Q85810444",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q85810444",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q1891170",
+              "name": "busca semântica",
+              "description": "Técnicas de busca que consideram significado e relações, além de coincidência literal.",
+              "termCode": "Q1891170",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q1891170",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q6398555",
+              "name": "pesquisa de palavras-chave",
+              "description": "Investigação das expressões utilizadas em consultas para orientar decisões editoriais.",
+              "termCode": "Q6398555",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q6398555",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q913709",
+              "name": "pesquisa de mercado",
+              "description": "Investigação sistemática de públicos, necessidades e condições de mercado.",
+              "termCode": "Q913709",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q913709",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q1662562",
+              "name": "extração de informação",
+              "description": "Identificação e obtenção de fatos ou estruturas relevantes a partir de dados ou textos.",
+              "termCode": "Q1662562",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q1662562",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q324254",
+              "name": "ontologia",
+              "description": "Representação formal de conceitos e relações em um domínio.",
+              "termCode": "Q324254",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q324254",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q7211",
+              "name": "taxonomia",
+              "description": "Organização de conceitos em categorias e hierarquias; o contexto define a aplicação.",
+              "termCode": "Q7211",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q7211",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q1469824",
+              "name": "vocabulário controlado",
+              "description": "Conjunto de termos autorizados e regras para uso consistente.",
+              "termCode": "Q1469824",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q1469824",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q403574",
+              "name": "reconhecimento de entidades nomeadas",
+              "description": "Identificação automática de menções a entidades em textos.",
+              "termCode": "Q403574",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q403574",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q54872",
+              "name": "RDF",
+              "description": "Modelo de representação de dados em declarações de sujeito, predicado e objeto.",
+              "termCode": "Q54872",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q54872",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q54871",
+              "name": "SPARQL",
+              "description": "Linguagem de consulta para dados RDF.",
+              "termCode": "Q54871",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q54871",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q35120",
+              "name": "entidade",
+              "description": "Algo distinguível e identificável em determinado contexto, não necessariamente uma empresa.",
+              "termCode": "Q35120",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q35120",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q17012245",
+              "name": "vinculação de entidades",
+              "description": "Técnica que associa menções em textos a entidades identificadas.",
+              "termCode": "Q17012245",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q17012245",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q595971",
+              "name": "banco de dados de grafos",
+              "description": "Sistema de armazenamento e consulta baseado em nós e relações.",
+              "termCode": "Q595971",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q595971",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q1224764",
+              "name": "alinhamento de ontologias",
+              "description": "Processo de estabelecer correspondências entre conceitos de ontologias, sem presumir identidade.",
+              "termCode": "Q1224764",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q1224764",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q3312185",
+              "name": "Microdata",
+              "description": "Forma de embutir dados estruturados em elementos HTML.",
+              "termCode": "Q3312185",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q3312185",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q507673",
+              "name": "RDFa",
+              "description": "Forma de incorporar declarações RDF a documentos HTML e XML.",
+              "termCode": "Q507673",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q507673",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q21086756",
+              "name": "marketing de conteúdo",
+              "description": "Planejamento e distribuição de conteúdo útil a públicos definidos.",
+              "termCode": "Q21086756",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q21086756",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q845921",
+              "name": "arquitetura de informação",
+              "description": "Organização da informação para facilitar localização, navegação e entendimento.",
+              "termCode": "Q845921",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q845921",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q173373",
+              "name": "gerenciamento de conteúdo",
+              "description": "Processos de criação, revisão, publicação e manutenção do conteúdo.",
+              "termCode": "Q173373",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q173373",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q1196904",
+              "name": "publicação digital",
+              "description": "Disponibilização de material editorial em suporte digital.",
+              "termCode": "Q1196904",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q1196904",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q45842",
+              "name": "rastreador da web",
+              "description": "Programa que percorre páginas e links para descoberta automatizada de recursos.",
+              "termCode": "Q45842",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q45842",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q8777",
+              "name": "HTTP",
+              "description": "Protocolo de transferência de recursos da Web.",
+              "termCode": "Q8777",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q8777",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q44484",
+              "name": "HTTPS",
+              "description": "HTTP transportado por conexão protegida por TLS.",
+              "termCode": "Q44484",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q44484",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q42253",
+              "name": "URL",
+              "description": "Endereço que localiza um recurso em uma rede.",
+              "termCode": "Q42253",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q42253",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q8811",
+              "name": "HTML",
+              "description": "Linguagem de marcação para estruturar documentos web.",
+              "termCode": "Q8811",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q8811",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q2115",
+              "name": "XML",
+              "description": "Linguagem extensível de marcação para dados e documentos.",
+              "termCode": "Q2115",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q2115",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q102014",
+              "name": "hiperlink",
+              "description": "Conexão navegável entre recursos da Web.",
+              "termCode": "Q102014",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q102014",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q11288",
+              "name": "servidor web",
+              "description": "Software que atende solicitações de recursos web.",
+              "termCode": "Q11288",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q11288",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q431289",
+              "name": "marca",
+              "description": "Sinal distintivo que identifica a origem de produtos ou serviços.",
+              "termCode": "Q431289",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q431289",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q5196473",
+              "name": "revisão de clientes",
+              "description": "Avaliação feita por clientes sobre uma experiência; deve ser autêntica.",
+              "termCode": "Q5196473",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q5196473",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q112754",
+              "name": "fonte primária",
+              "description": "Fonte direta e original de uma informação ou evidência.",
+              "termCode": "Q112754",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q112754",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q860554",
+              "name": "indicador de desempenho",
+              "description": "Medida usada para acompanhar desempenho frente a um objetivo explícito.",
+              "termCode": "Q860554",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q860554",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q552515",
+              "name": "inteligência competitiva",
+              "description": "Coleta e análise sistemática de informações relevantes sobre o ambiente competitivo.",
+              "termCode": "Q552515",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q552515",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            },
+            {
+              "@type": "DefinedTerm",
+              "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q116197048",
+              "name": "alucinação em IA",
+              "description": "Produção de informação incorreta ou não fundamentada por sistema de IA; exige verificação com fontes.",
+              "termCode": "Q116197048",
+              "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q116197048",
+              "inDefinedTermSet": {
+                "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#catalogo-81"
+              }
+            }
+          ]
         }
       ]
     }
-  ]
+  ],
+  "proveniencia": "JSON-LD da release R215; resposta HTTP ainda não observada nesta revisão"
 }
