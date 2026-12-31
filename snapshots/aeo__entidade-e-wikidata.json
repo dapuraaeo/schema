@@ -285,7 +285,7 @@
               "@type": "DefinedTerm",
               "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q134083964",
               "name": "Generative Engine Optimization (GEO)",
-              "description": "Otimização de conteúdo para ambientes de busca que produzem respostas generativas, sem implicar inclusão garantida.",
+              "description": "Otimização de conteúdo para mecanismos generativos; o estudo original sustenta esse recorte, mas não a equivalência universal com AEO, SEO para IA ou LLMO.",
               "termCode": "Q134083964",
               "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q134083964",
               "inDefinedTermSet": {
@@ -318,7 +318,7 @@
               "@type": "DefinedTerm",
               "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q39809",
               "name": "marketing",
-              "description": "Disciplina de compreensão de necessidades e criação de valor para públicos.",
+              "description": "Disciplina de compreensão de necessidades e criação de valor para públicos; não equivale a vendas, relações públicas ou pesquisa de mercado.",
               "termCode": "Q39809",
               "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q39809",
               "inDefinedTermSet": {
@@ -394,8 +394,8 @@
             {
               "@type": "DefinedTerm",
               "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q124333951",
-              "name": "Perplexity AI",
-              "description": "Referência contextual à empresa Perplexity AI, não à identidade da interface de busca monitorada.",
+              "name": "Perplexity AI (empresa)",
+              "description": "Referência contextual à empresa Perplexity AI; o produto e a interface monitorada são distintos da organização.",
               "termCode": "Q124333951",
               "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q124333951",
               "inDefinedTermSet": {
@@ -406,7 +406,7 @@
               "@type": "DefinedTerm",
               "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q116698014",
               "name": "Gemini (chatbot)",
-              "description": "Referência registrada para Gemini; confirmar escopo do item antes de afirmar identidade da interface.",
+              "description": "Referência à interface conversacional Gemini da Google, distinta da família de modelos; não valida todas as declarações do item.",
               "termCode": "Q116698014",
               "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q116698014",
               "inDefinedTermSet": {
@@ -416,8 +416,8 @@
             {
               "@type": "DefinedTerm",
               "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q118876059",
-              "name": "Claude",
-              "description": "Referência contextual à família de modelos Claude, não à identidade da interface conversacional monitorada.",
+              "name": "Claude (família de modelos)",
+              "description": "Referência contextual à família de modelos Claude; a interface Claude e suas versões devem ser registradas separadamente.",
               "termCode": "Q118876059",
               "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q118876059",
               "inDefinedTermSet": {
@@ -427,8 +427,8 @@
             {
               "@type": "DefinedTerm",
               "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q112114913",
-              "name": "Meta AI (chatbot)",
-              "description": "Referência registrada para Meta AI; identidade e escopo da interface exigem revisão antes de equivalência.",
+              "name": "Meta AI (referência contextual)",
+              "description": "O item reúne uma descrição de chatbot e declarações sobre divisão empresarial, com um produto distinto relacionado. Não estabelece a identidade da interface Meta AI monitorada.",
               "termCode": "Q112114913",
               "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q112114913",
               "inDefinedTermSet": {
@@ -494,7 +494,7 @@
               "@type": "DefinedTerm",
               "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q3475322",
               "name": "Schema.org",
-              "description": "Vocabulário de dados estruturados para descrever recursos; revisar as equivalências semânticas registradas.",
+              "description": "Projeto e vocabulário para descrever recursos com dados estruturados; distinto de JSON Schema e dos formatos JSON-LD, RDFa e Microdata.",
               "termCode": "Q3475322",
               "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q3475322",
               "inDefinedTermSet": {
@@ -516,7 +516,7 @@
               "@type": "DefinedTerm",
               "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q4182287",
               "name": "mecanismo de busca na web",
-              "description": "Sistema especializado em localizar recursos da Web; não confundir com todos os tipos de busca.",
+              "description": "Sistema especializado em localizar recursos da Web, distinto do conceito genérico de mecanismo de busca; relação hierárquica do item não validada integralmente.",
               "termCode": "Q4182287",
               "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q4182287",
               "inDefinedTermSet": {
@@ -527,7 +527,7 @@
               "@type": "DefinedTerm",
               "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q19541",
               "name": "motor de busca",
-              "description": "Sistema que localiza informações relevantes em um conjunto de recursos.",
+              "description": "Sistema genérico que localiza informações relevantes em um conjunto de recursos; não equivale a todo mecanismo da web nem a uma interface específica.",
               "termCode": "Q19541",
               "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q19541",
               "inDefinedTermSet": {
@@ -549,7 +549,7 @@
               "@type": "DefinedTerm",
               "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q143163462",
               "name": "busca com IA",
-              "description": "Busca mediada por técnicas de IA, que não é necessariamente generativa.",
+              "description": "Em sentido amplo, busca mediada por IA, que não é necessariamente generativa. O item registrado adota recorte de recuperação com síntese de respostas; não equivale à categoria ampla.",
               "termCode": "Q143163462",
               "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q143163462",
               "inDefinedTermSet": {
@@ -560,7 +560,7 @@
               "@type": "DefinedTerm",
               "@id": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q143163465",
               "name": "intenção de busca",
-              "description": "Objetivo ou necessidade que motiva uma consulta; pode ser informativa, comercial, transacional ou navegacional.",
+              "description": "Objetivo que motiva uma consulta de busca, informativa, comercial, transacional ou navegacional; distinto da intenção geral do usuário.",
               "termCode": "Q143163465",
               "url": "https://dapura.ia.br/aeo/entidade-e-wikidata/#ref-q143163465",
               "inDefinedTermSet": {
@@ -1166,5 +1166,5 @@
       ]
     }
   ],
-  "proveniencia": "JSON-LD da release R215; resposta HTTP ainda não observada nesta revisão"
+  "proveniencia": "JSON-LD da release R216; resposta HTTP ainda não observada nesta revisão"
 }

@@ -59,7 +59,7 @@
         {
           "@type": "WebPage",
           "@id": "https://dapura.ia.br/#pagina",
-          "name": "daPura AEO — Seja a resposta da IA",
+          "name": "daPura AEO | Engenharia semântica e visibilidade em IA",
           "inLanguage": "pt-BR",
           "isPartOf": {
             "@id": "https://dapura.ia.br/#site"
@@ -266,125 +266,6 @@
       "@context": "https://schema.org",
       "@graph": [
         {
-          "@type": "FAQPage",
-          "@id": "https://dapura.ia.br/#faq-destaques",
-          "inLanguage": "pt-BR",
-          "mainEntity": [
-            {
-              "@type": "Question",
-              "name": "O que é AEO?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Answer Engine Optimization: estruturar a empresa para ser entendida, citada e potencialmente recomendada quando o cliente pergunta a uma inteligência artificial quem contratar. É o serviço da daPura AEO, detalhado em O sistema."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Vocês garantem que a IA vai me recomendar?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Ninguém controla a resposta de uma IA, e nenhum motor garante citação ou recomendação. Entregamos estrutura, consistência, conteúdo citável e medição honesta da evolução, mês a mês. Quem promete primeiro lugar garantido vende ilusão."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Qual a diferença entre auditoria e monitoramento?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Auditoria é a fotografia: diagnóstico pontual de quem as IAs citam, nomeiam e recomendam hoje. Monitoramento é o filme: a mesma matriz repetida todo mês, com relatório de evolução. Nos planos com monitoramento, a auditoria completa já está inclusa no monitoramento, sem pagamento à parte; avulsa, custa R$ 1.490. Veja os dois em Auditoria."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Como o monitoramento mede resultado?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Matriz fixa de 30 perguntas reais de compra, 5 IAs e 3 concorrentes, registrando separadamente citado, nomeado e recomendado, com relatório mensal e registro datado. Número comparável, não opinião."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Quanto custa?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "O diagnóstico instantâneo é gratuito. A auditoria completa avulsa custa R$ 1.490, valor fechado; nos planos com monitoramento ela já vem inclusa, sem pagamento à parte. A implantação custa R$ 4.900 à vista e, em todos os planos — Essencial, Monitorado, Autoridade e Completo — o primeiro pagamento é o critério de adesão. Depois: Monitorado +R$ 890/mês; Autoridade +R$ 2.490/mês, com 52 conteúdos mensais; Completo +R$ 2.990/mês, com 52 conteúdos e 20 roteiros sociais mensais. Planos mensais têm mínimo de 6 meses. Detalhes em Planos e Auditoria."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Em quanto tempo aparece resultado?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "O prazo de até 21 dias para a implementação inicia-se após o recebimento e a validação integral dos dados, informações, autorizações e acessos necessários aos ambientes digitais previstos no serviço, existentes ou a serem criados. As entregas mensais — monitoramento e relatório, 52 conteúdos mensais nos planos Autoridade e Completo e 20 roteiros de vídeo mensais adicionais no plano Completo — iniciam-se após a conclusão da implementação e o atendimento dos pré-requisitos das respectivas atividades. Citação é construção de semanas a meses, medida todo mês contra a baseline. Os resultados esperados são objetivos técnicos do serviço e não constituem garantia de posicionamento, citação, recomendação, tráfego, conversão ou receita."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "E se eu não tiver site?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "A entidade começa pelo perfil oficial, dados consistentes e presença nas plataformas. Site próprio fortalece e recomendamos; a direção técnica é nossa e o desenvolvimento pode ser do seu fornecedor."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Como começo?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Pelo diagnóstico instantâneo gratuito, que já entrega o resultado da sua base na tela. Se fizer sentido, a auditoria completa — avulsa por R$ 1.490 e já inclusa nos planos com monitoramento — e a proposta vêm com número na mesa."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Preciso autorizar notificações para ver o resultado?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Sim: sem autorizar as notificações, o diagnóstico não é gerado. Ao autorizar, você recebe no máximo uma notificação por dia, gratuita, com o tema e a prévia de cada publicação do blog daPura, e a equipe pode falar com você sobre o diagnóstico. Você pode cancelar quando quiser nas configurações do navegador ou pelo contato@dapura.ia.br, nos termos da Política de Privacidade e da LGPD."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Vocês têm case?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Sim: a DoctorAmo. Parceiros chegaram das 27 UFs, de todos os estados do Brasil, houve convite a processo público de pesquisa de preços para 741.217 habitantes, e quem chegava dizia “o GPT te indicou”, “o Google te indicou”. A operação foi descontinuada para negociação com grupo especializado em saúde. Veja em Case."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "O que é o Portal do Cliente e o Painel à Vista da daPura AEO?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "O Portal do Cliente é a área individual de acompanhamento do contrato. O Painel à Vista é a visão de entregas, indicadores e documentos pertinentes ao serviço contratado. A interface individual está em homologação; até sua liberação, o atendimento oficial permanece disponível."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Como acessar o Portal do Cliente da daPura AEO?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Use o botão Área do Cliente no cabeçalho do site oficial, inclusive no celular. Após a liberação do acesso individual, a identificação será validada pelo e-mail cadastrado no contrato. Cada empresa terá acesso apenas às informações do próprio vínculo."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Qual é a diferença entre indicadores de IA e indicadores de AEO?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Indicadores de IA são um termo amplo, que pode abranger métricas de modelos, sistemas e processos. Indicadores de AEO acompanham a otimização para mecanismos de resposta. Na daPura AEO, os indicadores de presença em IA medem citações, nomeações, recomendações e exatidão sobre a empresa em respostas observadas e comparáveis. Não medem o desempenho técnico geral da IA nem garantem vendas."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Como medir se a inteligência artificial indica a minha empresa?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "A taxa de recomendação informa a proporção de respostas comerciais válidas e comparáveis nas quais a IA recomenda explicitamente a empresa. Divide-se o número de respostas com indicação favorável pelo total de respostas elegíveis e multiplica-se por 100. Nos planos com monitoramento, a daPura AEO usa 30 perguntas comerciais, cinco sistemas de IA e três concorrentes de referência, com coleta semanal e relatório mensal comparado à baseline original. Nomeação, citação e recomendação são critérios distintos; sem respostas elegíveis, a taxa fica indisponível, não zero. Não é medida de vendas ou garantia de indicação futura."
-              }
-            }
-          ]
-        },
-        {
           "@type": "DefinedTermSet",
           "@id": "#glossario-schema",
           "name": "Glossário daPura AEO",
@@ -455,5 +336,5 @@
       ]
     }
   ],
-  "proveniencia": "JSON-LD da release R215; resposta HTTP ainda não observada nesta revisão"
+  "proveniencia": "JSON-LD da release R216; resposta HTTP ainda não observada nesta revisão"
 }

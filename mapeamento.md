@@ -2,13 +2,13 @@
 
 | Página canônica | Tipos de nós no JSON-LD | Snapshot |
 |---|---|---|
-| https://dapura.ia.br/ | BreadcrumbList, DefinedTermSet, FAQPage, Organization, Service, WebPage, WebSite | [snapshot](snapshots/home.json) |
+| https://dapura.ia.br/ | BreadcrumbList, DefinedTermSet, ImageObject, Organization, Service, WebPage, WebSite | [snapshot](snapshots/home.json) |
 | https://dapura.ia.br/aeo/ | BreadcrumbList, DefinedTermSet, Organization, Service, WebPage, WebSite | [snapshot](snapshots/aeo.json) |
-| https://dapura.ia.br/aeo/o-que-e-aeo/ | BreadcrumbList, DefinedTerm, FAQPage, Organization, Service, WebPage, WebSite | [snapshot](snapshots/aeo__o-que-e-aeo.json) |
+| https://dapura.ia.br/aeo/o-que-e-aeo/ | BreadcrumbList, DefinedTerm, Organization, Service, WebPage, WebSite | [snapshot](snapshots/aeo__o-que-e-aeo.json) |
 | https://dapura.ia.br/aeo/geo-e-seo-para-ia/ | BreadcrumbList, DefinedTerm, FAQPage, Organization, Service, WebPage, WebSite | [snapshot](snapshots/aeo__geo-e-seo-para-ia.json) |
 | https://dapura.ia.br/aeo/grafo-semantico/ | BreadcrumbList, DefinedTerm, FAQPage, Organization, Service, WebPage, WebSite | [snapshot](snapshots/aeo__grafo-semantico.json) |
 | https://dapura.ia.br/aeo/como-aparecer-no-chatgpt/ | BreadcrumbList, DefinedTerm, FAQPage, Organization, Service, WebPage, WebSite | [snapshot](snapshots/aeo__como-aparecer-no-chatgpt.json) |
-| https://dapura.ia.br/aeo/entidade-e-wikidata/ | BreadcrumbList, DefinedTerm, FAQPage, Organization, Service, WebPage, WebSite | [snapshot](snapshots/aeo__entidade-e-wikidata.json) |
+| https://dapura.ia.br/aeo/entidade-e-wikidata/ | BreadcrumbList, DefinedTerm, DefinedTermSet, FAQPage, Organization, Service, WebPage, WebSite | [snapshot](snapshots/aeo__entidade-e-wikidata.json) |
 | https://dapura.ia.br/aeo/auditoria/ | BreadcrumbList, Organization, Service, WebPage, WebSite | [snapshot](snapshots/aeo__auditoria.json) |
 | https://dapura.ia.br/aeo/precos/ | BreadcrumbList, Organization, Service, WebPage, WebSite | [snapshot](snapshots/aeo__precos.json) |
 | https://dapura.ia.br/case-doctoramo/ | BreadcrumbList, Organization, Service, WebPage, WebSite | [snapshot](snapshots/case-doctoramo.json) |
@@ -36,3 +36,7 @@
 | https://dapura.ia.br/blog/avaliacao-de-respostas-e-qualidade-da-informacao-gerada-por-ia/ | BreadcrumbList, CollectionPage, FAQPage | [snapshot](snapshots/blog__avaliacao-de-respostas-e-qualidade-da-informacao-gerada-por-ia.json) |
 
 Não declarar BlogPosting para páginas de coleção. FAQ central: 101 perguntas; pilares: 3 por página (48 no total), com paridade de perguntas e respostas visíveis conferida. Nenhum QID da empresa. Não declarar resultado rico ou citação garantidos.
+
+## R216 — coerência do FAQ
+
+Fonte R216 integralmente comparada; HTTP não confirmado nesta revisão. O FAQ central preserva 118 pares visíveis/estruturados; os 14 destaques da home e as 4 perguntas da página [O que é AEO?](https://dapura.ia.br/aeo/o-que-e-aeo/) continuam visíveis, mas não repetidos em FAQPage. Mantidas 48 perguntas locais únicas dos pilares e demais perguntas contextuais. Sem alegação de ganho de ranking, indexação ou rich result.

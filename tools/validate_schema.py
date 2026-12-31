@@ -21,7 +21,7 @@ for r in rows:
     if r['http']:
         assert s['status_http']==int(r['http'])==200
     else:
-        assert s['status_http'] is None and s.get('proveniencia')=='JSON-LD da release R215; resposta HTTP ainda não observada nesta revisão'
+        assert s['status_http'] is None and s.get('proveniencia') in {'JSON-LD da release R215; resposta HTTP ainda não observada nesta revisão','JSON-LD da release R216; resposta HTTP ainda não observada nesta revisão'}
     if s['url'].startswith('https://dapura.ia.br/blog/') and s['url']!='https://dapura.ia.br/blog/':
         page=one(ns,'CollectionPage')
         assert page['@id']==s['url']+'#pagina' and page['url']==s['url']
@@ -59,7 +59,10 @@ for o in one(main,'Service')['offers']:
 assert without_context(load(ROOT/'exemplos/website.jsonld'))==one(main,'WebSite')
 faq=one(nodes(byurl['https://dapura.ia.br/faq/']),'FAQPage');model=load(ROOT/'faq.jsonld')
 assert len(faq['mainEntity'])==118
-assert len(one(main,'FAQPage')['mainEntity'])==14
+assert not any(n.get('@type')=='FAQPage' for n in main)
+assert not any(n.get('@type')=='FAQPage' for n in nodes(byurl['https://dapura.ia.br/aeo/o-que-e-aeo/']))
+qnames=[q['name'] for ss in byurl.values() for n in nodes(ss) if n.get('@type')=='FAQPage' for q in n['mainEntity']]
+assert len(qnames)==len(set(qnames)), 'pergunta estruturada repetida'
 images=[n for n in main if n.get('@type')=='ImageObject']
 assert len(images)==3
 assert len({n['@id'] for n in images})==3
@@ -76,7 +79,7 @@ print(f'OK: {len(rows)} snapshots, {len(faq["mainEntity"])} perguntas e IDs cons
 
 q_indicadores = {'Qual é a diferença entre indicadores de IA e indicadores de AEO?', 'Como medir se a inteligência artificial indica a minha empresa?'}
 assert q_indicadores.issubset({q['name'] for q in faq['mainEntity']})
-assert q_indicadores.issubset({q['name'] for q in one(main,'FAQPage')['mainEntity']})
+# Os destaques permanecem visíveis na home e são validados no HTML de release.
 
 perfis = one(main,'Organization')['sameAs']
 assert len(perfis)==len(set(perfis))==13
