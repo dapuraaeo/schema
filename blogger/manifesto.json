@@ -1,0 +1,16 @@
+[
+  {
+    "url": "https://dapuraaeo.blogspot.com/",
+    "arquivo": "home.jsonld",
+    "sha256": "a72504fe71fefe640c53bf6064357c0203ff50be2b472b5d7c240363203923a6",
+    "data": "2026-12-31",
+    "evidencia": "home: tema publicado R221; grafo, FAQ e imagens conferidos no DOM"
+  },
+  {
+    "url": "https://dapuraaeo.blogspot.com/2026/12/blog-post.html",
+    "arquivo": "artigo-inaugural.jsonld",
+    "sha256": "3ab87cce9d88c6c376c94f4c8c5ff4b32d1defc2c3fe4afd6c9a358c6e9f8842",
+    "data": "2026-12-31",
+    "evidencia": "JSON-LD renderizado verificado no artigo publicado após revisão R217b"
+  }
+]

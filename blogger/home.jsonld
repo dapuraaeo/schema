@@ -1,0 +1,725 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://dapura.ia.br/#organizacao",
+      "name": "daPura",
+      "brand": {
+        "@type": "Brand",
+        "name": "daPura AEO"
+      },
+      "slogan": "Seja a resposta da IA.",
+      "description": "Infraestrutura de entidade para IA: estruturação de empresas para serem compreendidas, citadas e potencialmente recomendadas por mecanismos de resposta baseados em inteligência artificial, com monitoramento mensal de citações.",
+      "url": "https://dapura.ia.br/",
+      "logo": "https://dapura.ia.br/logo-dapura-transparente.png",
+      "sameAs": [
+        "https://www.facebook.com/1499575359908246",
+        "https://www.instagram.com/dapuraaeo/",
+        "https://www.youtube.com/@dapuraaeo",
+        "https://www.tiktok.com/@dapuraaeo",
+        "https://www.linkedin.com/company/dapuraaeo/",
+        "https://x.com/dapuraaeo",
+        "https://www.pinterest.com/dapuraaeo/",
+        "https://medium.com/@dapuraaeo",
+        "https://dapuraaeo.blogspot.com/",
+        "https://www.reddit.com/user/dapuraaeo/",
+        "https://pt.quora.com/profile/DaPura-AEO",
+        "https://github.com/dapuraaeo",
+        "https://www.pensador.com/colecao/dapuraaeo/"
+      ],
+      "email": "contato@dapura.ia.br",
+      "knowsAbout": [
+        "Answer Engine Optimization",
+        "Generative Engine Optimization",
+        "SEO para IA",
+        "infraestrutura de entidade para IA",
+        "grafo semântico",
+        "monitoramento de citações em IA"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://dapuraaeo.blogspot.com/#site",
+      "url": "https://dapuraaeo.blogspot.com/",
+      "name": "Biblioteca daPura AEO",
+      "inLanguage": "pt-BR",
+      "publisher": {
+        "@id": "https://dapura.ia.br/#organizacao"
+      }
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://dapuraaeo.blogspot.com/#pagina",
+      "url": "https://dapuraaeo.blogspot.com/",
+      "name": "Biblioteca daPura AEO | Conteúdo, engenharia semântica e visibilidade em IA",
+      "description": "Biblioteca editorial complementar da daPura AEO com artigos, arquitetura temática e respostas sobre engenharia semântica e presença em IA.",
+      "inLanguage": "pt-BR",
+      "isPartOf": {
+        "@id": "https://dapuraaeo.blogspot.com/#site"
+      },
+      "about": {
+        "@id": "https://dapura.ia.br/#organizacao"
+      },
+      "mainEntity": {
+        "@id": "https://dapuraaeo.blogspot.com/#blog"
+      },
+      "image": [
+        {
+          "@id": "https://dapura.ia.br/painel-a-vista.webp#imagem"
+        },
+        {
+          "@id": "https://dapura.ia.br/painel-relatorios.webp#imagem"
+        },
+        {
+          "@id": "https://dapura.ia.br/painel-decisoes.webp#imagem"
+        }
+      ]
+    },
+    {
+      "@type": "Blog",
+      "@id": "https://dapuraaeo.blogspot.com/#blog",
+      "url": "https://dapuraaeo.blogspot.com/#blog",
+      "name": "Biblioteca editorial da daPura AEO",
+      "inLanguage": "pt-BR",
+      "publisher": {
+        "@id": "https://dapura.ia.br/#organizacao"
+      },
+      "isPartOf": {
+        "@id": "https://dapuraaeo.blogspot.com/#site"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://dapuraaeo.blogspot.com/#topicos",
+      "name": "16 grupos e 41 subgrupos editoriais da daPura AEO",
+      "numberOfItems": 16,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "SEO e mecanismos de busca",
+          "url": "https://dapura.ia.br/blog/seo-e-mecanismos-de-busca/",
+          "item": {
+            "@type": "ItemList",
+            "@id": "https://dapuraaeo.blogspot.com/#eixo-01",
+            "name": "SEO e mecanismos de busca",
+            "numberOfItems": 3,
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "SEO e busca orgânica",
+                "url": "https://dapura.ia.br/blog/seo-e-mecanismos-de-busca/#seo-e-busca-organica"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Resultados e classificação",
+                "url": "https://dapura.ia.br/blog/seo-e-mecanismos-de-busca/#resultados-e-classificacao"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "SEO técnico e local",
+                "url": "https://dapura.ia.br/blog/seo-e-mecanismos-de-busca/#seo-tecnico-e-local"
+              }
+            ]
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "AEO e mecanismos de resposta",
+          "url": "https://dapura.ia.br/blog/aeo-e-mecanismos-de-resposta/",
+          "item": {
+            "@type": "ItemList",
+            "@id": "https://dapuraaeo.blogspot.com/#eixo-02",
+            "name": "AEO e mecanismos de resposta",
+            "numberOfItems": 2,
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Fundamentos e mecanismos de resposta",
+                "url": "https://dapura.ia.br/blog/aeo-e-mecanismos-de-resposta/#fundamentos-e-mecanismos-de-resposta"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Snippets e busca conversacional",
+                "url": "https://dapura.ia.br/blog/aeo-e-mecanismos-de-resposta/#snippets-e-busca-conversacional"
+              }
+            ]
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "GEO e busca generativa",
+          "url": "https://dapura.ia.br/blog/geo-e-busca-generativa/",
+          "item": {
+            "@type": "ItemList",
+            "@id": "https://dapuraaeo.blogspot.com/#eixo-03",
+            "name": "GEO e busca generativa",
+            "numberOfItems": 2,
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Fundamentos e evolução da busca generativa",
+                "url": "https://dapura.ia.br/blog/geo-e-busca-generativa/#fundamentos-e-evolucao-da-busca-generativa"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Visibilidade e experiências generativas",
+                "url": "https://dapura.ia.br/blog/geo-e-busca-generativa/#visibilidade-e-experiencias-generativas"
+              }
+            ]
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Inteligência artificial e modelos de linguagem",
+          "url": "https://dapura.ia.br/blog/inteligencia-artificial-e-modelos-de-linguagem/",
+          "item": {
+            "@type": "ItemList",
+            "@id": "https://dapuraaeo.blogspot.com/#eixo-04",
+            "name": "Inteligência artificial e modelos de linguagem",
+            "numberOfItems": 2,
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Modelos de linguagem e fundamentação",
+                "url": "https://dapura.ia.br/blog/inteligencia-artificial-e-modelos-de-linguagem/#modelos-de-linguagem-e-fundamentacao"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "ChatGPT, Gemini, Copilot e Perplexity",
+                "url": "https://dapura.ia.br/blog/inteligencia-artificial-e-modelos-de-linguagem/#chatgpt-gemini-copilot-e-perplexity"
+              }
+            ]
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Pesquisa, intenção e comportamento de busca",
+          "url": "https://dapura.ia.br/blog/pesquisa-intencao-e-comportamento-de-busca/",
+          "item": {
+            "@type": "ItemList",
+            "@id": "https://dapuraaeo.blogspot.com/#eixo-05",
+            "name": "Pesquisa, intenção e comportamento de busca",
+            "numberOfItems": 2,
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Intenção, jornada e palavras-chave",
+                "url": "https://dapura.ia.br/blog/pesquisa-intencao-e-comportamento-de-busca/#intencao-jornada-e-palavras-chave"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Busca semântica e comportamento sem clique",
+                "url": "https://dapura.ia.br/blog/pesquisa-intencao-e-comportamento-de-busca/#busca-semantica-e-comportamento-sem-clique"
+              }
+            ]
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "Recuperação e processamento da informação",
+          "url": "https://dapura.ia.br/blog/recuperacao-e-processamento-da-informacao/",
+          "item": {
+            "@type": "ItemList",
+            "@id": "https://dapuraaeo.blogspot.com/#eixo-06",
+            "name": "Recuperação e processamento da informação",
+            "numberOfItems": 2,
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Busca vetorial e embeddings",
+                "url": "https://dapura.ia.br/blog/recuperacao-e-processamento-da-informacao/#busca-vetorial-e-embeddings"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Recuperação e ordenação de resultados",
+                "url": "https://dapura.ia.br/blog/recuperacao-e-processamento-da-informacao/#recuperacao-e-ordenacao-de-resultados"
+              }
+            ]
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "name": "Engenharia semântica e Web Semântica",
+          "url": "https://dapura.ia.br/blog/engenharia-semantica-e-web-semantica/",
+          "item": {
+            "@type": "ItemList",
+            "@id": "https://dapuraaeo.blogspot.com/#eixo-07",
+            "name": "Engenharia semântica e Web Semântica",
+            "numberOfItems": 3,
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Web Semântica, RDF, SPARQL e dados ligados",
+                "url": "https://dapura.ia.br/blog/engenharia-semantica-e-web-semantica/#web-semantica-rdf-sparql-e-dados-ligados"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Ontologias, taxonomias e vocabulários",
+                "url": "https://dapura.ia.br/blog/engenharia-semantica-e-web-semantica/#ontologias-taxonomias-e-vocabularios"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Interoperabilidade e consistência",
+                "url": "https://dapura.ia.br/blog/engenharia-semantica-e-web-semantica/#interoperabilidade-e-consistencia"
+              }
+            ]
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "name": "Entidades e grafos de conhecimento",
+          "url": "https://dapura.ia.br/blog/entidades-e-grafos-de-conhecimento/",
+          "item": {
+            "@type": "ItemList",
+            "@id": "https://dapuraaeo.blogspot.com/#eixo-08",
+            "name": "Entidades e grafos de conhecimento",
+            "numberOfItems": 2,
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Entidades, identidade e desambiguação",
+                "url": "https://dapura.ia.br/blog/entidades-e-grafos-de-conhecimento/#entidades-identidade-e-desambiguacao"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Grafos e bases de conhecimento",
+                "url": "https://dapura.ia.br/blog/entidades-e-grafos-de-conhecimento/#grafos-e-bases-de-conhecimento"
+              }
+            ]
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "name": "Schema.org e dados estruturados",
+          "url": "https://dapura.ia.br/blog/schema-org-e-dados-estruturados/",
+          "item": {
+            "@type": "ItemList",
+            "@id": "https://dapuraaeo.blogspot.com/#eixo-09",
+            "name": "Schema.org e dados estruturados",
+            "numberOfItems": 4,
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Schema.org, JSON-LD e dados estruturados",
+                "url": "https://dapura.ia.br/blog/schema-org-e-dados-estruturados/#schema-org-json-ld-e-dados-estruturados"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Entidade, serviço, site e sameAs",
+                "url": "https://dapura.ia.br/blog/schema-org-e-dados-estruturados/#entidade-servico-site-e-sameas"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Metadados, FAQ e navegação estruturada",
+                "url": "https://dapura.ia.br/blog/schema-org-e-dados-estruturados/#metadados-faq-e-navegacao-estruturada"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "llms.txt e formatos de referência",
+                "url": "https://dapura.ia.br/blog/schema-org-e-dados-estruturados/#llms-txt-e-formatos-de-referencia"
+              }
+            ]
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 10,
+          "name": "Conteúdo e arquitetura editorial",
+          "url": "https://dapura.ia.br/blog/conteudo-e-arquitetura-editorial/",
+          "item": {
+            "@type": "ItemList",
+            "@id": "https://dapuraaeo.blogspot.com/#eixo-10",
+            "name": "Conteúdo e arquitetura editorial",
+            "numberOfItems": 4,
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Arquitetura, agrupamento e interligação",
+                "url": "https://dapura.ia.br/blog/conteudo-e-arquitetura-editorial/#arquitetura-agrupamento-e-interligacao"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Unidades de resposta, FAQ e blog técnico",
+                "url": "https://dapura.ia.br/blog/conteudo-e-arquitetura-editorial/#unidades-de-resposta-faq-e-blog-tecnico"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Estratégia, implantação e governança editorial",
+                "url": "https://dapura.ia.br/blog/conteudo-e-arquitetura-editorial/#estrategia-implantacao-e-governanca-editorial"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "Distribuição e comunidades digitais",
+                "url": "https://dapura.ia.br/blog/conteudo-e-arquitetura-editorial/#distribuicao-e-comunidades-digitais"
+              }
+            ]
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 11,
+          "name": "Rastreamento, indexação e infraestrutura web",
+          "url": "https://dapura.ia.br/blog/rastreamento-indexacao-e-infraestrutura-web/",
+          "item": {
+            "@type": "ItemList",
+            "@id": "https://dapuraaeo.blogspot.com/#eixo-11",
+            "name": "Rastreamento, indexação e infraestrutura web",
+            "numberOfItems": 3,
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Rastreamento, sitemap e robots.txt",
+                "url": "https://dapura.ia.br/blog/rastreamento-indexacao-e-infraestrutura-web/#rastreamento-sitemap-e-robots-txt"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Indexação, canonical e versões de URL",
+                "url": "https://dapura.ia.br/blog/rastreamento-indexacao-e-infraestrutura-web/#indexacao-canonical-e-versoes-de-url"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "HTTP, HTML e disponibilidade",
+                "url": "https://dapura.ia.br/blog/rastreamento-indexacao-e-infraestrutura-web/#http-html-e-disponibilidade"
+              }
+            ]
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 12,
+          "name": "Presença digital, autoridade e reputação",
+          "url": "https://dapura.ia.br/blog/presenca-digital-autoridade-e-reputacao/",
+          "item": {
+            "@type": "ItemList",
+            "@id": "https://dapuraaeo.blogspot.com/#eixo-12",
+            "name": "Presença digital, autoridade e reputação",
+            "numberOfItems": 3,
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Serviços AEO e contratação",
+                "url": "https://dapura.ia.br/blog/presenca-digital-autoridade-e-reputacao/#servicos-aeo-e-contratacao"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Perfis, reputação, presença e identidade de marca",
+                "url": "https://dapura.ia.br/blog/presenca-digital-autoridade-e-reputacao/#perfis-reputacao-presenca-e-identidade-de-marca"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Relações públicas e documentação técnica",
+                "url": "https://dapura.ia.br/blog/presenca-digital-autoridade-e-reputacao/#relacoes-publicas-e-documentacao-tecnica"
+              }
+            ]
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 13,
+          "name": "Menções, citações, referências e recomendações por IA",
+          "url": "https://dapura.ia.br/blog/mencoes-citacoes-referencias-e-recomendacoes-por-ia/",
+          "item": {
+            "@type": "ItemList",
+            "@id": "https://dapuraaeo.blogspot.com/#eixo-13",
+            "name": "Menções, citações, referências e recomendações por IA",
+            "numberOfItems": 2,
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Fontes, evidência, cases e governança de afirmações",
+                "url": "https://dapura.ia.br/blog/mencoes-citacoes-referencias-e-recomendacoes-por-ia/#fontes-evidencia-cases-e-governanca-de-afirmacoes"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Citação e recomendação em IA",
+                "url": "https://dapura.ia.br/blog/mencoes-citacoes-referencias-e-recomendacoes-por-ia/#citacao-e-recomendacao-em-ia"
+              }
+            ]
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 14,
+          "name": "Monitoramento e mensuração de visibilidade",
+          "url": "https://dapura.ia.br/blog/monitoramento-e-mensuracao-de-visibilidade/",
+          "item": {
+            "@type": "ItemList",
+            "@id": "https://dapuraaeo.blogspot.com/#eixo-14",
+            "name": "Monitoramento e mensuração de visibilidade",
+            "numberOfItems": 3,
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Diagnóstico, auditoria e monitoramento de marca",
+                "url": "https://dapura.ia.br/blog/monitoramento-e-mensuracao-de-visibilidade/#diagnostico-auditoria-e-monitoramento-de-marca"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Métricas de visibilidade, cliques e citações",
+                "url": "https://dapura.ia.br/blog/monitoramento-e-mensuracao-de-visibilidade/#metricas-de-visibilidade-cliques-e-citacoes"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Search Console e Bing Webmaster Tools",
+                "url": "https://dapura.ia.br/blog/monitoramento-e-mensuracao-de-visibilidade/#search-console-e-bing-webmaster-tools"
+              }
+            ]
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 15,
+          "name": "Inteligência competitiva e benchmarking",
+          "url": "https://dapura.ia.br/blog/inteligencia-competitiva-e-benchmarking/",
+          "item": {
+            "@type": "ItemList",
+            "@id": "https://dapuraaeo.blogspot.com/#eixo-15",
+            "name": "Inteligência competitiva e benchmarking",
+            "numberOfItems": 2,
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Benchmarking e comparação de desempenho",
+                "url": "https://dapura.ia.br/blog/inteligencia-competitiva-e-benchmarking/#benchmarking-e-comparacao-de-desempenho"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Inteligência competitiva e lacunas",
+                "url": "https://dapura.ia.br/blog/inteligencia-competitiva-e-benchmarking/#inteligencia-competitiva-e-lacunas"
+              }
+            ]
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 16,
+          "name": "Avaliação de respostas e qualidade da informação gerada por IA",
+          "url": "https://dapura.ia.br/blog/avaliacao-de-respostas-e-qualidade-da-informacao-gerada-por-ia/",
+          "item": {
+            "@type": "ItemList",
+            "@id": "https://dapuraaeo.blogspot.com/#eixo-16",
+            "name": "Avaliação de respostas e qualidade da informação gerada por IA",
+            "numberOfItems": 2,
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Factualidade, exatidão e alucinação",
+                "url": "https://dapura.ia.br/blog/avaliacao-de-respostas-e-qualidade-da-informacao-gerada-por-ia/#factualidade-exatidao-e-alucinacao"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Reprodutibilidade e qualidade informacional",
+                "url": "https://dapura.ia.br/blog/avaliacao-de-respostas-e-qualidade-da-informacao-gerada-por-ia/#reprodutibilidade-e-qualidade-informacional"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://dapuraaeo.blogspot.com/#faq",
+      "url": "https://dapuraaeo.blogspot.com/#faq",
+      "isPartOf": {
+        "@id": "https://dapuraaeo.blogspot.com/#pagina"
+      },
+      "inLanguage": "pt-BR",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Qual é a diferença entre esta biblioteca e o site oficial da daPura?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Este portal é a biblioteca editorial complementar da daPura AEO. O site dapura.ia.br conserva a referência institucional, os serviços, planos, diagnóstico e Área do Cliente. Aqui, o foco é ensinar e aprofundar os fundamentos com artigos e guias."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Por que minha empresa não aparece nas respostas das IAs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A ausência pode ter diversas causas: conteúdo inacessível ou pouco útil, identidade inconsistente, poucas referências confiáveis, intenção não atendida ou competição. Uma auditoria compara fontes, consultas e respostas antes de propor mudanças."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Qual é a diferença entre SEO, AEO e GEO?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "SEO trabalha a descoberta e presença em mecanismos de busca. AEO procura melhorar a compreensão e elegibilidade de respostas. GEO enfoca a presença como fonte em respostas generativas. São abordagens relacionadas, não equivalentes, e nenhuma garante uma posição."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como a engenharia semântica ajuda minha empresa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ela organiza identidade, serviços, perguntas, conceitos e evidências em relações coerentes. Esse trabalho facilita a interpretação da informação, mas não garante que um mecanismo de busca ou IA selecione a empresa."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Um artigo pode aparecer na resposta de uma IA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pode ser elegível quando público, acessível, relevante, útil e sustentado por evidências. A seleção depende do mecanismo, da consulta, da atualidade e das fontes disponíveis. Publicar não equivale a ser citado."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Para que servem os dados estruturados Schema.org?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Eles expressam fatos do conteúdo em um vocabulário compreensível por máquinas, como entidade, artigo e relação entre páginas. Devem corresponder ao conteúdo visível e não substituem qualidade ou evidências."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como saber se a empresa foi citada, nomeada ou recomendada?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A citação registra a referência a uma fonte; a nomeação registra a menção explícita da marca; a recomendação registra uma indicação contextual. Os eventos devem ser medidos separadamente e com a pergunta e a data registradas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O que é uma linha de base ou baseline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "É a primeira medição documentada, realizada com critérios explícitos. Ela permite comparar o desempenho futuro, sem modificar retrospectivamente o ponto de partida nem atribuir causalidade sem evidências."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O que são indicadores de IA e indicadores de AEO?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "São métricas que ajudam a acompanhar a visibilidade e a qualidade das respostas, como frequência de menções, citações, recomendações, precisão e comparação entre períodos. Devem indicar fonte, método e limites."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como funciona o Painel à Vista?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O Painel à Vista é o acompanhamento na Área do Cliente da daPura. Indicadores e relatórios dependem do plano contratado e dos dados efetivamente disponíveis. O acesso institucional está no site oficial."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O Blogger pode substituir o site oficial de uma empresa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pode atuar como portal editorial público e indexável. Se a empresa já possui um site, a melhor integração preserva sua identidade e evita cópias concorrentes, aproveitando conteúdos complementares e links úteis."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "A daPura garante que minha empresa será recomendada?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. A engenharia de AEO busca melhorar a elegibilidade e permite acompanhar evidências. Nenhum fornecedor controla a escolha final dos buscadores ou sistemas de IA, nem pode garantir citações, receita ou posição."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Qual é o primeiro passo para melhorar a visibilidade em IA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Comece por um diagnóstico da situação atual: serviços, identidade, perguntas reais, páginas acessíveis, fontes confiáveis e medição. No site oficial, a daPura disponibiliza um diagnóstico instantâneo e informações sobre a auditoria completa."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://dapura.ia.br/painel-a-vista.webp#imagem",
+      "contentUrl": "https://dapura.ia.br/painel-a-vista.webp",
+      "name": "Visão integrada dos indicadores",
+      "description": "Exemplo ilustrativo do Painel à Vista em notebook e celular, com gráficos, métricas de presença em IA e amostras de relatórios. Dados fictícios.",
+      "caption": "Comece pela linha de base. Compare períodos equivalentes para distinguir o que mudou e o que ainda precisa ser investigado.",
+      "width": 3840,
+      "height": 2160,
+      "encodingFormat": "image/webp",
+      "inLanguage": "pt-BR",
+      "creditText": "daPura AEO"
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://dapura.ia.br/painel-relatorios.webp#imagem",
+      "contentUrl": "https://dapura.ia.br/painel-relatorios.webp",
+      "name": "Relatórios que explicam o cenário",
+      "description": "Amostras fictícias de auditoria inicial, monitoramento de presença em IA e acompanhamento semanal de entregas.",
+      "caption": "Um relatório útil informa período, fonte, metodologia, entregas e limitações. Volume publicado não equivale a visibilidade nem a recomendação.",
+      "width": 3840,
+      "height": 2160,
+      "encodingFormat": "image/webp",
+      "inLanguage": "pt-BR",
+      "creditText": "daPura AEO"
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://dapura.ia.br/painel-decisoes.webp#imagem",
+      "contentUrl": "https://dapura.ia.br/painel-decisoes.webp",
+      "name": "Evidências para orientar decisões",
+      "description": "Ilustração da jornada de diagnóstico, acompanhamento de indicadores e definição de prioridades com base em evidências.",
+      "caption": "O objetivo é orientar prioridades com fatos observados, não prometer posições, citações, vendas ou retorno financeiro.",
+      "width": 3840,
+      "height": 2160,
+      "encodingFormat": "image/webp",
+      "inLanguage": "pt-BR",
+      "creditText": "daPura AEO"
+    }
+  ]
+}
