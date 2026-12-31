@@ -74,3 +74,7 @@ print(f'OK: {len(rows)} snapshots, {len(faq["mainEntity"])} perguntas e IDs cons
 q_indicadores = {'Qual é a diferença entre indicadores de IA e indicadores de AEO?', 'Como medir se a inteligência artificial indica a minha empresa?'}
 assert q_indicadores.issubset({q['name'] for q in faq['mainEntity']})
 assert q_indicadores.issubset({q['name'] for q in one(main,'FAQPage')['mainEntity']})
+
+perfis = one(main,'Organization')['sameAs']
+assert len(perfis)==len(set(perfis))==13
+assert perfis.count('https://dapuraaeo.blogspot.com/')==1

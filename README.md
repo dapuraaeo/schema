@@ -32,3 +32,6 @@ FAQ central com 110 perguntas pareadas; 12 no destaque da home e três ImageObje
 
 ## Segunda revisão de 30/12/2026 — R146
 FAQ central com 112 perguntas e destaques da home com 14, incluindo duas novas perguntas sobre indicadores de IA, indicadores de AEO e taxa de recomendação. Cinco snapshots registram as descrições atualizadas da home, FAQ, auditoria, observatório e pilar de monitoramento. IDs canônicos, dezesseis Services idênticos e os três ImageObject da home preservados. Snapshot, manifesto e validador atualizados em conjunto.
+
+## Revisão de 30/12/2026 — Blogger, diagnóstico e Painel à Vista
+O Blogger oficial (https://dapuraaeo.blogspot.com/) integra o sameAs da Organization em 16 rotas publicadas. Foram conferidos os 32 snapshots com os blocos JSON-LD da versão publicada; somente 16 mudaram, exclusivamente pelo novo canal. O formulário e a posição da seção Painel à Vista mudaram no HTML, sem alterar IDs, FAQPage, Service ou ImageObject. [Dossiê do diagnóstico](https://github.com/dapuraaeo/docs/blob/main/paginas/aeo__auditoria.md) · [Painel à Vista](https://dapura.ia.br/#painel-a-vista). Sem alegar indexação, resultados de presença em IA ou homologação em todos os dispositivos.
