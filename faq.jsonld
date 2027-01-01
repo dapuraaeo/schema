@@ -561,7 +561,7 @@
       "name": "FAQ no site ajuda nas buscas e nas IAs?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ajuda como resposta direta à pergunta real, linkada às páginas do serviço. É por isso que este FAQ tem 118 perguntas estratégicas."
+        "text": "Ajuda como resposta direta à pergunta real, linkada às páginas do serviço. É por isso que este FAQ tem 124 perguntas estratégicas."
       }
     },
     {
@@ -593,7 +593,7 @@
       "name": "Vocês atendem qualquer cidade?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Atendemos onde a empresa atende e onde a conta fecha: qualificação por dor, ticket e capacidade, não por segmento nem por cidade."
+        "text": "Sim. O atendimento remoto da daPura AEO alcança todo o território brasileiro, em qualquer município, conforme o escopo contratado e a capacidade de atendimento. A cobertura geográfica do serviço não significa presença física local. Consulte nossa abrangência nacional por UF, município e DDD. Consulte a abrangência nacional."
       }
     },
     {
@@ -946,6 +946,60 @@
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Uma relação local organiza conceitos para o conteúdo e a navegação; não é uma declaração oficial no Wikidata. Um identificador de referência precisa corresponder ao significado documentado, e relações aproximadas não devem ser marcadas como identidade. O catálogo usa referências existentes e a daPura permanece sem QID institucional."
+      }
+    },
+    {
+      "@type": "Question",
+      "@id": "https://dapura.ia.br/faq/#aparecer-ias-google",
+      "name": "Como fazer minha empresa aparecer nas IAs e no Google?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "É possível melhorar as condições para sua empresa ser encontrada no Google e em outros sites de busca, como Bing, e ser compreendida e citada em respostas de sistemas de IA como ChatGPT, Gemini, Perplexity, Microsoft Copilot, Claude e Meta AI. Comece por identificar as dúvidas comerciais dos clientes, corrigir dados oficiais e manter páginas acessíveis, serviços, áreas de atendimento, conteúdo original e evidências verificáveis. A engenharia semântica da daPura AEO conecta esses elementos; cada mecanismo decide o que exibir, sem garantia de posição ou recomendação. Diagnóstico instantâneo gratuito."
+      }
+    },
+    {
+      "@type": "Question",
+      "@id": "https://dapura.ia.br/faq/#aparecer-nas-ias",
+      "name": "Como aparecer nas IAs e no Google?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Quem quer aparecer nas buscas do Google, em mecanismos como Bing e em respostas de IAs como ChatGPT, Gemini, Perplexity, Claude e Microsoft Copilot precisa de uma presença digital coerente e recuperável. SEO cuida da descoberta e indexação; AEO organiza informações claras para perguntas e respostas; GEO trata da presença em experiências generativas. A daPura AEO considera essas camadas de forma complementar e mede observações conforme o plano, porque visibilidade não equivale a contratação. Entenda AEO, GEO e SEO para IA."
+      }
+    },
+    {
+      "@type": "Question",
+      "@id": "https://dapura.ia.br/faq/#vender-pelas-ias",
+      "name": "É possível vender pelas IAs?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim, indiretamente: respostas de ChatGPT, Gemini, Copilot, Perplexity, Claude ou Meta AI podem ajudar pessoas a descobrir, comparar e decidir sobre empresas. Google e outros sites de busca também participam desse caminho. Uma recomendação pode gerar uma visita, contato, orçamento ou compra, se houver um caminho legítimo de conversão. A daPura AEO estrutura a presença e acompanha indicadores de AEO por plano; a venda depende ainda de preço, oferta, confiança, atendimento e decisão do comprador. Não há garantia de vendas. Calcule uma estimativa de equilíbrio."
+      }
+    },
+    {
+      "@type": "Question",
+      "@id": "https://dapura.ia.br/faq/#ias-vendem-para-mim",
+      "name": "As IAs podem vender para mim?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "As inteligências artificiais podem participar da descoberta e decisão de compra, mas não são vendedores contratados da sua empresa. ChatGPT, Gemini, Perplexity, Claude, Microsoft Copilot e Meta AI, assim como Google e outros mecanismos de busca, podem apresentar informações, opções de fornecedores ou links. Recursos de transação dependem da plataforma e de integrações autorizadas. A daPura AEO trabalha para a empresa ser compreendida, citada e potencialmente recomendada, direcionando o interessado a canais oficiais; não garante tráfego, pedidos nem receita. Veja o diagnóstico."
+      }
+    },
+    {
+      "@type": "Question",
+      "@id": "https://dapura.ia.br/faq/#mapa-interativo-aeo",
+      "name": "O que é o Mapa Interativo de AEO para IA, Google e sites de busca?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "É uma representação navegável da arquitetura documentada da daPura AEO. Ela mostra, em pontos e conexões, como engenharia semântica, identidade digital, conteúdo, auditoria, evidências e indicadores se relacionam para melhorar as condições de compreensão por Google, outros mecanismos de busca e sistemas de IA. É possível ampliar, arrastar e selecionar pontos para consultar sua função pública. O mapa não revela dados de clientes, regras privadas ou credenciais, nem representa garantia de recomendação. Explore o Mapa Interativo de AEO."
+      }
+    },
+    {
+      "@type": "Question",
+      "@id": "https://dapura.ia.br/faq/#onde-dapura-atende",
+      "name": "Onde a daPura atende?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A daPura AEO oferece atendimento digital e remoto em todo o território brasileiro, abrangendo os 26 estados e o Distrito Federal, nas cinco regiões, inclusive capitais e municípios do interior. A cobertura inclui os 67 DDDs distintos do Brasil, conforme o Plano Geral de Códigos Nacionais da Anatel. Não indica a existência de filiais físicas em cada localidade; a contratação depende do escopo e capacidade de atendimento. Consulte a relação completa por cidade, UF e DDD. Consultar todos os municípios e DDDs."
       }
     }
   ]

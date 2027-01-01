@@ -1,0 +1,55 @@
+{
+  "url": "https://dapura.ia.br/abrangencia/",
+  "capturado_em": "2027-01-01",
+  "status_http": null,
+  "canonical": "https://dapura.ia.br/abrangencia/",
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://dapura.ia.br/abrangencia/#pagina",
+          "url": "https://dapura.ia.br/abrangencia/",
+          "name": "Área de abrangência da daPura AEO: Brasil, municípios e DDDs",
+          "description": "Atendimento remoto nacional; consulte os municípios e 67 DDDs do Brasil.",
+          "isPartOf": {
+            "@id": "https://dapura.ia.br/#site"
+          },
+          "about": {
+            "@id": "https://dapura.ia.br/#servico"
+          },
+          "publisher": {
+            "@id": "https://dapura.ia.br/#organizacao"
+          },
+          "dateModified": "2027-01-01"
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://dapura.ia.br/#organizacao",
+          "name": "daPura",
+          "url": "https://dapura.ia.br/",
+          "areaServed": {
+            "@type": "Country",
+            "name": "Brasil",
+            "sameAs": "https://www.wikidata.org/wiki/Q155"
+          }
+        },
+        {
+          "@type": "Service",
+          "@id": "https://dapura.ia.br/#servico",
+          "name": "daPura AEO",
+          "provider": {
+            "@id": "https://dapura.ia.br/#organizacao"
+          },
+          "areaServed": {
+            "@type": "Country",
+            "name": "Brasil",
+            "sameAs": "https://www.wikidata.org/wiki/Q155"
+          }
+        }
+      ]
+    }
+  ],
+  "proveniencia": "JSON-LD da release publicada R266; sem captura HTTP individual nesta revisão"
+}

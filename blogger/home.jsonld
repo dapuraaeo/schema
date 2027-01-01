@@ -36,7 +36,11 @@
         "infraestrutura de entidade para IA",
         "grafo semântico",
         "monitoramento de citações em IA"
-      ]
+      ],
+      "areaServed": {
+        "@type": "Country",
+        "name": "Brasil"
+      }
     },
     {
       "@type": "WebSite",
@@ -74,6 +78,11 @@
         {
           "@id": "https://dapura.ia.br/painel-decisoes.webp#imagem"
         }
+      ],
+      "relatedLink": [
+        "https://dapura.ia.br/mapa-aeo/",
+        "https://dapura.ia.br/abrangencia/",
+        "https://dapura.ia.br/faq/"
       ]
     },
     {
@@ -678,6 +687,46 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Comece por um diagnóstico da situação atual: serviços, identidade, perguntas reais, páginas acessíveis, fontes confiáveis e medição. No site oficial, a daPura disponibiliza um diagnóstico instantâneo e informações sobre a auditoria completa."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como organizar minha presença no Google e nas IAs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Comece verificando se a empresa, os serviços, as áreas atendidas e as fontes oficiais estão claros e acessíveis. Depois, formule perguntas reais dos clientes e observe respostas de ChatGPT, Gemini, Claude, Copilot, Perplexity e Meta AI, além de buscas no Google e em outros sites de busca, como Bing. Registre a data e as evidências; nenhum canal garante presença."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "É possível transformar respostas de IAs em oportunidades de venda?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim, uma resposta pode iniciar a descoberta de uma empresa e encaminhar o interessado a um canal oficial. A venda depende da necessidade, oferta, confiança e atendimento. Meça contatos qualificados e conversões reais separadamente de nomeações, citações e recomendações."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como interpretar o Mapa Interativo de AEO da daPura?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O mapa público é uma visualização navegável da arquitetura de engenharia semântica. É possível tocar em um ponto, ampliar, abrir a tela exclusiva e acompanhar relações selecionadas. Ele explica como atividades e referências se articulam, sem expor a operação privada nem garantir posicionamento."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O mapa estratégico e os grafos de referência são a mesma coisa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. Os grafos de referência organizam conceitos, identificadores e relações semânticas. O mapa estratégico apresenta a rede documental e operacional em uma visão pública. São camadas complementares da arquitetura, com finalidades distintas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Onde a daPura atende empresas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A daPura presta atendimento remoto em todo o território brasileiro: 26 estados e Distrito Federal. A página institucional de abrangência permite localizar os 67 códigos DDD e as 5.571 localidades catalogadas. Essa cobertura não significa que existam escritórios em todas as localidades."
           }
         }
       ]

@@ -1,6 +1,6 @@
 {
   "url": "https://dapura.ia.br/",
-  "capturado_em": "2026-12-31",
+  "capturado_em": "2027-01-01",
   "status_http": null,
   "canonical": "https://dapura.ia.br/",
   "jsonld": [
@@ -44,7 +44,12 @@
             "https://pt.quora.com/profile/DaPura-AEO",
             "https://github.com/dapuraaeo",
             "https://www.pensador.com/colecao/dapuraaeo/"
-          ]
+          ],
+          "areaServed": {
+            "@type": "Country",
+            "name": "Brasil",
+            "sameAs": "https://www.wikidata.org/wiki/Q155"
+          }
         },
         {
           "@type": "WebSite",
@@ -93,7 +98,11 @@
           "provider": {
             "@id": "https://dapura.ia.br/#organizacao"
           },
-          "areaServed": "BR",
+          "areaServed": {
+            "@type": "Country",
+            "name": "Brasil",
+            "sameAs": "https://www.wikidata.org/wiki/Q155"
+          },
           "description": "Serviço em quatro frentes. Implementação: entrega contratada de estruturação da identidade canônica, engenharia semântica, mapa estratégico de 1.000 temas, intervenções técnicas nas páginas estratégicas, alinhamento da presença oficial e medição inicial; finalidade técnica de constituir infraestrutura de entidade digital coerente e verificável; resultado esperado de fortalecer a elegibilidade para ser encontrada, citada, nomeada e recomendada, sem garantia. Monitoramento: acompanhamento semanal, análise comparativa com concorrentes, relatório mensal e recomendações, para medir citações, nomeação e recomendações e decidir com evidências. Alimentação de conteúdo: 52 conteúdos mensais nos planos Autoridade e Completo, incluindo artigos para o blog da empresa, para fortalecer autoridade temática e informações citáveis. Roteiros de vídeo para redes sociais: 20 roteiros mensais adicionais no plano Completo, destinados à produção audiovisual pela equipe do cliente. A implementação é entregue em até 21 dias após o recebimento e a validação integral de dados, informações, autorizações e acessos necessários; as entregas recorrentes iniciam-se após a conclusão da implementação e o atendimento dos pré-requisitos da atividade. O primeiro pagamento é o critério de adesão e não se confunde com o marco de início dos prazos técnicos. Volumes projetados em horizontes de 6, 12 e 24 meses dependem do plano contratado e da continuidade das entregas, e não constituem resultados comprovados. Resultados esperados não constituem garantia de posicionamento, citação, recomendação, tráfego, conversão ou receita.",
           "offers": [
             {
@@ -336,5 +345,5 @@
       ]
     }
   ],
-  "proveniencia": "JSON-LD da release R216; resposta HTTP ainda não observada nesta revisão"
+  "proveniencia": "JSON-LD da release publicada R266; sem captura HTTP individual nesta revisão"
 }

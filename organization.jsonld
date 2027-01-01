@@ -36,5 +36,10 @@
     "https://pt.quora.com/profile/DaPura-AEO",
     "https://github.com/dapuraaeo",
     "https://www.pensador.com/colecao/dapuraaeo/"
-  ]
+  ],
+  "areaServed": {
+    "@type": "Country",
+    "name": "Brasil",
+    "sameAs": "https://www.wikidata.org/wiki/Q155"
+  }
 }

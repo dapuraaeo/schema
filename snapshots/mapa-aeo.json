@@ -1,0 +1,56 @@
+{
+  "url": "https://dapura.ia.br/mapa-aeo/",
+  "capturado_em": "2027-01-01",
+  "status_http": null,
+  "canonical": "https://dapura.ia.br/mapa-aeo/",
+  "jsonld": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://dapura.ia.br/mapa-aeo/#webpage",
+          "url": "https://dapura.ia.br/mapa-aeo/",
+          "name": "Mapa Interativo de AEO para IA, Google e sites de busca",
+          "description": "Representação pública da arquitetura documentada da prestação de serviços de engenharia semântica da daPura.",
+          "inLanguage": "pt-BR",
+          "isPartOf": {
+            "@type": "WebSite",
+            "url": "https://dapura.ia.br/",
+            "name": "daPura AEO"
+          },
+          "publisher": {
+            "@id": "https://dapura.ia.br/#organizacao"
+          },
+          "about": {
+            "@type": "Service",
+            "name": "daPura AEO — engenharia semântica e visibilidade em inteligência artificial",
+            "url": "https://dapura.ia.br/aeo/"
+          },
+          "breadcrumb": {
+            "@id": "https://dapura.ia.br/mapa-aeo/#breadcrumb"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://dapura.ia.br/mapa-aeo/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Início",
+              "item": "https://dapura.ia.br/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Mapa interativo de AEO",
+              "item": "https://dapura.ia.br/mapa-aeo/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "proveniencia": "JSON-LD da release publicada R266; sem captura HTTP individual nesta revisão"
+}

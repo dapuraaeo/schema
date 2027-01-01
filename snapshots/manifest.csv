@@ -1,5 +1,5 @@
 url,snapshot,capturado_em,http,canonical,sha256
-https://dapura.ia.br/,home.json,2026-12-31,,https://dapura.ia.br/,5e1da17bbb20da53b3c91ce881f8892f2aa93b1d8d607d3085f14e32fbb20b5f
+https://dapura.ia.br/,home.json,2027-01-01,,https://dapura.ia.br/,5f9a4a0ec62fd8ba34ac05cd5ac917676522b828ba21856b64240f894b6642ec
 https://dapura.ia.br/aeo/,aeo.json,2026-12-30,200,https://dapura.ia.br/aeo/,ca8cd10a61e3ea802516fd566c443a82a22465fe7d10696abb9eab7a382f19fe
 https://dapura.ia.br/aeo/o-que-e-aeo/,aeo__o-que-e-aeo.json,2026-12-31,,https://dapura.ia.br/aeo/o-que-e-aeo/,1aa26e0bfd4537c42931a744d3b4b2d2ab61786911a179327017a0eba22371d7
 https://dapura.ia.br/aeo/geo-e-seo-para-ia/,aeo__geo-e-seo-para-ia.json,2026-12-31,,https://dapura.ia.br/aeo/geo-e-seo-para-ia/,da89474e84aea96d18d62954164f440dd9b582bc6f0b1b3a601e46cedc3e2c4f
@@ -9,9 +9,9 @@ https://dapura.ia.br/aeo/entidade-e-wikidata/,aeo__entidade-e-wikidata.json,2026
 https://dapura.ia.br/aeo/auditoria/,aeo__auditoria.json,2026-12-30,200,https://dapura.ia.br/aeo/auditoria/,d95219dd932b0b15759c47b3a61a5970424b045c1140e7da822c8d7bc701f4ca
 https://dapura.ia.br/aeo/precos/,aeo__precos.json,2026-12-30,200,https://dapura.ia.br/aeo/precos/,230a833266c1afd3c14d48e0a2ba9c1ececa8c94d522dca81ce6e509a1e5406d
 https://dapura.ia.br/case-doctoramo/,case-doctoramo.json,2026-12-30,200,https://dapura.ia.br/case-doctoramo/,ed3f5604ef5e4b9b7a0731793ca64b5d0d16ec4bc748904b050d6cc396591487
-https://dapura.ia.br/faq/,faq.json,2026-12-31,,https://dapura.ia.br/faq/,8a01c9e794eba7e850cff6d931639a29b350a7f6e41aba1a4c777f887294c6f0
+https://dapura.ia.br/faq/,faq.json,2027-01-01,,https://dapura.ia.br/faq/,07ebe917d9267a2813219094d88406eb8b7595c1f580f2df98b30400eef102f8
 https://dapura.ia.br/blog/,blog.json,2026-12-31,,https://dapura.ia.br/blog/,7847a324c019f97ccddd31966c72e19e2b54bebe4c5030eed708d0cf3eb5d4df
-https://dapura.ia.br/missao-visao-valores/,missao-visao-valores.json,2026-12-30,200,https://dapura.ia.br/missao-visao-valores/,30b8750c9186c993856cc26f17a43d9a79998a18ada3c5ddbf5a8279e71bd3c4
+https://dapura.ia.br/missao-visao-valores/,missao-visao-valores.json,2027-01-01,,https://dapura.ia.br/missao-visao-valores/,278ba1d86f62fd2ac9601f825e56890c9d3b31679d0cbb38b59f46f1e87d2200
 https://dapura.ia.br/termos-de-uso/,termos-de-uso.json,2026-12-30,200,https://dapura.ia.br/termos-de-uso/,c7528704c20e1d1e40c154101af51d15ab0eb1475b16b5480334bba9b041624f
 https://dapura.ia.br/privacidade/,privacidade.json,2026-12-30,200,https://dapura.ia.br/privacidade/,5365686b43a175f3e23ad624fba759277a660eade6c72cd9a5ee9249378fc69a
 https://dapura.ia.br/observatorio/,observatorio.json,2026-12-30,200,https://dapura.ia.br/observatorio/,7fda5d68aa9d3bba60d724a04685d2c6dd18f636f7e3c2f8e3a7f683aba966e5
@@ -31,3 +31,5 @@ https://dapura.ia.br/blog/mencoes-citacoes-referencias-e-recomendacoes-por-ia/,b
 https://dapura.ia.br/blog/monitoramento-e-mensuracao-de-visibilidade/,blog__monitoramento-e-mensuracao-de-visibilidade.json,2026-12-31,,https://dapura.ia.br/blog/monitoramento-e-mensuracao-de-visibilidade/,c79e317b5330dbfeba6580facb83f117f72f51f3d292dc42dab7b39be0a78d44
 https://dapura.ia.br/blog/inteligencia-competitiva-e-benchmarking/,blog__inteligencia-competitiva-e-benchmarking.json,2026-12-31,,https://dapura.ia.br/blog/inteligencia-competitiva-e-benchmarking/,a4eea3cbc5cecec9add7ef1bf2b649799775d2f374c94d186b4e655962b3d546
 https://dapura.ia.br/blog/avaliacao-de-respostas-e-qualidade-da-informacao-gerada-por-ia/,blog__avaliacao-de-respostas-e-qualidade-da-informacao-gerada-por-ia.json,2026-12-31,,https://dapura.ia.br/blog/avaliacao-de-respostas-e-qualidade-da-informacao-gerada-por-ia/,f0fb585f6925ef13a1734fd354816e454a1d7ad45123a3bf78859aeb50e1656a
+https://dapura.ia.br/abrangencia/,abrangencia.json,2027-01-01,,https://dapura.ia.br/abrangencia/,d1fec651252d6802a1bcdf32f493a786f6b026136e1538e8a867ce91293f1672
+https://dapura.ia.br/mapa-aeo/,mapa-aeo.json,2027-01-01,,https://dapura.ia.br/mapa-aeo/,be00c92091e3631065644f9d6794693d2981650207b415e55fa64705f465f56a

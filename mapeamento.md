@@ -1,5 +1,8 @@
 # Mapa dos dados estruturados observados
 
+## Atualização R268
+O inventário vigente contém 34 páginas, 124 perguntas centrais e 48 FAQs locais em 16 pilares; Blogger R267 tem 18 FAQs editoriais distintas. As contagens datadas abaixo são históricas. Country Brasil Q155 representa somente o território, não a marca.
+
 | Página canônica | Tipos de nós no JSON-LD | Snapshot |
 |---|---|---|
 | https://dapura.ia.br/ | BreadcrumbList, DefinedTermSet, ImageObject, Organization, Service, WebPage, WebSite | [snapshot](snapshots/home.json) |
@@ -34,6 +37,8 @@
 | https://dapura.ia.br/blog/monitoramento-e-mensuracao-de-visibilidade/ | BreadcrumbList, CollectionPage, FAQPage | [snapshot](snapshots/blog__monitoramento-e-mensuracao-de-visibilidade.json) |
 | https://dapura.ia.br/blog/inteligencia-competitiva-e-benchmarking/ | BreadcrumbList, CollectionPage, FAQPage | [snapshot](snapshots/blog__inteligencia-competitiva-e-benchmarking.json) |
 | https://dapura.ia.br/blog/avaliacao-de-respostas-e-qualidade-da-informacao-gerada-por-ia/ | BreadcrumbList, CollectionPage, FAQPage | [snapshot](snapshots/blog__avaliacao-de-respostas-e-qualidade-da-informacao-gerada-por-ia.json) |
+| https://dapura.ia.br/mapa-aeo/ | BreadcrumbList, WebPage | [snapshot](snapshots/mapa-aeo.json) |
+| https://dapura.ia.br/abrangencia/ | Organization, Service (projeções parciais), WebPage | [snapshot](snapshots/abrangencia.json) |
 
 Não declarar BlogPosting para páginas de coleção. FAQ central: 101 perguntas; pilares: 3 por página (48 no total), com paridade de perguntas e respostas visíveis conferida. Nenhum QID da empresa. Não declarar resultado rico ou citação garantidos.
 

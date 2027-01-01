@@ -1,4 +1,8 @@
 # Snapshots verificáveis do HTML público
+
+## R268 — inventário vigente
+34 páginas da release site R266 comparadas com o conjunto anterior; os 29 blocos equivalentes foram mantidos e os cinco snapshots estruturais de atualização foram registrados conforme a fonte (incluindo mapa e abrangência). FAQ central: 124. Os 16 nós completos de Service mantêm oferta equivalente; 3 páginas representam Brasil como Country/Q155 em vez de BR. Abrangência declara projeção parcial da entidade/serviço, mapa declara WebPage/BreadcrumbList. Sem inferir HTTP individual, indexação ou rich result.
+
 Captura de 2026-12-28 das 32 páginas do sitemap oficial: 16 rotas gerais e 16 páginas-pilar. Preservam os blocos JSON-LD exatamente como declarados no HTML, não são código de implantação. O manifesto inclui SHA-256; a captura não comprova indexação nem resultados enriquecidos. Os pilares declaram CollectionPage, BreadcrumbList e FAQPage (3 perguntas cada); referenciam o WebSite por ID, sem duplicar Organization, WebSite ou Service.
 
 ## Reconferência de 2026-12-29

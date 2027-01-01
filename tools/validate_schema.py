@@ -11,7 +11,7 @@ def without_context(o): return {k:v for k,v in o.items() if k!='@context'}
 ORG='https://dapura.ia.br/#organizacao'; SERVICE='https://dapura.ia.br/#servico'; SITE='https://dapura.ia.br/#site'
 for f in ROOT.rglob('*.jsonld'): load(f)
 rows=list(csv.DictReader((ROOT/'snapshots/manifest.csv').open(encoding='utf-8')))
-assert rows and len({r['url'] for r in rows})==len(rows)
+assert len(rows)==34 and len({r['url'] for r in rows})==len(rows)
 assert {r['snapshot'] for r in rows}=={f.name for f in (ROOT/'snapshots').glob('*.json')}
 byurl={}
 for r in rows:
@@ -21,7 +21,7 @@ for r in rows:
     if r['http']:
         assert s['status_http']==int(r['http'])==200
     else:
-        assert s['status_http'] is None and s.get('proveniencia') in {'JSON-LD da release R215; resposta HTTP ainda não observada nesta revisão','JSON-LD da release R216; resposta HTTP ainda não observada nesta revisão'}
+        assert s['status_http'] is None and s.get('proveniencia') in {'JSON-LD da release R215; resposta HTTP ainda não observada nesta revisão','JSON-LD da release R216; resposta HTTP ainda não observada nesta revisão','JSON-LD da release publicada R266; sem captura HTTP individual nesta revisão'}
     if s['url'].startswith('https://dapura.ia.br/blog/') and s['url']!='https://dapura.ia.br/blog/':
         page=one(ns,'CollectionPage')
         assert page['@id']==s['url']+'#pagina' and page['url']==s['url']
@@ -33,6 +33,17 @@ for r in rows:
         assert all(q['acceptedAnswer']['text'] for q in faq['mainEntity'])
         one(ns,'BreadcrumbList')
         assert not any(n.get('@type') in ('Organization','WebSite','Service') for n in ns)
+    elif s['url']=='https://dapura.ia.br/mapa-aeo/':
+        page=one(ns,'WebPage'); one(ns,'BreadcrumbList')
+        assert page['url']==s['url'] and page['publisher']['@id']==ORG
+        assert page['about']['url']=='https://dapura.ia.br/aeo/'
+        assert len(ns)==2
+    elif s['url']=='https://dapura.ia.br/abrangencia/':
+        page=one(ns,'WebPage'); org=one(ns,'Organization'); svc=one(ns,'Service')
+        assert page['url']==s['url'] and page['publisher']['@id']==ORG and page['about']['@id']==SERVICE
+        assert org['@id']==ORG and svc['@id']==SERVICE and svc['provider']['@id']==ORG
+        assert org['areaServed']==svc['areaServed']=={'@type':'Country','name':'Brasil','sameAs':'https://www.wikidata.org/wiki/Q155'}
+        assert 'sameAs' not in org and 'offers' not in svc
     else:
         assert one(ns,'Organization')['@id']==ORG and one(ns,'Organization')['name']=='daPura'
         assert one(ns,'WebSite')['@id']==SITE and one(ns,'WebSite')['publisher']['@id']==ORG
@@ -42,12 +53,16 @@ for r in rows:
     byurl[s['url']]=s
 main=nodes(byurl['https://dapura.ia.br/'])
 assert sum(any(n.get('@type')=='CollectionPage' for n in nodes(s)) for s in byurl.values())>=16
-assert all(one(nodes(s),'Organization')['sameAs']==one(main,'Organization')['sameAs'] for s in byurl.values() if any(n.get('@type')=='Organization' for n in nodes(s)))
+assert all(one(nodes(s),'Organization')['sameAs']==one(main,'Organization')['sameAs'] for s in byurl.values() if any(n.get('@type')=='Organization' and 'sameAs' in n for n in nodes(s)))
 assert without_context(load(ROOT/'organization.jsonld'))==one(main,'Organization')
 assert without_context(load(ROOT/'service.jsonld'))==one(main,'Service')
-services=[one(nodes(s),'Service') for s in byurl.values() if any(n.get('@type')=='Service' for n in nodes(s))]
+services=[one(nodes(s),'Service') for s in byurl.values() if any(n.get('@type')=='Service' and 'offers' in n for n in nodes(s))]
 assert len(services)==16
-assert all(x==one(main,'Service') for x in services), 'Service deve ser canônico em todas as 16 rotas que o declaram'
+def service_normalizado(n):
+    n=dict(n); area=n.get('areaServed')
+    if area=={'@type':'Country','name':'Brasil','sameAs':'https://www.wikidata.org/wiki/Q155'}: n['areaServed']='BR'
+    return n
+assert all(service_normalizado(x)==service_normalizado(one(main,'Service')) for x in services), '16 declarações completas devem manter oferta e área equivalentes'
 for o in one(main,'Service')['offers']:
     if o['name'] in ('Monitorado','Autoridade','Completo'):
         entry,monthly=o['priceSpecification']
@@ -58,7 +73,7 @@ for o in one(main,'Service')['offers']:
 
 assert without_context(load(ROOT/'exemplos/website.jsonld'))==one(main,'WebSite')
 faq=one(nodes(byurl['https://dapura.ia.br/faq/']),'FAQPage');model=load(ROOT/'faq.jsonld')
-assert len(faq['mainEntity'])==118
+assert len(faq['mainEntity'])==124
 assert not any(n.get('@type')=='FAQPage' for n in main)
 assert not any(n.get('@type')=='FAQPage' for n in nodes(byurl['https://dapura.ia.br/aeo/o-que-e-aeo/']))
 qnames=[q['name'] for ss in byurl.values() for n in nodes(ss) if n.get('@type')=='FAQPage' for q in n['mainEntity']]
@@ -92,3 +107,6 @@ assert catalog['@id']==tech+'#catalogo-81'
 terms=catalog['hasDefinedTerm']
 assert len(terms)==len({x['termCode'] for x in terms})==81
 assert all(x['@id']==tech+'#ref-'+x['termCode'].lower() and 'sameAs' not in x for x in terms)
+
+# R266: perguntas sobre descoberta, vendas, mapa e abrangência.
+assert {'Como fazer minha empresa aparecer nas IAs e no Google?', 'Como aparecer nas IAs e no Google?', 'É possível vender pelas IAs?', 'As IAs podem vender para mim?', 'O que é o Mapa Interativo de AEO para IA, Google e sites de busca?', 'Onde a daPura atende?'}.issubset({q['name'] for q in faq['mainEntity']})
